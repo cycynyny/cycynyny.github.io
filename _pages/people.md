@@ -86,7 +86,6 @@ In March 2026, Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen wer
 | Alex Chavez | B.S. Mechanical Engineering | Fin flutter and modal analysis |
 | Enrique Borgzinner | B.S. Mechanical Engineering | Apogee prediction modeling |
 | Pablo Adame | B.S. Mechanical Engineering | Simulation lead |
-| David Nguiffo | MBA student, Chico State (B.S. Mechanical Engineering) | Aerospace research |
 
 ---
 
@@ -94,7 +93,8 @@ In March 2026, Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen wer
 
 | Student | Degree | Current Position |
 |---|---|---|
-| Kyle Chen | B.S. Mechatronic Engineering | Seeking Opportunities in Mechanical Engineering |
+| Kyle Chen | B.S. Mechatronic Engineering, CSUC 2026 | |
+| David Nguiffo | MBA, CSUC 2026; B.S. Mechanical Engineering | |
 | Benjamin Nelson | B.S. Mechanical Engineering, CSUC 2026 | M.S. student, University of Minnesota Twin Cities; NASA Marshall Space Flight Center intern (Summer 2025) |
 | Elizabeth Rodriguez | B.S. Computer Science, CSUC 2026 | Research intern, National Laboratory of the Rockies (NSF REU, Johns Hopkins University, Summer 2025) |
 | Forest Siewert | B.S. Mechanical Engineering, CSUC 2025 | Ph.D. student, University of Utah |
