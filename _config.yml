@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Yang Chao, Ph. D."
 title_separator          : "-"
 name                     : &name "Yang Chao"
-description              : &description "Personal academic website of Yang Chao, Assistant Professor of Mechanical Engineering at CSU Chico."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Personal academic website of Yang Chao, Assistant Professor of Mechanical and Mechatronic Engineering and Advanced Manufacturing at California State University, Chico."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://dryangchao.com # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "cycynyny/cycynyny.github.io"
@@ -142,7 +142,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Social media default site image
+og_image                 : "Self.jpg" # Social media default site image
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
