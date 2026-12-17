@@ -17,11 +17,17 @@ This project studies how temperatures change during flight in small rockets buil
 
 Undergraduates in the Chico Rocketry and Aerospace Club help collect and analyze the data. The project also brings real flight data into upper-division aerospace coursework, giving students practice interpreting real experimental data.
 
+### Supercritical CO₂ heat transfer
+
+I study how supercritical carbon dioxide transfers heat as it cools inside tubes and water-cooled heat exchangers. My work examines how inlet conditions affect heat transfer and how to determine the distance over which heat transfer is still developing after the fluid enters a tube.
+
+Selected papers include [thermal entrance length in supercritical CO₂ flow](/publication/2026-j1-thermal-entrance) and [inlet conditions in water-cooled heat exchangers](/publication/2025-j2-inlet-conditions).
+
 ### Student research and presentations
 
-In 2025, Chico State’s Student Awards for Research & Creativity supported Alex Chavez’s fin-flutter research and John Elliott’s travel to ASME IMECE. Chavez co-authored the [2026 AIAA ASCEND paper on fin flutter](/publication/2026-c4-fin-flutter). Elliott was first author on the [2025 ASME IMECE paper on vibration-based detection of defects in metal additive manufacturing](/publication/2025-c6-vibrational).
-
-Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen presented their surrogate drag modeling project at the [2026 CSU Statewide Student Research Competition](/people/#student-achievements). A [paper on the project](/publication/2026-c1-surrogate-drag) was accepted for ASME IMECE 2026.
+- **Fin flutter in high-powered rocketry.** Alex Chavez received a 2025 Chico State Student Award for Research & Creativity for this work and co-authored the [2026 AIAA ASCEND paper](/publication/2026-c4-fin-flutter).
+- **Vibration-based detection of defects in metal additive manufacturing.** John Elliott was first author on the [2025 ASME IMECE paper](/publication/2025-c6-vibrational). A Chico State Student Award for Research & Creativity supported his conference travel.
+- **Surrogate drag modeling.** Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen presented the project at the [2026 CSU Statewide Student Research Competition](/people/#student-achievements). [Paper](/publication/2026-c1-surrogate-drag) · **Accepted** at ASME IMECE 2026.
 
 ## Outreach
 
