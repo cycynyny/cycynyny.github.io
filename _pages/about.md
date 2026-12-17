@@ -29,11 +29,11 @@ I am a mechanical engineer working in **thermal-fluid sciences**, combining comp
 ## News
 
 - **2026–27**  Serve as faculty advisor for a $28,500 Chico State Academic Affairs project that supports [student-designed, hands-on engineering outreach](/research/#student-designed-engineering-outreach) across student organizations.
-- **Jun 2026**  Served as faculty advisor for the CSU Chico CRAC team at IREC 2026; team ranked **23rd** of 141 in the 10k COTS class, its best result to date ([Chico State Today](https://today.csuchico.edu/chico-state-rocketry-team-soars-to-best-ever-finish-at-international-competition/)).
-- **May 2026**  Presented at the AIAA ASCEND 2026 Conference.
-- **May 2026**  Awarded the 2026-2027 [CSU RSCA Grant](/research/#thermal-response-in-small-scale-rocket-systems) ($7.6k).
-- **Apr 2026**  Received the University Foundation Governors’ Award ($11,590) as co-PI of **[Launchpad Chico](/research/#launchpad-chico)**, a university–high school rocketry partnership.
-- **Apr 2026**  Received Honorable Mention, Early Career Community Engagement Award, CSU Chico Office of Civic Engagement.
+- **Jun 2026**  Served as faculty advisor for the CRAC team at IREC 2026; the team placed 23rd of 141 in the 10,000-foot COTS category, its best finish to date ([Chico State Today](https://today.csuchico.edu/chico-state-rocketry-team-soars-to-best-ever-finish-at-international-competition/)).
+- **May 2026**  Co-authored a [paper on fin flutter in high-powered rocketry](/publication/2026-c4-fin-flutter), presented by students at the AIAA ASCEND 2026 Conference.
+- **May 2026**  Awarded a 2026–2027 [CSU RSCA Grant](/research/#thermal-response-in-small-scale-rocket-systems) ($7,656) as principal investigator.
+- **Apr 2026**  Received the University Foundation Governors’ Award ($11,590) as co-PI of [Launchpad Chico](/research/#launchpad-chico), a university–high school rocketry partnership.
+- **Apr 2026**  Received an Honorable Mention for the Early Career Community Engagement Award, CSU Chico Office of Civic Engagement.
 - **Mar 2026**  Four students I mentored were selected among the [top 10 presenters at Chico State’s research symposium](/people/#student-achievements) and advanced to the CSU Statewide Student Research Competition.
 - **Aug 2024**  Joined CSU Chico as Assistant Professor.
 
