@@ -51,6 +51,6 @@ Students interested in thermal-fluids or rocketry research are welcome to email 
 
 - **MECH 208 -- Introduction to Technical Computing** -- MATLAB programming, numerical methods, and engineering computation (offered every semester since Fall 2024)
 - **MECH 338 -- Heat Transfer** -- Conduction, convection, radiation, and engineering applications (offered every semester since Fall 2024)
-- **MECH 498 -- Introduction to Aerospace Propulsion** -- Technical elective covering the mechanics and thermodynamics of air-breathing (jet) propulsion systems (first offered Fall 2026; next offered Spring 2027)
+- **MECH 498 -- Introduction to Aerospace Propulsion** -- Technical elective covering the mechanics and thermodynamics of jet propulsion systems (first offered Fall 2026; next offered Spring 2027)
 
 Course details and past courses are on the [Teaching](/teaching/) page.
