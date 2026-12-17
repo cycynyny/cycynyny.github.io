@@ -13,7 +13,9 @@ My work at Chico State brings together thermal-fluid research, engineering educa
 
 *CSU Research, Scholarship and Creative Activity (RSCA) Grant · 2026–2027 · $7,656 · Principal investigator*
 
-This project combines experiments and data analysis to study how small-scale rocket systems respond to heating.
+This project studies how temperatures change during flight in small rockets built by Chico State students. It pairs flight measurements with engineering models to see how closely the models match what students observe.
+
+Undergraduates in the Chico Rocketry and Aerospace Club help collect and analyze the data. The project also brings real flight data into upper-division aerospace coursework, giving students practice interpreting real experimental data.
 
 ### Student research and presentations
 
