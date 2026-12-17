@@ -5,7 +5,7 @@ permalink: /people/
 author_profile: true
 ---
 
-I work with undergraduate students on projects in heat transfer, CFD, aerospace systems, and hands-on engineering design through the Carroll A. Curtis Thermal-Fluids Laboratory and the Chico Rocketry and Aerospace Club (CRAC), co-advised with Prof. Dennis O'Connor.
+I work with undergraduate students on projects in heat transfer, CFD, aerospace systems, and hands-on engineering design through the Carroll A. Curtis Thermal-Fluids Laboratory and the Chico Rocketry and Aerospace Club (CRAC), which I advise.
 
 ---
 
@@ -105,7 +105,4 @@ In March 2026, Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen wer
 
 ## Collaborators
 
-- **Dennis O'Connor** -- Primary advisor of CRAC and key collaborator; Chico State
-- **Sandra K.S. Boetcher** -- Ph.D. advisor; Embry-Riddle Aeronautical University
-- **Mark A. Ricklick** -- Ph.D. committee member; Embry-Riddle Aeronautical University
-- **Nicholas C. Lopes** -- Ph.D. collaborator; Embry-Riddle Aeronautical University
+- **Dennis O'Connor** -- Key collaborator; Chico State
