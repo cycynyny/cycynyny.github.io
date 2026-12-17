@@ -39,6 +39,6 @@ The project supports Chico State student organizations in designing interactive 
 
 ### AI literacy in the engineering curriculum
 
-*Chico State Office of Faculty Development · AI Curriculum Challenge · Fall 2025 · $15,000 · Co-principal investigator*
+*Chico State Office of Faculty Development · AI Curriculum Challenge · Fall 2025 · $12,000 · Co-principal investigator*
 
 I co-led a project to integrate AI literacy across the mechanical engineering, mechatronic engineering, and advanced manufacturing curriculum.
