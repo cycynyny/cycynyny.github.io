@@ -3,13 +3,12 @@
     {% assign details_url = publication.url | relative_url %}
     {% assign external_url = publication.link | default: "" | strip %}
     {% assign paper_url = publication.paperurl | default: "" | strip %}
+    {% assign title_url = paper_url | default: external_url | default: details_url %}
     <li>
-      <a class="publication-list__title" href="{{ external_url | default: details_url | escape_once }}">{{ publication.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>
+      <a class="publication-list__title" href="{{ title_url | escape_once }}">{{ publication.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>
       <span class="publication-list__details">
         {% if publication.publication_status %}<strong>{{ publication.publication_status | escape }}</strong> · {% endif %}
         <cite>{{ publication.venue }}</cite>, {{ publication.date | date: "%Y" }}
-        {% if external_url != empty %} · <a href="{{ details_url }}">Details</a>{% endif %}
-        {% if paper_url != empty %} · <a href="{{ paper_url | escape_once }}">Download Paper</a>{% endif %}
       </span>
     </li>
   {% endfor %}
