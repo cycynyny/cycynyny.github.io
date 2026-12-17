@@ -8,7 +8,8 @@ redirect_from:
   - /about.html
 ---
 
-**Assistant Professor, Department of Mechanical and Mechatronic Engineering and Advanced Manufacturing**
+**Assistant Professor**<br>
+<span style="font-size: 0.9em; color: #7a8288;">Department of Mechanical and Mechatronic Engineering and Advanced Manufacturing<br>California State University, Chico</span>
 
 ---
 
