@@ -63,6 +63,48 @@ Our group presents at major conferences and collaborates across institutions. Se
 <button type="button" aria-label="Previous photos" onclick="document.getElementById('ria-strip').scrollBy({left: -250, behavior: 'smooth'})" style="position: absolute; top: 69px; left: -6px; width: 32px; height: 32px; border: none; border-radius: 50%; background: rgba(255,255,255,0.9); box-shadow: 0 1px 4px rgba(0,0,0,0.3); cursor: pointer; font-size: 18px; line-height: 32px; padding: 0;">&#8249;</button>
 <button type="button" aria-label="Next photos" onclick="document.getElementById('ria-strip').scrollBy({left: 250, behavior: 'smooth'})" style="position: absolute; top: 69px; right: -6px; width: 32px; height: 32px; border: none; border-radius: 50%; background: rgba(255,255,255,0.9); box-shadow: 0 1px 4px rgba(0,0,0,0.3); cursor: pointer; font-size: 18px; line-height: 32px; padding: 0;">&#8250;</button>
 </div>
+<div id="ria-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden style="position: fixed; inset: 0; z-index: 100000; background: rgba(0,0,0,0.9); display: none; align-items: center; justify-content: center;">
+  <figure style="margin: 0; max-width: 90vw; text-align: center;">
+    <img id="ria-lb-img" src="" alt="" style="max-width: 90vw; max-height: 80vh; margin: 0; display: block; object-fit: contain;">
+    <figcaption id="ria-lb-cap" style="font-family: inherit; margin: 8px 0 0; color: #fff; font-size: 0.9em;"></figcaption>
+  </figure>
+  <button type="button" id="ria-lb-prev" aria-label="Previous photo" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: none; border-radius: 50%; background: rgba(255,255,255,0.85); cursor: pointer; font-size: 26px; line-height: 44px; padding: 0;">&#8249;</button>
+  <button type="button" id="ria-lb-next" aria-label="Next photo" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: none; border-radius: 50%; background: rgba(255,255,255,0.85); cursor: pointer; font-size: 26px; line-height: 44px; padding: 0;">&#8250;</button>
+  <button type="button" id="ria-lb-close" aria-label="Close photo viewer" style="position: absolute; right: 12px; top: 12px; width: 40px; height: 40px; border: none; border-radius: 50%; background: rgba(255,255,255,0.85); cursor: pointer; font-size: 24px; line-height: 40px; padding: 0;">&times;</button>
+</div>
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('#ria-strip a'));
+  var box = document.getElementById('ria-lightbox');
+  document.body.appendChild(box);
+  var img = document.getElementById('ria-lb-img');
+  var cap = document.getElementById('ria-lb-cap');
+  var i = 0, startX = null;
+  function show(n) {
+    i = (n + links.length) % links.length;
+    var t = links[i].querySelector('img');
+    img.src = links[i].href; img.alt = t.alt;
+    cap.textContent = links[i].title + ' (' + (i + 1) + ' of ' + links.length + ')';
+  }
+  function open(n) { show(n); box.hidden = false; box.style.display = 'flex'; document.body.style.overflow = 'hidden'; document.getElementById('ria-lb-close').focus(); }
+  function close() { box.hidden = true; box.style.display = 'none'; document.body.style.overflow = ''; links[i].focus(); }
+  links.forEach(function (a, n) { a.addEventListener('click', function (e) { e.preventDefault(); open(n); }); });
+  document.getElementById('ria-lb-prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+  document.getElementById('ria-lb-next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+  document.getElementById('ria-lb-close').addEventListener('click', close);
+  box.addEventListener('click', function (e) { if (e.target === box) { close(); } });
+  document.addEventListener('keydown', function (e) {
+    if (box.hidden) { return; }
+    if (e.key === 'ArrowLeft') { show(i - 1); } else if (e.key === 'ArrowRight') { show(i + 1); } else if (e.key === 'Escape') { close(); }
+  });
+  box.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (startX === null) { return; }
+    var dx = e.changedTouches[0].clientX - startX; startX = null;
+    if (Math.abs(dx) > 40) { show(dx < 0 ? i + 1 : i - 1); }
+  });
+})();
+</script>
 
 ## Student Achievements
 
