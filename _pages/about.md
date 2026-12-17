@@ -45,4 +45,4 @@ I am a mechanical engineer with interests in **thermal-fluid sciences** and **ae
 
 - **MECH 208 -- Introduction to Technical Computing** -- MATLAB programming, numerical methods, and engineering computation (offered every semester since Fall 2024)
 - **MECH 338 -- Heat Transfer** -- Conduction, convection, radiation, and engineering applications (offered every semester since Fall 2024)
-- **MECH 498 -- Introduction to Aerospace Propulsion** -- New technical elective launching Fall 2026; mechanics and thermodynamics of air-breathing and rocket propulsion systems
+- **MECH 498 -- Introduction to Aerospace Propulsion** -- Technical elective covering the mechanics and thermodynamics of air-breathing and rocket propulsion systems
