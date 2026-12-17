@@ -12,11 +12,17 @@ I first taught this technical elective in Fall 2026, and it will be offered agai
 
 ## Topics Covered
 
-- Thermodynamic cycle analysis for jet engines
-- Turbojets, turbofans, and ramjets
-- Nozzle design and performance
-- Combustion fundamentals
-- Propulsion system design and selection
+- Gas thermodynamics, one-dimensional compressible flow, and isentropic relations
+- Fanno and Rayleigh flow, and normal and oblique shocks
+- Boundary layer fundamentals
+- Jet engine performance and propulsive, thermal, and overall efficiency
+- Thermodynamic cycle analysis of ramjets, turbojets, and turbofans
+- Component analysis of inlets and diffusers, compressors, combustion chambers, turbines, and nozzles
+- Axial compressor design using velocity triangles and the Euler turbomachinery equation
+
+## Course Project
+
+Each student completes an individual jet engine design project: designing a turbojet engine for supersonic cruise and sizing the first stage of its axial compressor.
 
 ## Course Details
 
@@ -24,4 +30,6 @@ I first taught this technical elective in Fall 2026, and it will be offered agai
 - **First offered:** Fall 2026
 - **Next offered:** Spring 2027
 - **Prerequisites:** MECH 332 (Thermodynamics), CIVL 321 (Fluid Mechanics)
+- **Recommended:** MECH 338 (Heat Transfer)
 - **Textbook:** Hill and Peterson, *Mechanics and Thermodynamics of Propulsion*, 2nd ed.
+- **Optional reference:** Farokhi, *Aircraft Propulsion*, 2nd ed.
