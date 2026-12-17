@@ -305,6 +305,10 @@
 
   li {
     white-space: nowrap;
+
+    &.author__desktop {
+      white-space: normal;
+    }
   }
 
   a {
