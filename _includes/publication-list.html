@@ -11,6 +11,8 @@
       <span class="publication-list__details">
         {% if publication.publication_status %}<strong>{{ publication.publication_status | escape }}</strong> · {% endif %}
         <cite>{{ publication.venue }}</cite>, {{ publication.date | date: "%Y" }}
+        {% assign abstract_archive_url = publication.abstract_archive_url | default: "" | strip %}
+        {% if abstract_archive_url != empty %} · <a href="{{ abstract_archive_url | escape_once }}">Abstract archive</a>{% endif %}
       </span>
     </li>
   {% endfor %}
