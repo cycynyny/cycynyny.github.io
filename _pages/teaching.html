@@ -3,10 +3,90 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+course_overviews:
+  /teaching/mech498:
+    description: "Covers jet and rocket propulsion, from engine cycles to nozzle performance."
+    details: "Technical elective · First taught Fall 2026 · Requires Thermodynamics and Fluid Mechanics"
+  /teaching/mech338:
+    description: "Students apply analytical and numerical methods to conduction, convection, and radiation problems, including fins and heat exchangers."
+    details: "Lecture and activity · Requires Thermodynamics and Fluid Mechanics"
+  /teaching/mech208:
+    description: "Students use MATLAB for plotting, curve fitting, and numerical problem solving through hands-on engineering projects."
+    details: "Lecture and lab · No prerequisites"
 ---
 
-{% include base_path %}
+<style>
+  .teaching-group-heading {
+    margin: 1.15em 0 0.5em;
+    font-size: 1.15em;
+  }
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+  .teaching-course-list {
+    margin: 0 0 1.5em;
+    padding-inline-start: 1.25em;
+  }
+
+  .teaching-course-list li {
+    line-height: 1.4;
+  }
+
+  .teaching-course-list li + li {
+    margin-top: 0.8em;
+  }
+
+  .teaching-course-title {
+    font-weight: 600;
+  }
+
+  .teaching-course-description {
+    display: block;
+    margin-top: 0.1em;
+    font-size: 0.95em;
+  }
+
+  .teaching-course-details {
+    display: block;
+    margin-top: 0.15em;
+    font-size: 0.85em;
+  }
+
+  .teaching-previous summary {
+    cursor: pointer;
+  }
+
+  .teaching-previous ul {
+    margin: 0.5em 0 1em;
+    padding-inline-start: 1.25em;
+  }
+</style>
+
+{% assign courses = site.teaching | reverse %}
+{% assign chico_courses = courses | where_exp: "course", "course.venue contains 'California State University, Chico'" %}
+{% assign previous_courses = courses | where_exp: "course", "course.venue contains 'Embry-Riddle Aeronautical University'" %}
+
+<h2 class="teaching-group-heading">Chico State</h2>
+<ul class="teaching-course-list">
+  {% for course in chico_courses %}
+    {% assign overview = page.course_overviews[course.url] %}
+    <li>
+      <a class="teaching-course-title" href="{{ course.url | relative_url }}">{{ course.title | markdownify | strip_html | strip }}</a>
+      {% if overview.description %}
+        <span class="teaching-course-description">{{ overview.description }}</span>
+      {% elsif course.excerpt %}
+        <span class="teaching-course-description">{{ course.excerpt | strip_html | strip }}</span>
+      {% endif %}
+      {% if overview.details %}<span class="teaching-course-details">{{ overview.details }}</span>{% endif %}
+    </li>
+  {% endfor %}
+</ul>
+
+{% if previous_courses.size > 0 %}
+  <details class="teaching-previous">
+    <summary>Previous teaching at Embry-Riddle</summary>
+    <ul>
+      {% for course in previous_courses %}
+        <li><a href="{{ course.url | relative_url }}">{{ course.title | markdownify | strip_html | strip }}</a></li>
+      {% endfor %}
+    </ul>
+  </details>
+{% endif %}
