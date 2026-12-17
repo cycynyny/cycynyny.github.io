@@ -8,11 +8,11 @@ date: 2024-08-01
 location: "Chico, CA"
 ---
 
-Fundamental principles of heat transfer with engineering applications. Emphasis on analytical and numerical solution methods and design-oriented problem solving in thermal systems.
+Fundamental principles of heat transfer with engineering applications. Students use steady-state, transient, and numerical analysis to solve engineering problems, with applications to fins, electronics cooling, and heat exchangers.
 
 ## Topics Covered
 
-- Conduction: steady-state and transient, 1D and 2D
+- Conduction: steady-state and transient analysis, including numerical methods for 2D problems
 - Convection: internal and external flows, forced and natural
 - Radiation: blackbody, gray surfaces, view factors
 - Combined-mode heat transfer
@@ -23,4 +23,4 @@ Fundamental principles of heat transfer with engineering applications. Emphasis 
 
 - **Units:** 3 (1 lecture + 1 activity section)
 - **Offered:** Every semester since Fall 2024
-- **Prerequisites:** Thermodynamics, Fluid Mechanics
+- **Prerequisites:** CIVL 321, MATH 260, and MECH 332
