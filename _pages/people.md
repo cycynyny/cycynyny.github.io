@@ -5,7 +5,7 @@ permalink: /people/
 author_profile: true
 ---
 
-I work with undergraduate students on projects in heat transfer, CFD, aerospace systems, and hands-on engineering design through the Carroll A. Curtis Thermal-Fluids Laboratory and the Chico Rocketry and Aerospace Club (CRAC), which I advise.
+This page lists current and former undergraduate researchers in the Carroll A. Curtis Thermal-Fluids Laboratory and the Chico Rocketry and Aerospace Club, along with their projects and achievements.
 
 ---
 
