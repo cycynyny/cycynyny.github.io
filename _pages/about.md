@@ -2,6 +2,7 @@
 permalink: /
 title: "Yang Chao"
 excerpt: "About me"
+description: "Yang Chao, Assistant Professor of Mechanical and Mechatronic Engineering and Advanced Manufacturing at California State University, Chico. Research in thermal-fluid sciences, rocketry, and engineering education."
 author_profile: true
 redirect_from:
   - /about/
@@ -13,7 +14,7 @@ redirect_from:
 
 ---
 
-I am a mechanical engineer working in **thermal-fluid sciences**, combining computational modeling with hands-on engineering design. Much of my work happens alongside undergraduate researchers. I direct the **Carroll A. Curtis Thermal-Fluids Laboratory** and advise the **Chico Rocketry and Aerospace Club (CRAC)**, where students design, analyze, and test high-powered rockets for competitions and research.
+I am a mechanical engineer working in **thermal-fluid sciences**, combining computational modeling with hands-on engineering design. Much of my work happens alongside undergraduate researchers. I direct the **Carroll A. Curtis Thermal-Fluids Laboratory** and advise the **Chico Rocketry and Aerospace Club (CRAC)**, where students design, analyze, and test high-powered rockets for competitions and research. I am always looking for new research students; if you are interested in joining my research group, please email me.
 
 ## Education
 
@@ -34,13 +35,13 @@ I am a mechanical engineer working in **thermal-fluid sciences**, combining comp
 - **May 2026**  Awarded a 2026–2027 [CSU RSCA Grant](/research/#thermal-response-in-small-scale-rocket-systems) ($7,656) as principal investigator.
 - **Apr 2026**  Received the University Foundation Governors’ Award ($11,590) as co-PI of [Launchpad Chico](/research/#launchpad-chico), a university–high school rocketry partnership.
 - **Apr 2026**  Received an Honorable Mention for the Early Career Community Engagement Award, CSU Chico Office of Civic Engagement.
-- **Mar 2026**  Four students I mentored were selected among the [top 10 presenters at Chico State’s research symposium](/people/#student-achievements) and advanced to the CSU Statewide Student Research Competition.
-- **Sep 2025**  Received a $12,000 AI Curriculum Challenge award as co-PI to integrate [AI literacy](/research/#ai-literacy-in-the-engineering-curriculum) across the mechanical, mechatronic, and advanced manufacturing curriculum.
-- **Aug 2024**  Joined CSU Chico as Assistant Professor.
+
+[Earlier news](/news/)
 
 ## Research Interests
 
 - Computational and experimental thermal-fluid sciences
+- Heat transfer in supercritical carbon dioxide (sCO₂) cooling
 - Aerospace and rocketry systems: CFD drag modeling, fin flutter analysis, airbrake design
 - Engineering education and AI integration in undergraduate STEM
 
@@ -48,4 +49,6 @@ I am a mechanical engineer working in **thermal-fluid sciences**, combining comp
 
 - **MECH 208 -- Introduction to Technical Computing** -- MATLAB programming, numerical methods, and engineering computation (offered every semester since Fall 2024)
 - **MECH 338 -- Heat Transfer** -- Conduction, convection, radiation, and engineering applications (offered every semester since Fall 2024)
-- **MECH 498 -- Introduction to Aerospace Propulsion** -- Technical elective covering the mechanics and thermodynamics of air-breathing and rocket propulsion systems
+- **MECH 498 -- Introduction to Aerospace Propulsion** -- Technical elective covering the mechanics and thermodynamics of air-breathing and rocket propulsion systems (first offered Fall 2026)
+
+Course details and past courses are on the [Teaching](/teaching/) page.
