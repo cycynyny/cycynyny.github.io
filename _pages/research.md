@@ -15,7 +15,11 @@ My work at Chico State brings together thermal-fluid research, engineering educa
 
 This project combines experiments and data analysis to study how small-scale rocket systems respond to heating.
 
-In 2025, Chico State’s Student Awards for Research & Creativity supported a student project on structural vibration and a student presentation at ASME IMECE. See the [People page](/people/) for student projects and achievements.
+### Student research and presentations
+
+In 2025, Chico State’s Student Awards for Research & Creativity supported Alex Chavez’s fin-flutter research and John Elliott’s travel to ASME IMECE. Chavez co-authored the [2026 AIAA ASCEND paper on fin flutter](/publication/2026-c4-fin-flutter). Elliott was first author on the [2025 ASME IMECE paper on vibration-based detection of defects in metal additive manufacturing](/publication/2025-c6-vibrational).
+
+Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen presented their surrogate drag modeling project at the [2026 CSU Statewide Student Research Competition](/people/#student-achievements). A [paper on the project](/publication/2026-c1-surrogate-drag) was accepted for ASME IMECE 2026.
 
 ## Outreach
 
