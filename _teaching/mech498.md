@@ -8,7 +8,7 @@ date: 2026-08-01
 location: "Chico, CA"
 ---
 
-A new technical elective developed to connect mechanical engineering students with the aerospace industry. Drawing on my background in aerospace engineering, the course introduces the fundamentals of jet propulsion while demonstrating how core mechanical engineering concepts are applied to real aerospace systems.
+I first taught this technical elective in Fall 2026. I developed it to connect mechanical engineering students with the aerospace industry. Drawing on my background in aerospace engineering, the course introduces the fundamentals of jet propulsion while demonstrating how core mechanical engineering concepts are applied to real aerospace systems.
 
 ## Topics Covered
 
