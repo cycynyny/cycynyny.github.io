@@ -18,13 +18,13 @@ I am a mechanical engineer working in **thermal-fluid sciences**, combining comp
 ## Education
 
 - **Ph.D., Mechanical Engineering** (2024)<br>
-  Embry-Riddle Aeronautical University, USA<br>
+  <span style="font-size: 0.9em; color: #7a8288;">Embry-Riddle Aeronautical University, USA<br>
   Advisor: Prof. Sandra K.S. Boetcher<br>
-  Dissertation: *A Comprehensive Numerical Investigation of Heat Transfer Dynamics in Supercritical Carbon Dioxide Cooling*
+  Dissertation: *A Comprehensive Numerical Investigation of Heat Transfer Dynamics in Supercritical Carbon Dioxide Cooling*</span>
 - **M.S., Aerospace Engineering**, with distinction (2020)<br>
-  Embry-Riddle Aeronautical University, USA
+  <span style="font-size: 0.9em; color: #7a8288;">Embry-Riddle Aeronautical University, USA</span>
 - **B.S., Aerospace Engineering** (2018)<br>
-  Civil Aviation University of China, China
+  <span style="font-size: 0.9em; color: #7a8288;">Civil Aviation University of China, China</span>
 
 ## News
 
