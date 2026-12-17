@@ -32,7 +32,7 @@ Students interested in research in thermal-fluid sciences or rocketry are welcom
 ## News
 
 - **Jun 2026**  Served as faculty advisor for the CRAC team at IREC 2026; the team placed 23rd of 141 in the 10,000-foot COTS category, its best finish to date ([Chico State Today](https://today.csuchico.edu/chico-state-rocketry-team-soars-to-best-ever-finish-at-international-competition/)).
-- **May 2026**  CRAC joined Dr. Stephanie Lawson’s Strategic Investment for Innovation in Academic Affairs project with a VR experience, supported by a $2,000 equipment budget and stipends for four students; I coordinate CRAC’s part as faculty advisor ([details](/research/#student-designed-engineering-outreach)).
+- **May 2026**  CRAC is building a VR experience as part of a Strategic Investment for Innovation in Academic Affairs project, with a $2,000 equipment budget and stipends for four students.
 - **May 2026**  Co-authored a [paper on fin flutter in high-powered rocketry](/publication/2026-c4-fin-flutter), presented by students at the AIAA ASCEND 2026 Conference.
 - **May 2026**  Awarded a 2026–2027 [CSU RSCA Grant](/research/#thermal-response-in-small-scale-rocket-systems) ($7,656) as principal investigator.
 - **Apr 2026**  Received the University Foundation Governors’ Award ($11,590) as co-PI of [Launchpad Chico](/research/#launchpad-chico), a university–high school rocketry partnership.
