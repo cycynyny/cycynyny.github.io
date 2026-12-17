@@ -8,6 +8,4 @@ date: 2018-01-01
 location: "Daytona Beach, FL"
 ---
 
-*(Previous position)*
-
-Thermodynamic and fluid mechanic principles of air-breathing jet propulsion systems. Taught as Graduate Teaching Assistant from Spring 2018 through Spring 2019.
+Thermodynamic and fluid mechanic principles of air-breathing jet propulsion systems. I was a graduate teaching assistant for this course from Spring 2018 through Spring 2019.

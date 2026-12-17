@@ -8,6 +8,4 @@ date: 2022-01-01
 location: "Daytona Beach, FL"
 ---
 
-*(Previous position)*
-
-Fundamental principles of heat transfer including conduction, convection, and radiation with engineering applications. Taught as Instructor of Record from Spring 2022 through Spring 2024, and as Graduate Teaching Assistant from Fall 2020 through Spring 2021.
+Fundamental principles of heat transfer, including conduction, convection, and radiation, with engineering applications. I taught this course as instructor of record from Spring 2022 through Spring 2024, and as a graduate teaching assistant from Fall 2020 through Spring 2021.
