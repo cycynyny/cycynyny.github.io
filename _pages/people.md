@@ -71,6 +71,8 @@ Our group presents at major conferences and collaborates across institutions.
 
 ## Student Achievements
 
+In June 2026, the Chico Rocketry and Aerospace Club (CRAC) placed 23rd of 141 teams in the 10,000-foot category at the International Rocket Engineering Competition (IREC) in Midland, Texas, the club’s best finish to date. The team launched and recovered its rocket successfully. [Read the Chico State Today story](https://today.csuchico.edu/chico-state-rocketry-team-soars-to-best-ever-finish-at-international-competition/).
+
 In March 2026, Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen were selected among the top 10 presenters at Chico State’s Student Research and Creative Project Symposium. They advanced to the 40th annual CSU Statewide Student Research Competition at San José State University in April.
 
 ## Current Research Students
