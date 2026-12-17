@@ -9,28 +9,44 @@ author_profile: true
   <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
 {% endif %}
 
-{% include base_path %}
+<style>
+  .publication-group-heading {
+    margin: 1.25em 0 0.5em;
+    font-size: 1.15em;
+  }
 
-<!-- New style rendering if publication categories are defined -->
+  .publication-list {
+    margin: 0 0 1.5em;
+    padding-inline-start: 1.25em;
+  }
+
+  .publication-list li {
+    line-height: 1.4;
+  }
+
+  .publication-list li + li {
+    margin-top: 0.6em;
+  }
+
+  .publication-list__title {
+    font-weight: 600;
+  }
+
+  .publication-list__details {
+    display: block;
+    font-size: 0.85em;
+  }
+</style>
+
+{% assign publications = site.publications | reverse %}
 {% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
+  {% for category in site.publication_category %}
+    {% assign entries = publications | where: "category", category[0] %}
+    {% if entries.size > 0 %}
+      <h2 class="publication-group-heading">{{ category[1].title }}</h2>
+      {% include publication-list.html entries=entries %}
+    {% endif %}
   {% endfor %}
 {% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
+  {% include publication-list.html entries=publications %}
 {% endif %}
-
-
-
