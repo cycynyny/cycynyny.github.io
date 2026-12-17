@@ -69,6 +69,10 @@ Our group presents at major conferences and collaborates across institutions.
   </div>
 </div>
 
+## Student Achievements
+
+In March 2026, Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen were selected among the top 10 presenters at Chico State’s Student Research and Creative Project Symposium. They advanced to the 40th annual CSU Statewide Student Research Competition at San José State University in April.
+
 ## Current Research Students
 
 | Student | Degree | Project |
@@ -80,6 +84,7 @@ Our group presents at major conferences and collaborates across institutions.
 | Alex Chavez | B.S. Mechanical Engineering | Fin flutter and modal analysis |
 | Enrique Borgzinner | B.S. Mechanical Engineering | Apogee prediction modeling |
 | Pablo Adame | B.S. Mechanical Engineering | Simulation lead |
+| David Nguiffo | MBA student, Chico State (B.S. Mechanical Engineering) | Aerospace research |
 
 ---
 
@@ -88,9 +93,8 @@ Our group presents at major conferences and collaborates across institutions.
 | Student | Degree | Current Position |
 |---|---|---|
 | Kyle Chen | B.S. Mechatronic Engineering | Seeking Opportunities in Mechanical Engineering |
-| Benjamin Nelson | B.S. Mechanical Engineering, CSUC 2026 | M.S. student, University of Minnesota (incoming); NASA Marshall Space Flight Center intern (Summer 2025) |
-| Elizabeth Rodriguez | B.S. Computer Science, CSUC 2026 | NSF REU, Johns Hopkins University (Summer 2025) |
-| David Nguiffo | B.S. Mechanical Engineering, CSUC 2026 | Ph.D. applicant, Embry-Riddle Aeronautical University |
+| Benjamin Nelson | B.S. Mechanical Engineering, CSUC 2026 | M.S. student, University of Minnesota Twin Cities; NASA Marshall Space Flight Center intern (Summer 2025) |
+| Elizabeth Rodriguez | B.S. Computer Science, CSUC 2026 | Research intern, National Laboratory of the Rockies (NSF REU, Johns Hopkins University, Summer 2025) |
 | Forest Siewert | B.S. Mechanical Engineering, CSUC 2025 | Ph.D. student, University of Utah |
 | Samaher Shaheen | B.S. Mechanical Engineering, CSUC 2025 | M.S. student, University of Utah |
 | Kevin Walsh | M.S. Mechanical Engineering, ERAU 2025 | Quality Engineer, Boeing |
