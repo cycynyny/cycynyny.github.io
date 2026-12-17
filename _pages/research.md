@@ -31,9 +31,9 @@ Launchpad Chico brings Chico State and local high schools together through rocke
 
 ### Student-designed engineering outreach
 
-*Chico State Office of Academic Affairs · Strategic Investment for Innovation in Academic Affairs · 2026–2027 · $28,500 · CRAC faculty advisor*
+*Chico State Office of Academic Affairs · Strategic Investment for Innovation in Academic Affairs · 2026–2027 · PI: Dr. Stephanie Lawson · CRAC portion: $2,000 · Role: CRAC faculty advisor*
 
-The project supports Chico State student organizations in designing interactive activities that introduce others to engineering. I serve as faculty advisor for CRAC’s involvement.
+The project supports Chico State student organizations in designing interactive activities that introduce others to engineering. CRAC received $2,000 to design an activity, and I coordinate that work as the club’s faculty advisor.
 
 ## Engineering Education
 
