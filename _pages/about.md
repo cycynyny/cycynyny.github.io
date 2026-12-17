@@ -16,7 +16,7 @@ redirect_from:
 
 I am a mechanical engineer working in **thermal-fluid sciences**, combining computational modeling with hands-on engineering design. Much of my work happens alongside undergraduate researchers. I direct the **Carroll A. Curtis Thermal-Fluids Laboratory** and advise the **Chico Rocketry and Aerospace Club (CRAC)**, where students design, analyze, and test high-powered rockets for competitions and research.
 
-Students interested in research in thermal-fluid sciences or rocketry are welcome to contact me by email.
+Students interested in thermal-fluids or rocketry research are welcome to email me.
 
 ## Education
 
