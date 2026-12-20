@@ -8,7 +8,51 @@ date: 2024-08-01
 location: "Chico, CA"
 ---
 
-Fundamental principles of heat transfer with engineering applications. Students use steady-state, transient, and numerical analysis to solve engineering problems, with applications to fins, electronics cooling, and heat exchangers.
+Where will a heater run hottest? How long will a hot part take to cool in water? In MECH 338, I use questions like these to introduce conduction, convection, and radiation. Students sketch the system, identify where energy enters and leaves, and decide which assumptions they can justify.
+
+## Engineering problem-solving
+
+I work through examples with students, deriving equations from energy balances and asking them to check intermediate results. Before using a single temperature to describe a cooling metal sphere, for example, we ask whether its center and surface cool at nearly the same rate. Students use the Biot number to test that assumption.
+
+## Thermal design of a finned electric water heater
+
+For the Fall 2026 computational project, I asked students whether a stainless steel heater plate could stay below 100 °C while supplying 80 kW/m² to water at 20 °C. They used symmetry to model a small section of the plate, wrote energy balances for 27 nodes, and solved the resulting equations in MATLAB.
+
+<figure style="display:block;width:100%;max-width:585px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech338-heater-geometry.webp" aria-label="Enlarge finned heater geometry and grid"><img src="/images/mech338-heater-geometry.webp" width="1380" height="816" loading="lazy" alt="Finned heater geometry and grid. The red region spans half a fin and half the gap to the next fin. The grid has 27 numbered nodes." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>From the project handout. The two symmetry planes bound the section students modeled.</em></figcaption>
+</figure>
+
+The model predicted a maximum temperature of 110.7 °C for a bare plate. Adding fins brought that prediction down to about 82.5 °C. Students checked that convection removed the full 320 W per meter supplied to the modeled section.
+
+<figure style="display:block;width:100%;max-width:295px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech338-temperature.webp" aria-label="Enlarge temperature map of the fin and plate"><img src="/images/mech338-temperature.webp" width="837" height="915" loading="lazy" alt="Temperature map of the fin and plate. The tip is coolest and the bottom surface midway between fins is hottest." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>The hottest point lies midway between fins, where heat must travel farthest along the plate to reach a fin.</em></figcaption>
+</figure>
+
+### How fine should the grid be?
+
+Students tested four grid spacings. One student extended the study to six, increasing the number of nodes from 27 to 14,721. The predicted peak temperature changed by just 0.85 °C. For deciding whether the plate stayed below 100 °C, the original grid was sufficient.
+
+<figure style="display:block;width:100%;max-width:545px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech338-grid-refinement.webp" aria-label="Enlarge grid refinement plot"><img src="/images/mech338-grid-refinement.webp" width="1299" height="849" loading="lazy" alt="Grid refinement plot. The maximum temperature approaches 82.53 °C as the spacing decreases from 1 to 0.03125 mm." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>Each point represents a separate calculation. The finest grid is on the left.</em></figcaption>
+</figure>
+
+### When does a simpler model work?
+
+Using the fin base temperature from the two-dimensional model, students applied one-dimensional fin theory. In the example below, the two methods agreed on the heat loss from the fin to within 0.25%. Students still needed the full plate model to locate the hot spot between fins.
+
+<figure style="display:block;width:100%;max-width:555px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech338-fin-theory.webp" aria-label="Enlarge fin temperature profiles"><img src="/images/mech338-fin-theory.webp" width="1377" height="911" loading="lazy" alt="Fin temperature profiles. The centerline, surface, and average temperatures closely follow the one-dimensional prediction from base to tip." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>Temperature along the fin, from the base at 0 mm to the tip at 6 mm.</em></figcaption>
+</figure>
+
+*The three student plots are reproduced anonymously with permission. Select any figure to enlarge it.*
+
+## Student perspectives
+
+In course evaluations from Fall 2024 through Spring 2026, students often described how working through examples helped them understand where equations come from and when to use them. They also valued connections to current engineering problems. On MATLAB assignments, some students appreciated the freedom to develop their own solutions, while others wanted more guided practice before working independently.
 
 ## Topics Covered
 
