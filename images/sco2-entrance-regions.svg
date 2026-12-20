@@ -1,22 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" role="img" aria-labelledby="title desc">
-<title id="title">Two entrance regions in a horizontal tube</title>
-<desc id="desc">Supercritical carbon dioxide flows right. Velocity develops in the insulated inlet. Thermal development begins where wall cooling starts. The diagram is schematic.</desc>
-<defs>
-<linearGradient id="fluid"><stop stop-color="#ffdfae"/><stop offset=".46" stop-color="#ffdfae"/><stop offset="1" stop-color="#b2e4ed"/></linearGradient>
-<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#146880"/></marker>
-<pattern id="insulation" width="8" height="8" patternUnits="userSpaceOnUse"><path stroke="#967247" d="M0 8L8 0"/></pattern>
-</defs>
-<rect width="640" height="236" fill="#f6f8fa" rx="10"/>
-<g font-family="Arial,sans-serif" text-anchor="middle" fill="#213e50" font-size="20">
-<text x="169" y="33" font-weight="bold">Insulated inlet</text><text x="459" y="33" font-weight="bold">Cooled section</text>
-<path fill="url(#insulation)" d="M46 64H293V78H46ZM46 142H293V156H46Z"/>
-<rect x="46" y="78" width="548" height="64" fill="url(#fluid)"/>
-<path stroke="#213e50" stroke-width="4" d="M46 78H594M46 142H594"/>
-<g stroke="#146880" stroke-width="3" marker-end="url(#arrow)">
-<path d="M332 75V47"/><path d="M332 145V173"/><path d="M389 75V47"/><path d="M389 145V173"/><path d="M446 75V47"/><path d="M446 145V173"/><path d="M503 75V47"/><path d="M503 145V173"/><path d="M560 75V47"/><path d="M560 145V173"/>
-<path d="M128 110H249"/><path d="M339 110H564"/></g>
-<text x="87" y="117">sCO₂</text>
-<path stroke="#435467" stroke-width="2" stroke-dasharray="5 4" d="M293 46V186"/>
-<g stroke="#146880" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"><path d="M47 182H287"/><path d="M299 182H589"/></g>
-<text x="167" y="215">Velocity develops</text><text x="445" y="215">Thermal development</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="174" viewBox="0 0 620 174">
+<rect width="620" height="174" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+<g fill="#155caa"><text x="139" y="24">Adiabatic inlet</text><text x="430" y="24">Uniform wall cooling</text>
+<path d="M295 62v-18m0 69v18" stroke="#155caa" stroke-width="2"/><path d="M295 36l-4 10h8z M295 139l-4 -10h8z"/><path d="M360 62v-18m0 69v18" stroke="#155caa" stroke-width="2"/><path d="M360 36l-4 10h8z M360 139l-4 -10h8z"/><path d="M425 62v-18m0 69v18" stroke="#155caa" stroke-width="2"/><path d="M425 36l-4 10h8z M425 139l-4 -10h8z"/><path d="M490 62v-18m0 69v18" stroke="#155caa" stroke-width="2"/><path d="M490 36l-4 10h8z M490 139l-4 -10h8z"/><path d="M555 62v-18m0 69v18" stroke="#155caa" stroke-width="2"/><path d="M555 36l-4 10h8z M555 139l-4 -10h8z"/>
+<path d="M20 61l9 -10 M20 124l9 -10 M30 61l9 -10 M30 124l9 -10 M40 61l9 -10 M40 124l9 -10 M50 61l9 -10 M50 124l9 -10 M60 61l9 -10 M60 124l9 -10 M70 61l9 -10 M70 124l9 -10 M80 61l9 -10 M80 124l9 -10 M90 61l9 -10 M90 124l9 -10 M100 61l9 -10 M100 124l9 -10 M110 61l9 -10 M110 124l9 -10 M120 61l9 -10 M120 124l9 -10 M130 61l9 -10 M130 124l9 -10 M140 61l9 -10 M140 124l9 -10 M150 61l9 -10 M150 124l9 -10 M160 61l9 -10 M160 124l9 -10 M170 61l9 -10 M170 124l9 -10 M180 61l9 -10 M180 124l9 -10 M190 61l9 -10 M190 124l9 -10 M200 61l9 -10 M200 124l9 -10 M210 61l9 -10 M210 124l9 -10 M220 61l9 -10 M220 124l9 -10 M230 61l9 -10 M230 124l9 -10 M240 61l9 -10 M240 124l9 -10 M250 61l9 -10 M250 124l9 -10" stroke="#155caa" stroke-width="1.3"/></g>
+<path d="M18 63H602 M18 112H602" stroke="#24292f" stroke-width="2.5"/>
+<path d="M260 35V141" stroke="#808891" stroke-dasharray="5 4" stroke-width="1.3"/>
+<text x="62" y="94" font-size="18">sCO₂</text>
+<path d="M103 87.5H214 M310 87.5H552" stroke="black" stroke-width="2.2"/>
+<path d="M226 87.5l-15 -5v10z M564 87.5l-15 -5v10z"/>
+<g fill="#343a40" font-size="16"><text x="139" y="161">Hydrodynamic development</text><text x="430" y="161">Thermal development</text></g></g></svg>

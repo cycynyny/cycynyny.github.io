@@ -29,9 +29,10 @@ How far must carbon dioxide travel through a tube before its inlet conditions st
 
 Near the pseudocritical temperature, a small temperature change can cause a large change in fluid properties. As a result, the local heat transfer coefficient can keep changing even after the influence of the inlet has faded.
 
-![Supercritical CO₂ flows through an insulated inlet before entering a cooled tube section. Arrows pointing out of the tube show heat removal.](/images/sco2-entrance-regions.svg)
-
-*Two entrance regions in a horizontal tube. The dashed line marks the start of cooling. Lengths are schematic.*
+<figure style="display:block;width:100%;max-width:620px;margin:1.5em auto;text-align:center;">
+  <img src="/images/sco2-entrance-regions.svg?v=2" alt="Black arrows show supercritical CO₂ flowing from an insulated inlet into a cooled tube. Blue arrows show heat leaving the wall downstream of the dashed line." style="display:block;width:100%;height:auto;margin:0 auto;">
+  <figcaption style="margin-top:0.6em;text-align:center;"><em>Figure 1. Schematic of the computational domain for supercritical CO₂ cooling in a horizontal circular tube.</em></figcaption>
+</figure>
 
 ### Where does the flow become fully developed?
 
