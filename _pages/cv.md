@@ -5,7 +5,7 @@ author_profile: true
 description: "Yang Chao’s academic appointments, education, research funding, publications, teaching, mentorship, and professional service."
 ---
 
-[Download CV (PDF, 9 pages)](/files/Yang-Chao-CV.pdf){: .btn .btn--primary download="Yang-Chao-CV.pdf" } &nbsp; December 2026
+[Download CV (PDF, 9 pages)](/files/Yang-Chao-CV.pdf){: .btn .btn--primary download="Yang_Chao_CV_2026_12.pdf" } &nbsp; December 2026
 
 ## Academic appointments
 
