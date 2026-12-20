@@ -17,17 +17,39 @@ This project studies how temperatures change during flight in small rockets buil
 
 Undergraduates in the Chico Rocketry and Aerospace Club help collect and analyze the data. The project also brings real flight data into upper-division aerospace coursework, giving students practice interpreting real experimental data.
 
-### Supercritical CO₂ heat transfer
-
-I study how supercritical carbon dioxide transfers heat as it cools inside tubes and water-cooled heat exchangers. My work examines how inlet conditions affect heat transfer and how to determine the distance over which heat transfer is still developing after the fluid enters a tube.
-
-Selected papers include [thermal entrance length in supercritical CO₂ flow](/publication/2026-j1-thermal-entrance) and [inlet conditions in water-cooled heat exchangers](/publication/2025-j2-inlet-conditions).
-
 ### Student research and presentations
 
 - **Fin flutter in high-powered rocketry.** Alex Chavez received a 2025 Chico State Student Award for Research & Creativity for this work and co-authored the [2026 AIAA ASCEND paper](/publication/2026-c4-fin-flutter).
 - **Vibration-based detection of defects in metal additive manufacturing.** John Elliott was first author on the [2025 ASME IMECE paper](/publication/2025-c6-vibrational). A Chico State Student Award for Research & Creativity supported his conference travel.
 - **Surrogate drag modeling.** Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen presented the project at the [2026 CSU Statewide Student Research Competition](/people/#student-achievements). [Paper](/publication/2026-c1-surrogate-drag) · **Accepted** at ASME IMECE 2026.
+
+## Supercritical CO₂ heat transfer
+
+How far must carbon dioxide travel through a tube before its inlet conditions stop influencing local heat transfer? During my graduate research at Embry-Riddle Aeronautical University, I used computational fluid dynamics (CFD) to study this question for supercritical carbon dioxide (sCO₂) cooling in horizontal tubes.
+
+Near the pseudocritical temperature, a small temperature change can cause a large change in fluid properties. As a result, the local heat transfer coefficient can keep changing even after the influence of the inlet has faded.
+
+![Supercritical CO₂ flows through an insulated inlet before entering a cooled tube section. Arrows pointing out of the tube show heat removal.](/images/sco2-entrance-regions.svg)
+
+*Two entrance regions in a horizontal tube. The dashed line marks the start of cooling. Lengths are schematic.*
+
+### Where does the flow become fully developed?
+
+**Before cooling begins**, the velocity profile develops along the insulated inlet. My [hydrodynamic development study](https://doi.org/10.1080/10407782.2023.2287534) found that this process required about 60 tube diameters under the cooling conditions studied. A shorter inlet could affect the heat transfer predictions downstream.
+
+**Once cooling begins**, a second question arises. How do we decide when the thermal entrance region ends? In a [2025 study](https://doi.org/10.2514/6.2025-2844), we found that the usual estimate of 10 tube diameters could be too short. In one low-heat-flux case, the estimated length reached about 35 diameters using a 1% convergence criterion.
+
+Our [2026 paper on criterion sensitivity](https://doi.org/10.2514/1.T7535) compared four ways of identifying thermal development. We examined how the estimated length changes when we track wall temperature or heat transfer coefficient against bulk temperature or enthalpy.
+
+### How reliable is the comparison with experiments?
+
+The same CFD solution can appear to agree more or less closely with an experiment depending on which temperatures enter the heat transfer calculation. My [work on model validation](https://doi.org/10.1115/1.4051637) showed why researchers should match the measurement locations and averaging methods used in the experiment.
+
+### Collaborative research
+
+In studies led by Nicholas C. Lopes, I contributed to investigations of [thermal boundary conditions](https://doi.org/10.1016/j.ijheatfluidflow.2024.109310), [water-cooled heat exchangers](https://doi.org/10.2514/1.T7211), and [neural networks and heat transfer correlations](https://doi.org/10.1016/j.applthermaleng.2024.125360).
+
+[View all publications](/publications/)
 
 ## Engineering Education
 

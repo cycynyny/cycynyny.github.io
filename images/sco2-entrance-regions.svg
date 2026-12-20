@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" role="img" aria-labelledby="title desc">
+<title id="title">Two entrance regions in a horizontal tube</title>
+<desc id="desc">Supercritical carbon dioxide flows right. Velocity develops in the insulated inlet. Thermal development begins where wall cooling starts. The diagram is schematic.</desc>
+<defs>
+<linearGradient id="fluid"><stop stop-color="#ffdfae"/><stop offset=".46" stop-color="#ffdfae"/><stop offset="1" stop-color="#b2e4ed"/></linearGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#146880"/></marker>
+<pattern id="insulation" width="8" height="8" patternUnits="userSpaceOnUse"><path stroke="#967247" d="M0 8L8 0"/></pattern>
+</defs>
+<rect width="640" height="236" fill="#f6f8fa" rx="10"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#213e50" font-size="20">
+<text x="169" y="33" font-weight="bold">Insulated inlet</text><text x="459" y="33" font-weight="bold">Cooled section</text>
+<path fill="url(#insulation)" d="M46 64H293V78H46ZM46 142H293V156H46Z"/>
+<rect x="46" y="78" width="548" height="64" fill="url(#fluid)"/>
+<path stroke="#213e50" stroke-width="4" d="M46 78H594M46 142H594"/>
+<g stroke="#146880" stroke-width="3" marker-end="url(#arrow)">
+<path d="M332 75V47"/><path d="M332 145V173"/><path d="M389 75V47"/><path d="M389 145V173"/><path d="M446 75V47"/><path d="M446 145V173"/><path d="M503 75V47"/><path d="M503 145V173"/><path d="M560 75V47"/><path d="M560 145V173"/>
+<path d="M128 110H249"/><path d="M339 110H564"/></g>
+<text x="87" y="117">sCO₂</text>
+<path stroke="#435467" stroke-width="2" stroke-dasharray="5 4" d="M293 46V186"/>
+<g stroke="#146880" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"><path d="M47 182H287"/><path d="M299 182H589"/></g>
+<text x="167" y="215">Velocity develops</text><text x="445" y="215">Thermal development</text>
+</g></svg>
