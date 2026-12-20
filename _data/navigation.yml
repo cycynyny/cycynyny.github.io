@@ -23,5 +23,8 @@ main:
   - title: "People"
     url: /people/
 
+  - title: "CV"
+    url: /cv/
+
   - title: "Outside the Office"
     url: /outside/
