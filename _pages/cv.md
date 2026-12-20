@@ -33,9 +33,9 @@ Graduate Teaching Assistant, Mechanical and Aerospace Engineering, 2018–2022
 
 - **Principal investigator** · Thermal response in small-scale rocket systems, CSU RSCA Grant, $7,656 (2026–2027)
 - **Co-principal investigator** · Launchpad Chico, a university–high school rocketry partnership, University Foundation Governors’ Award, $11,590 (2026–2027)
-- **Co-principal investigator** · AI literacy across the mechanical and mechatronic engineering and advanced manufacturing curriculum, Chico State AI Curriculum Challenge, $15,000 (2025)
+- **Co-principal investigator** · AI literacy across the mechanical and mechatronic engineering and advanced manufacturing curriculum, Chico State AI Curriculum Challenge, $12,000 (2025)
 
-[Research and outreach projects](/research/)
+[Research](/research/) · [Outreach](/outreach/)
 
 ## Selected publications
 

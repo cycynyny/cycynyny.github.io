@@ -39,7 +39,7 @@ Students interested in thermal-fluids or rocketry research are welcome to email 
 - **May 2026**  CRAC is building a VR experience as part of a Strategic Investment for Innovation in Academic Affairs project, with a $2,000 equipment budget and stipends for four students.
 - **May 2026**  Co-authored a [paper on fin flutter in high-powered rocketry](/publication/2026-c4-fin-flutter), presented by students at the AIAA ASCEND 2026 Conference.
 - **May 2026**  Awarded a 2026–2027 [CSU RSCA Grant](/research/#thermal-response-in-small-scale-rocket-systems) ($7,656) as principal investigator.
-- **Apr 2026**  Received the University Foundation Governors’ Award ($11,590) as co-PI of [Launchpad Chico](/research/#launchpad-chico), a university–high school rocketry partnership.
+- **Apr 2026**  Received the University Foundation Governors’ Award ($11,590) as co-PI of [Launchpad Chico](/outreach/#launchpad-chico), a university–high school rocketry partnership.
 - **Apr 2026**  Received an Honorable Mention for the Early Career Community Engagement Award, CSU Chico Office of Civic Engagement.
 
 [Earlier news](/news/)

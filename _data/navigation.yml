@@ -4,14 +4,9 @@
 # links. Removing a link prevents it from showing in the header, but does not
 # prevent it from being included in the site.
 #
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
 
 main:
-  - title: "Home"
-    url: /
-
-  - title: "Research & Outreach"
+  - title: "Research"
     url: /research/
 
   - title: "Publications"
@@ -20,11 +15,11 @@ main:
   - title: "Teaching"
     url: /teaching/
 
+  - title: "Outreach"
+    url: /outreach/
+
   - title: "People"
     url: /people/
-
-  - title: "CV"
-    url: /cv/
 
   - title: "Outside the Office"
     url: /outside/
