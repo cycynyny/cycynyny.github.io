@@ -9,13 +9,21 @@ My work at Chico State brings together thermal-fluid research, engineering educa
 
 ## Thermal fluids and rocketry
 
-### Thermal response in small-scale rocket systems
+### Thermal behavior of solid rocket motors
+{: #thermal-response-in-small-scale-rocket-systems}
 
 *CSU Research, Scholarship and Creative Activity (RSCA) Grant · 2026–2027 · $7,656 · Principal investigator*
 
-This project studies how temperatures change during flight in small rockets built by Chico State students. It pairs flight measurements with engineering models to see how closely the models match what students observe.
+When does the outside of a solid rocket motor reach its highest temperature? At Chico State, I study how heat moves through the motor casing during and after firing. Dr. Dennis O’Connor and I co-advise undergraduate honors researchers Saira Gill and Alex Chavez on this project.
 
-Undergraduates in the Chico Rocketry and Aerospace Club help collect and analyze the data. The project also brings real flight data into upper-division aerospace coursework, giving students practice interpreting real experimental data.
+In Fall 2026, Saira and Alex developed a transient thermal model in ANSYS Mechanical and examined how mesh resolution and time step affected their predictions. In their preliminary simulation, the outer casing reached its peak temperature about eight seconds after the applied heating ended.
+
+<figure style="display:block;width:100%;max-width:620px;margin:1.5em auto;text-align:center;">
+  <a href="/images/rsca-temperature-7-5s.png" aria-label="View the full-resolution temperature contour"><img src="/images/rsca-temperature-7-5s.png" width="1420" height="680" alt="Simulated motor cross section at 7.5 seconds. The inner surface is hotter than the outer casing." style="display:block;width:100%;height:auto;margin:0 auto;"></a>
+  <figcaption style="margin-top:0.6em;text-align:center;"><em>Figure 1. Predicted temperature distribution at the end of heating (7.5 s). Preliminary simulation by Saira Gill and Alex Chavez.</em></figcaption>
+</figure>
+
+In Spring 2027, we plan to compare the model’s predictions with temperature measurements from static tests. We also plan to conduct flight tests later at the 2027 Intercollegiate Rocket Engineering Competition (IREC).
 
 ### Student research and presentations
 
@@ -31,7 +39,7 @@ Near the pseudocritical temperature, a small temperature change can cause a larg
 
 <figure style="display:block;width:100%;max-width:620px;margin:1.5em auto;text-align:center;">
   <img src="/images/sco2-entrance-regions.svg?v=2" alt="Black arrows show supercritical CO₂ flowing from an insulated inlet into a cooled tube. Blue arrows show heat leaving the wall downstream of the dashed line." style="display:block;width:100%;height:auto;margin:0 auto;">
-  <figcaption style="margin-top:0.6em;text-align:center;"><em>Figure 1. Schematic of the computational domain for supercritical CO₂ cooling in a horizontal circular tube.</em></figcaption>
+  <figcaption style="margin-top:0.6em;text-align:center;"><em>Figure 2. Schematic of the computational domain for supercritical CO₂ cooling in a horizontal circular tube.</em></figcaption>
 </figure>
 
 ### Where does the flow become fully developed?
