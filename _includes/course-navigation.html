@@ -1,0 +1,118 @@
+<style>
+  #site-nav .course-nav { position: relative; }
+  #site-nav .course-nav > a {
+    pointer-events: auto;
+    cursor: pointer;
+    margin-right: 0;
+    padding-right: 1.7rem;
+  }
+  #site-nav .course-picker > summary {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 1.7rem;
+    height: 100%;
+    cursor: pointer;
+    list-style: none;
+    display: grid;
+    place-items: center;
+    color: var(--global-masthead-link-color);
+  }
+  .course-picker > summary::-webkit-details-marker { display: none; }
+  .course-picker > summary::after {
+    content: "";
+    width: .36rem;
+    height: .36rem;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+  .course-picker[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+  #site-nav .course-links {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    background: var(--global-bg-color);
+    border: 1px solid var(--global-border-color);
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.12);
+    padding: .25rem;
+    width: max-content;
+    max-width: calc(100vw - 3rem);
+  }
+  #site-nav .course-links a {
+    margin: 0;
+    padding: .65rem .8rem;
+    font-size: .9rem;
+    line-height: 1.35;
+    color: var(--global-masthead-link-color);
+    font-weight: normal;
+    border: 0;
+    white-space: normal;
+    pointer-events: auto;
+    cursor: pointer;
+  }
+  #site-nav .course-links a::before { display: none; }
+  #site-nav .course-links a[aria-current] { font-weight: bold; color: var(--global-text-color); }
+  #site-nav .course-links a:hover, #site-nav .course-links a:focus-visible {
+    color: var(--global-text-color);
+    background: var(--global-border-color);
+  }
+  #site-nav .hidden-links:has(.course-picker[open]) {
+    width: min(22rem, calc(100vw - 2rem));
+    max-height: 75vh;
+    overflow-y: auto;
+  }
+  #site-nav .hidden-links .course-picker > summary { width: 2.5rem; height: 2.5rem; }
+  #site-nav .hidden-links .course-nav > a { padding-right: 2.6rem; }
+  #site-nav .hidden-links .course-links {
+    position: static;
+    transform: none;
+    width: auto;
+    padding: 0 0 0 .6em;
+    border: 0;
+    box-shadow: none;
+  }
+</style>
+<script>
+(() => {
+  const item = document.querySelector('#site-nav .course-nav');
+  if (!item) return;
+  const picker = item.querySelector('details');
+  const toggle = picker.querySelector('summary');
+  let timer;
+  const close = () => { clearTimeout(timer); picker.open = false; };
+  item.addEventListener('pointerenter', e => {
+    if (e.pointerType !== 'mouse' || item.closest('.hidden-links')) return;
+    clearTimeout(timer);
+    timer = setTimeout(() => { picker.open = true; }, 100);
+  });
+  item.addEventListener('pointerleave', e => {
+    if (e.pointerType !== 'mouse' || item.closest('.hidden-links')) return;
+    clearTimeout(timer);
+    if (!picker.querySelector(':focus-visible')) timer = setTimeout(close, 180);
+  });
+  toggle.addEventListener('click', () => clearTimeout(timer));
+  picker.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' && e.target === toggle) {
+      e.preventDefault();
+      picker.open = true;
+      picker.querySelector('a').focus();
+    }
+  });
+  item.addEventListener('focusout', e => {
+    if (!item.contains(e.relatedTarget)) close();
+  });
+  document.addEventListener('pointerdown', e => {
+    if (!item.contains(e.target)) close();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && picker.open) {
+      if (picker.contains(document.activeElement)) toggle.focus();
+      close();
+    }
+  });
+})();
+</script>

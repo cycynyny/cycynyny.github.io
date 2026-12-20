@@ -14,8 +14,19 @@
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item {% if page.url contains link.url and link.url != '/' %}selected{% endif %}">
+            <li class="masthead__menu-item {% if link.url == '/teaching/' %}course-nav {% endif %}{% if page.url contains link.url and link.url != '/' %}selected{% endif %}">
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
+              {% if link.url == '/teaching/' %}
+                <details class="course-picker">
+                  <summary aria-label="Teaching courses"></summary>
+                  <div class="course-links">
+                    {% assign nav_courses = site.teaching | where_exp: "course", "course.venue contains 'California State University, Chico'" | sort: "url" %}
+                    {% for course in nav_courses %}
+                      <a href="{{ course.url | relative_url }}"{% if page.url == course.url %} aria-current="page"{% endif %}>{{ course.title | markdownify | strip_html | strip }}</a>
+                    {% endfor %}
+                  </div>
+                </details>
+              {% endif %}
             </li>
           {% endfor %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">
@@ -27,3 +38,4 @@
     </div>
   </div>
 </div>
+{% include course-navigation.html %}
