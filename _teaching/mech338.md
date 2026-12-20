@@ -12,7 +12,20 @@ Where will a heater run hottest? How long will a hot part take to cool in water?
 
 ## Engineering problem-solving
 
-I work through examples with students, deriving equations from energy balances and asking them to check intermediate results. Before using a single temperature to describe a cooling metal sphere, for example, we ask whether its center and surface cool at nearly the same rate. Students use the Biot number to test that assumption.
+Can a single temperature describe a cooling sphere? In class, I ask students to predict how the center and surface temperatures change when two spheres of the same size, one polystyrene and one copper, cool under the same conditions.
+
+The Biot number compares the resistance to conduction inside the sphere with the resistance to convection at its surface. When it is below 0.1, we can usually treat the temperature as uniform throughout the sphere as it cools. This approximation is called the lumped capacitance method.
+
+<div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:1.25em;margin:1.4em auto;max-width:820px;">
+  <figure style="display:block;flex:1.25 1 300px;min-width:0;max-width:420px;margin:0;text-align:center;">
+    <a href="/images/mech338-cooling-spheres.webp" aria-label="Enlarge the lecture sketch comparing two cooling spheres"><img src="/images/mech338-cooling-spheres.webp" width="1065" height="998" alt="The center of the polystyrene sphere stays warmer than its surface. In copper the center and surface temperature curves nearly coincide." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+    <figcaption style="margin-top:0.6em;"><em>From my lecture notes. The center (blue) and surface (black) cool together in copper under the conditions shown.</em></figcaption>
+  </figure>
+  <figure style="display:block;flex:1 1 270px;min-width:0;max-width:350px;margin:0;text-align:center;">
+    <a href="/images/mech338-biot-calculation.webp" aria-label="Enlarge the handwritten brass sphere calculation"><img src="/images/mech338-biot-calculation.webp" width="1104" height="1644" alt="Handwritten solution for a brass sphere in a water bath. A Biot number of 0.018 justifies using a single temperature, estimated at 166.4 °F after two minutes." style="display:block;width:100%;height:auto;margin:0 auto;"></a>
+    <figcaption style="margin-top:0.6em;"><em>In Homework 5, a student checks the same assumption for a brass sphere before predicting its temperature after two minutes. Shared anonymously with permission.</em></figcaption>
+  </figure>
+</div>
 
 ## Thermal design of a finned electric water heater
 
