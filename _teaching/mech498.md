@@ -8,21 +8,40 @@ date: 2026-08-01
 location: "Chico, CA"
 ---
 
-I first taught this technical elective in Fall 2026, and it will be offered again in Spring 2027. I developed it to connect mechanical engineering students with the aerospace industry. Drawing on my background in aerospace engineering, the course introduces the fundamentals of jet propulsion while demonstrating how core mechanical engineering concepts are applied to real aerospace systems.
+I developed this elective for mechanical engineering students who want to understand how jet engines work. When I first taught it in Fall 2026, all 25 students were new to aerospace engineering. We started with concepts they already knew from thermodynamics and fluid mechanics. By the end of the semester, their task was to design a turbojet engine for supersonic cruise.
 
-## Topics Covered
+## From fundamentals to propulsion systems
 
-- Gas thermodynamics, one-dimensional compressible flow, and isentropic relations
-- Fanno and Rayleigh flow, and normal and oblique shocks
-- Boundary layer fundamentals
-- Jet engine performance and propulsive, thermal, and overall efficiency
-- Thermodynamic cycle analysis of ramjets, turbojets, and turbofans
-- Component analysis of inlets and diffusers, compressors, combustion chambers, turbines, and nozzles
-- Axial compressor design using velocity triangles and the Euler turbomachinery equation
+I often begin with a question students can reason through before reaching for an equation. Why did turbojets replace propellers for high-speed flight? What happens as the blade tips approach the speed of sound? Students use hand calculations and MATLAB to test their predictions and explain the results.
 
-## Course Project
+- **Thermodynamics.** Stagnation properties, conservation laws, entropy, and component losses.
+- **Compressible flow.** Isentropic, Fanno, and Rayleigh flow, normal and oblique shocks, and boundary layers.
+- **Engine performance.** Ramjet, turbojet, and turbofan cycles, propulsion efficiency, and aircraft range.
+- **Turbomachinery.** Compressor and turbine work, velocity triangles, and axial compressor design.
 
-Each student completes an individual jet engine design project: designing a turbojet engine for supersonic cruise and sizing the first stage of its axial compressor.
+## Selected teaching examples
+
+### Ramjet performance
+
+Does the flight speed that maximizes specific thrust also minimize fuel consumption per unit of thrust? Students compare the peaks of the blue curves with the lowest points of the orange curves. They then investigate how losses in the inlet, combustion chamber, and nozzle affect engine performance.
+
+<figure style="display:block;width:100%;max-width:620px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech498-ramjet.webp" aria-label="Enlarge ramjet performance plot"><img src="/images/mech498-ramjet.webp" width="1600" height="1199" alt="For each of three maximum temperatures, specific thrust peaks at a lower Mach number than the minimum in thrust-specific fuel consumption." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>Specific thrust (blue, left axis) and thrust-specific fuel consumption (orange, right axis) versus flight Mach number. Line styles distinguish three maximum temperatures.</em></figcaption>
+</figure>
+
+### Axial compressor aerodynamics
+
+How does the same airflow look to an observer moving with a rotor blade and one standing beside the engine? Students draw velocity triangles in both frames of reference, then use them to explain how the rotor transfers energy to the air and how the stator redirects the flow.
+
+<figure style="display:block;width:100%;max-width:620px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech498-compressor.webp" aria-label="Enlarge compressor velocity diagram"><img src="/images/mech498-compressor.webp" width="1600" height="1089" alt="Velocity triangles at the rotor inlet and exit show the relationship between absolute velocity, blade speed, and relative velocity. The stator turns the flow toward the axial direction." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>Velocity triangles through an axial compressor stage. Black arrows show absolute velocity, teal arrows show velocity relative to the rotor, and orange arrows show blade speed.</em></figcaption>
+</figure>
+
+## Final design project
+
+Each student designs a turbojet for supersonic cruise and sizes the first stage of its axial compressor. Students build a MATLAB Live Script to evaluate their design against the project requirements. In a technical report, they explain their assumptions, document the constraints, and defend their design choices.
 
 ## Course Details
 
