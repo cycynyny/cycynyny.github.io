@@ -48,7 +48,7 @@ In MECH 498, students follow a prescribed engineering documentation format for h
 My goal is to help students develop the discipline and attention to detail that professional engineering practice demands.
 
 <figure style="display:block;width:100%;max-width:620px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech498-engineering-documentation.png" aria-label="Enlarge the handwritten engineering analysis"><img src="/images/mech498-engineering-documentation.png" width="1601" height="898" alt="Handwritten ideal-gas entropy derivation with uppercase explanations, a boxed result, and an interpretation on a temperature–entropy diagram." style="display:block;width:100%;height:auto;margin:0 auto;"></a>
+  <a href="/images/mech498-engineering-documentation.webp" aria-label="Enlarge the handwritten engineering analysis"><img src="/images/mech498-engineering-documentation.webp" width="1082" height="984" alt="Handwritten problem statement, labeled sketch of an oblique shock reflecting from a wall, and the first steps of the solution with a numbered equation." style="display:block;width:100%;height:auto;margin:0 auto;"></a>
   <figcaption style="margin-top:0.6em;"><em>An example of handwritten engineering analysis from MECH 498, illustrating the documentation standards expected throughout the course. Reproduced with student permission.</em></figcaption>
 </figure>
 
