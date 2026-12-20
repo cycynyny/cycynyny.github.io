@@ -2,6 +2,7 @@
 title: "MECH 338 -- Heat Transfer"
 collection: teaching
 type: "Undergraduate course"
+teaching_term: "Teaching since Fall 2024"
 permalink: /teaching/mech338
 venue: "California State University, Chico, Department of Mechanical and Mechatronic Engineering and Advanced Manufacturing"
 date: 2024-08-01

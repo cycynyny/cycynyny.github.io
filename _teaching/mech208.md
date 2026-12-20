@@ -2,6 +2,7 @@
 title: "MECH 208 -- Introduction to Technical Computing"
 collection: teaching
 type: "Undergraduate course"
+teaching_term: "Teaching since Fall 2024"
 permalink: /teaching/mech208
 venue: "California State University, Chico, Department of Mechanical and Mechatronic Engineering and Advanced Manufacturing"
 date: 2024-08-01

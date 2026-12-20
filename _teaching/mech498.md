@@ -2,6 +2,7 @@
 title: "MECH 498 -- Introduction to Aerospace Propulsion"
 collection: teaching
 type: "Undergraduate elective"
+teaching_term: "Developed and first offered Fall 2026"
 permalink: /teaching/mech498
 venue: "California State University, Chico, Department of Mechanical and Mechatronic Engineering and Advanced Manufacturing"
 date: 2026-08-01
