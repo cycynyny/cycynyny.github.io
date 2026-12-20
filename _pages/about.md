@@ -20,7 +20,7 @@ My [research](/research/) focuses on **thermal-fluid sciences and aerospace syst
 
 Undergraduate research is central to my work. My [students](/people/) use computational fluid dynamics to predict how high a rocket will fly, design airbrakes to control its ascent, and investigate how rocket fins vibrate. They present their findings at national and international conferences and co-author [research papers](/publications/).
 
-If you’re a student interested in thermal-fluids or rocketry research, I invite you to [email me](mailto:ychao@csuchico.edu).
+Students interested in undergraduate research in thermal-fluid sciences or rocketry are welcome to [contact me by email](mailto:ychao@csuchico.edu).
 
 ## Education
 
