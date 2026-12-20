@@ -39,6 +39,19 @@ How does the same airflow look to an observer moving with a rotor blade and one 
   <figcaption style="margin-top:0.6em;"><em>Velocity triangles through an axial compressor stage. Black arrows show absolute velocity, teal arrows show velocity relative to the rotor, and orange arrows show blade speed.</em></figcaption>
 </figure>
 
+## Engineering documentation and professional practice
+
+During my graduate studies at Embry-Riddle Aeronautical University, I learned from professors who brought decades of industry experience into the classroom. Their emphasis on precision, consistency, and professional engineering documentation continues to influence how I teach.
+
+In MECH 498, students follow a prescribed engineering documentation format for homework assignments and project reports. Handwritten work requires uppercase lettering, complete problem statements, clearly organized calculations, and appropriate references. Students are expected to minimize errors and present their work with sufficient clarity for another engineer to follow and verify their reasoning.
+
+My goal is to help students develop the discipline and attention to detail that professional engineering practice demands.
+
+<figure style="display:block;width:100%;max-width:620px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech498-engineering-documentation.png" aria-label="Enlarge the handwritten engineering analysis"><img src="/images/mech498-engineering-documentation.png" width="1601" height="898" alt="Handwritten ideal-gas entropy derivation with uppercase explanations, a boxed result, and an interpretation on a temperature–entropy diagram." style="display:block;width:100%;height:auto;margin:0 auto;"></a>
+  <figcaption style="margin-top:0.6em;"><em>An example of handwritten engineering analysis from MECH 498, illustrating the documentation standards expected throughout the course. Reproduced with student permission.</em></figcaption>
+</figure>
+
 ## Final design project
 
 Each student designs a turbojet for supersonic cruise and sizes the first stage of its axial compressor. Students build a MATLAB Live Script to evaluate their design against the project requirements. In a technical report, they explain their assumptions, document the constraints, and defend their design choices.
