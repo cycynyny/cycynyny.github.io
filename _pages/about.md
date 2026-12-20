@@ -31,6 +31,10 @@ Students interested in thermal-fluids or rocketry research are welcome to email 
 
 ## News
 
+- **Dec 2026**  Published a [journal article on thermal entrance length in supercritical CO₂ internal flow](https://doi.org/10.2514/1.T7535) in the *Journal of Thermophysics and Heat Transfer*.
+- **Dec 2026**  Completed the inaugural offering of MECH 498 – Introduction to Aerospace Propulsion, a new technical elective I developed for mechanical engineering students at Chico State.
+- **Nov 2026**  Accompanied three undergraduate researchers to ASME IMECE 2026 in Vancouver, Canada, where they presented three conference papers on aerodynamic drag modeling, airbrake design, and aerospace component failure.
+- **Nov 2026**  Selected as a recipient of the NSF-sponsored ASME IMECE 2026 Rising Stars Travel Grant.
 - **Jun 2026**  Served as faculty advisor for the CRAC team at IREC 2026; the team placed 23rd of 141 in the 10,000-foot COTS category, its best finish to date ([Chico State Today](https://today.csuchico.edu/chico-state-rocketry-team-soars-to-best-ever-finish-at-international-competition/)).
 - **May 2026**  CRAC is building a VR experience as part of a Strategic Investment for Innovation in Academic Affairs project, with a $2,000 equipment budget and stipends for four students.
 - **May 2026**  Co-authored a [paper on fin flutter in high-powered rocketry](/publication/2026-c4-fin-flutter), presented by students at the AIAA ASCEND 2026 Conference.
