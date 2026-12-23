@@ -44,7 +44,7 @@ course_overviews:
   }
 
   .teaching-course-title {
-    font-weight: 600;
+    font-weight: 400;
   }
 
   .teaching-course-description {
@@ -58,20 +58,13 @@ course_overviews:
     margin-top: 0.15em;
     font-size: 0.85em;
   }
-
-  .teaching-previous summary {
-    cursor: pointer;
-  }
-
-  .teaching-previous ul {
-    margin: 0.5em 0 1em;
-    padding-inline-start: 1.25em;
-  }
 </style>
 
 {% assign courses = site.teaching | reverse %}
 {% assign chico_courses = courses | where_exp: "course", "course.venue contains 'California State University, Chico'" %}
 {% assign previous_courses = courses | where_exp: "course", "course.venue contains 'Embry-Riddle Aeronautical University'" %}
+
+<p>I want students to reason through a problem before they reach for an equation. They sketch the system, state their assumptions, and decide whether an answer is physically plausible, working both by hand and in MATLAB. The problems come from applications such as jet engines, electric vehicles, and heat exchangers. I ask students to present their work clearly enough that another engineer could follow and check it.</p>
 
 <h2 class="teaching-group-heading">Chico State</h2>
 <ul class="teaching-course-list">
@@ -90,17 +83,15 @@ course_overviews:
 </ul>
 
 {% if previous_courses.size > 0 %}
-  <details class="teaching-previous">
-    <summary>Previous teaching at Embry-Riddle Aeronautical University</summary>
-    <ul class="teaching-course-list">
-      {% for course in previous_courses %}
-        {% assign overview = page.course_overviews[course.url] %}
-        <li>
-          <a class="teaching-course-title" href="{{ course.url | relative_url }}">{{ course.title | markdownify | strip_html | strip }}</a>
-          {% if overview.description %}<span class="teaching-course-description">{{ overview.description }}</span>{% endif %}
-          {% if overview.details %}<span class="teaching-course-details">{{ overview.details }}</span>{% endif %}
-        </li>
-      {% endfor %}
-    </ul>
-  </details>
+  <h2 class="teaching-group-heading">Embry-Riddle Aeronautical University</h2>
+  <ul class="teaching-course-list">
+    {% for course in previous_courses %}
+      {% assign overview = page.course_overviews[course.url] %}
+      <li>
+        <a class="teaching-course-title" href="{{ course.url | relative_url }}">{{ course.title | markdownify | strip_html | strip }}</a>
+        {% if overview.description %}<span class="teaching-course-description">{{ overview.description }}</span>{% endif %}
+        {% if overview.details %}<span class="teaching-course-details">{{ overview.details }}</span>{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
 {% endif %}
