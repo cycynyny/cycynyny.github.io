@@ -57,12 +57,12 @@ Students tested four grid spacings. One student extended the study to six, incre
 
 Using the fin base temperature from the two-dimensional model, students applied one-dimensional fin theory. In the example below, the two methods agreed on the heat loss from the fin to within 0.25%. Students still needed the full plate model to locate the hot spot between fins.
 
-<figure style="display:block;width:100%;max-width:555px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech338-fin-theory.webp" aria-label="Enlarge fin temperature profiles"><img src="/images/mech338-fin-theory.webp" width="1377" height="911" loading="lazy" alt="Fin temperature profiles. The centerline, surface, and average temperatures closely follow the one-dimensional prediction from base to tip." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+<figure style="display:block;width:100%;max-width:740px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech338-fin-profiles.webp" aria-label="Enlarge fin temperature profiles"><img src="/images/mech338-fin-profiles.webp" width="1377" height="911" loading="lazy" alt="Fin temperature profiles. The centerline, surface, and average temperatures closely follow the one-dimensional prediction from base to tip." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>Temperature along the fin, from the base at 0 mm to the tip at 6 mm.</em></figcaption>
 </figure>
 
-*The three student plots are reproduced anonymously with permission. Select any figure to enlarge it.*
+*The three student plots are reproduced anonymously with permission. The fin temperature plot’s legend was reformatted for readability. Select any figure to enlarge it.*
 
 ## Student perspectives
 
