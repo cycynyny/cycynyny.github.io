@@ -19,29 +19,44 @@ I use representative operating conditions to help students develop a sense of sc
 
 ## MATLAB Challenges
 
-Selected labs include a required MATLAB Challenge. Every student attempts it, and I award partial credit for progress toward a solution. The following examples come from my Fall 2026 course materials.
+Selected labs include a required MATLAB Challenge. Every student attempts it, and I award partial credit for progress toward a solution.
 
-### Calibrating a flight model
+In Lab 7, students use numerical optimization and root finding to compare two flight models. In Lab 8, they use logical indexing to check vehicle speed, battery charge, and motor temperature before calculating how much energy an electric vehicle can recover during braking.
 
-Two seconds after launch, a vehicle is 12 meters above the ground. The ideal model puts it higher. Students use the measurement to calibrate the model, then apply numerical optimization and root finding to determine how the correction changes the peak height and landing time.
+In a later lab, students integrate velocity readings to estimate a rocket’s position and use numerical differentiation to estimate acceleration from the same data.
 
-<figure style="display:block;width:100%;max-width:540px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech208-flight.webp" aria-label="Enlarge flight model comparison"><img src="/images/mech208-flight.webp" width="1600" height="1200" loading="lazy" alt="The calibrated trajectory passes through the measurement at two seconds, peaks lower, and reaches the ground sooner than the ideal trajectory." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
-  <figcaption style="margin-top:0.6em;"><em>Week 7. The black star marks the measurement used to calibrate the blue curve. The dashed red curve shows the ideal prediction.</em></figcaption>
-</figure>
+## Selected student work
 
-### Regenerative braking in an electric vehicle
+These excerpts from three Fall 2026 MATLAB Live Scripts are shared anonymously with permission.
 
-Would a motor with greater regenerative braking capacity always recover more energy during braking? Students use logical indexing to check vehicle speed, battery charge, and motor temperature across 12 braking events. They distinguish events where the motor limits energy recovery from those where the control system disables regenerative braking altogether.
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 310px),1fr));gap:1.5em;margin:1.4em 0;">
+  <div style="min-width:0;">
+    <h3 style="margin:0 0 .65em;text-align:center;font-size:1em;">Lab 7: Flight model calibration</h3>
+    <figure style="display:block;width:100%;margin:0;text-align:left;">
+      <a href="/images/mech208-student-lab7.webp" aria-label="Enlarge flight model comparison"><img src="/images/mech208-student-lab7.webp" width="1600" height="1200" loading="lazy" alt="The calibrated trajectory passes through the measurement at two seconds, peaks lower, and reaches the ground sooner than the ideal trajectory." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+      <figcaption style="margin-top:.6em;text-align:left;">The calibrated model passes through the measured height of 12 m at 2 s. It predicts landing about 0.72 s earlier than the ideal model.</figcaption>
+    </figure>
+  </div>
+  <div style="min-width:0;">
+    <h3 style="margin:0 0 .65em;text-align:center;font-size:1em;">Lab 12: Rocket motion</h3>
+    <figure style="display:block;width:100%;margin:0;text-align:left;">
+      <a href="/images/mech208-student-lab12.webp" aria-label="Enlarge rocket velocity and position plots"><img src="/images/mech208-student-lab12.webp" width="1600" height="1200" loading="lazy" alt="Velocity peaks at 40 meters per second at seven seconds and stays positive. Position increases throughout the ten-second interval." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+      <figcaption style="margin-top:.6em;text-align:left;">The rocket slows after 7 s but continues to climb. Its velocity stays positive, so each interval adds to its altitude.</figcaption>
+    </figure>
+  </div>
+</div>
 
-## Numerical integration and rocket flight
+### Lab 8: Regenerative braking in an electric vehicle
 
-A rocket slows down after seven seconds. Is it still climbing? In the Week 12 lab, students integrate a series of velocity readings to estimate position. They then use numerical differentiation to estimate acceleration from the same data.
+Raising the motor’s recovery limit from 0.65 to 0.90 kWh increased total stored energy by 14.77% across 12 braking events. Why did only two events account for the entire gain?
 
-<figure style="display:block;width:100%;max-width:540px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech208-rocket.webp" aria-label="Enlarge rocket velocity and position plots"><img src="/images/mech208-rocket.webp" width="1600" height="1200" loading="lazy" alt="Velocity peaks at 40 meters per second at seven seconds and stays positive. Position increases throughout the ten-second interval." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
-  <figcaption style="margin-top:0.6em;"><em>Week 12. After the velocity peaks, the rocket continues to gain altitude at a decreasing rate.</em></figcaption>
-</figure>
+**Student explanation**
+
+> “Increasing motor capacity improves recovery only during events 2 and 11. These events are eligible and exceed the original motor capacity. Disabled events remain disabled because the operating limits are unchanged. Other eligible events already recover their full potential energy, so increasing motor capacity does not improve their recovery.”
+
+**AI disclosure from the same submission**
+
+> “ChatGPT helped me understand how logical indexing is used in Section 4, Tasks 2 and 5 to select eligible braking events, keep disabled events at zero, and limit energy recovery to the motor's capacity without using if statements or loops”
 
 ## Responsible use of artificial intelligence
 
