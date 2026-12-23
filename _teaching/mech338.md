@@ -48,7 +48,7 @@ The model predicted a maximum temperature of 110.7 °C for a bare plate. Adding 
 
 Students tested four grid spacings. One student extended the study to six, increasing the number of nodes from 27 to 14,721. The predicted peak temperature changed by just 0.85 °C. For deciding whether the plate stayed below 100 °C, the original grid was sufficient.
 
-<figure style="display:block;width:100%;max-width:545px;margin:1.4em auto;text-align:center;">
+<figure style="display:block;width:100%;max-width:740px;margin:1.4em auto;text-align:center;">
   <a href="/images/mech338-grid-refinement.webp" aria-label="Enlarge grid refinement plot"><img src="/images/mech338-grid-refinement.webp" width="1299" height="849" loading="lazy" alt="Grid refinement plot. The maximum temperature approaches 82.53 °C as the spacing decreases from 1 to 0.03125 mm." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>Each point represents a separate calculation. The finest grid is on the left.</em></figcaption>
 </figure>
