@@ -14,13 +14,10 @@ course_overviews:
     description: "Students learn MATLAB by calibrating a flight model, analyzing regenerative braking, and estimating rocket altitude from velocity data."
     details: "Lecture and lab · Requires MATH 121"
   /teaching/erau-heat-transfer:
-    description: "Introduces conduction, convection, and radiation through engineering applications."
-    details: "Instructor of record, Spring 2022–Spring 2024 · Graduate teaching assistant, Fall 2020–Spring 2021"
+    details: "Instructor of record as a Ph.D. student, Spring 2022–Spring 2024 · Graduate teaching assistant, Fall 2020–Spring 2021"
   /teaching/erau-intermediate-heat-transfer:
-    description: "A graduate course on advanced heat transfer, with an emphasis on analytical methods and engineering applications."
     details: "Graduate teaching assistant · Fall 2019 and Spring 2020"
   /teaching/erau-jet-propulsion:
-    description: "Applies thermodynamics and fluid mechanics to air-breathing jet engines."
     details: "Graduate teaching assistant · Spring 2018–Spring 2019"
 ---
 
@@ -28,6 +25,11 @@ course_overviews:
   .teaching-group-heading {
     margin: 1.15em 0 0.5em;
     font-size: 1.15em;
+  }
+
+  .teaching-group-note {
+    margin: 0 0 0.6em;
+    font-size: 0.95em;
   }
 
   .teaching-course-list {
@@ -83,7 +85,8 @@ course_overviews:
 </ul>
 
 {% if previous_courses.size > 0 %}
-  <h2 class="teaching-group-heading">Embry-Riddle Aeronautical University</h2>
+  <h2 class="teaching-group-heading">Teaching as a graduate student</h2>
+  <p class="teaching-group-note">I taught or assisted with these courses during my graduate studies at Embry-Riddle Aeronautical University.</p>
   <ul class="teaching-course-list">
     {% for course in previous_courses %}
       {% assign overview = page.course_overviews[course.url] %}
