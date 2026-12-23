@@ -55,7 +55,29 @@ My goal is to help students develop the discipline and attention to detail that 
 
 ## Final design project
 
-Each student designs a turbojet for supersonic cruise and sizes the first stage of its axial compressor. Students build a MATLAB Live Script to evaluate their design against the project requirements. In a technical report, they explain their assumptions, document the constraints, and defend their design choices.
+Each student designs a turbojet to deliver 50 kN of thrust at Mach 2 and an altitude of 11 km. Students build a MATLAB Live Script to evaluate the engine cycle and size the first compressor stage. In a technical report, they explain their assumptions and defend their design choices.
+
+### Which inlet preserves more total pressure?
+
+One student compared a pitot inlet with a wedge inlet. The pitot inlet slows the flow through a single normal shock. The wedge splits the compression between an oblique shock and a normal shock, reducing the total pressure loss.
+
+<figure style="display:block;width:100%;max-width:660px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech498-project-inlet.webp" aria-label="Enlarge the inlet pressure recovery plot"><img src="/images/mech498-project-inlet.webp" width="1129" height="743" loading="lazy" alt="The wedge inlet recovery curve peaks at 16.4 degrees and stays above the horizontal pitot inlet line throughout the 6 to 20 degree range." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>The best wedge angle in the student’s study was 16.4°. At that angle the inlet recovered 87.6% of the freestream total pressure, compared with 69.9% for the pitot inlet.</em></figcaption>
+</figure>
+
+### How does the flow change from hub to tip?
+
+The student found an eight-stage compressor design that met all seven requirements. None of the designs tested met them with fewer stages. The first-stage rotor turns at one angular speed, but its tip travels faster than its hub. The velocity triangles show how the flow meets the blade at each radius.
+
+<figure style="display:block;width:100%;max-width:740px;margin:1.4em auto;text-align:center;">
+  <a href="/images/mech498-project-rotor.webp" aria-label="Enlarge the rotor sections and velocity triangles"><img src="/images/mech498-project-rotor.webp" width="1299" height="1299" loading="lazy" alt="Rotor blade sections with inlet and exit velocity triangles at the hub, mean radius, and tip. Blade speed increases from 289 to 369 to 448 m/s." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>The three rotor sections use the same velocity scale. Green arrows show blade speed, blue arrows show absolute velocity, and orange arrows show velocity relative to the blade.</em></figcaption>
+</figure>
+
+The design passed all seven required checks. When the student examined the stator from hub to tip, a concern emerged. The de Haller number, a measure of how much the flow slows through the blade row, fell from 0.738 at the mean radius to 0.692 at the hub. The 0.72 minimum applied only at the mean radius, but the lower hub value flagged a risk of flow separation.
+
+*Figures and results from a Fall 2026 student project, shared anonymously with permission. Select either figure to enlarge it.*
 
 ## Course Details
 
