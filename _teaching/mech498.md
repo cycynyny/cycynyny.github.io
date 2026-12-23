@@ -15,10 +15,10 @@ I developed this elective for mechanical engineering students who want to unders
 
 I often begin with a question students can reason through before reaching for an equation. Why did turbojets replace propellers for high-speed flight? What happens as the blade tips approach the speed of sound? Students use hand calculations and MATLAB to test their predictions and explain the results.
 
-- **Thermodynamics.** Stagnation properties, conservation laws, entropy, and component losses.
-- **Compressible flow.** Isentropic, Fanno, and Rayleigh flow, normal and oblique shocks, and boundary layers.
-- **Engine performance.** Ramjet, turbojet, and turbofan cycles, propulsion efficiency, and aircraft range.
-- **Turbomachinery.** Compressor and turbine work, velocity triangles, and axial compressor design.
+- **Thermodynamics.** Stagnation properties, conservation laws, entropy, and losses.
+- **Compressible flow.** Isentropic, Fanno, and Rayleigh flow, shocks, and boundary layers.
+- **Engine performance.** Ramjet, turbojet, and turbofan cycles, efficiency, and range.
+- **Turbomachinery.** Velocity triangles, blade work, and axial compressor design.
 
 ## Selected teaching examples
 
