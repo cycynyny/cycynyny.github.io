@@ -91,7 +91,7 @@ course_overviews:
     {% for course in previous_courses %}
       {% assign overview = page.course_overviews[course.url] %}
       <li>
-        <a class="teaching-course-title" href="{{ course.url | relative_url }}">{{ course.title | markdownify | strip_html | strip }}</a>
+        <span class="teaching-course-title">{{ course.title | markdownify | strip_html | strip }}</span>
         {% if overview.description %}<span class="teaching-course-description">{{ overview.description }}</span>{% endif %}
         {% if overview.details %}<span class="teaching-course-details">{{ overview.details }}</span>{% endif %}
       </li>
