@@ -38,6 +38,11 @@ layout: default
           <p class="course-term"><em>{{ page.type | escape }} · {{ page.teaching_term | escape }}</em></p>
         {% elsif page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' and page.authors %}
+          <p>{% include publication-details.html item=page %}</p>
+          {% if page.paperurl and page.paperurl != empty %}
+            <p><a href="{{ page.paperurl | escape_once }}">{% if page.doi %}DOI {{ page.doi }}{% elsif page.publication_status %}Conference program{% else %}Conference proceedings{% endif %}</a></p>
+          {% endif %}
         {% elsif page.collection == 'publications' and page.publication_status %}
           <p>{{ page.publication_status | escape }} · <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }}</p>
         {% elsif page.venue and page.date %}

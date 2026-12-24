@@ -1,0 +1,4 @@
+{{ include.item.authors | escape | replace: 'Y. Chao', '<strong>Y. Chao</strong>' }}<br>
+<cite>{{ include.item.venue | escape }}</cite>, {{ include.item.details | escape }}
+{% if include.item.publication_status %}<br><em>{{ include.item.publication_status | escape }}</em>{% endif %}
+{% if include.item.abstract_archive_url %} · <a href="{{ include.item.abstract_archive_url | escape_once }}">Abstract archive</a>{% endif %}

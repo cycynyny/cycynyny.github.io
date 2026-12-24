@@ -5,11 +5,29 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 <style>
+.publication-nav { display:flex; flex-wrap:wrap; gap:.4em 1.2em; font-size:.94em; }
+.publication-nav a { white-space:nowrap; position:relative; }
+@media (min-width: 48.01em) {
+  /* Clip the divider before the first link on any wrapped line. */
+  .publication-nav { overflow:clip; overflow-clip-margin:4px; }
+  .publication-nav a + a::before {
+    content:"";
+    position:absolute;
+    inset-inline-start:-.6em;
+    top:50%;
+    transform:translateY(-50%);
+    height:1em;
+    border-inline-start:1px solid var(--content-rule);
+    pointer-events:none;
+  }
+}
+
+  .publication-nav { margin-bottom: 1em; }
+  .publication-group-heading { scroll-margin-top: 5rem; }
+  .publication-list li { overflow-wrap: anywhere; }
+  .publication-list__title { text-wrap: pretty; }
+
   .publication-list {
     margin: 0 0 1.5em;
     padding-inline-start: 1.25em;
@@ -20,7 +38,7 @@ author_profile: true
   }
 
   .publication-list li + li {
-    margin-top: 0.6em;
+    margin-top: 0.9em;
   }
 
   .publication-list__title {
@@ -32,15 +50,21 @@ author_profile: true
   }
 </style>
 
-{% assign publications = site.publications | reverse %}
-{% if site.publication_category %}
-  {% for category in site.publication_category %}
-    {% assign entries = publications | where: "category", category[0] %}
-    {% if entries.size > 0 %}
-      <h2 class="publication-group-heading">{{ category[1].title }}</h2>
-      {% include publication-list.html entries=entries %}
-    {% endif %}
+<nav class="publication-nav" aria-label="Publication sections">
+  {% for group in site.publication_category %}
+    {% assign entries = site.publications | where: "category", group[0] %}
+    {% if entries.size > 0 %}<a href="#{{ group[1].title | slugify }}">{{ group[1].title }}</a>{% endif %}
   {% endfor %}
-{% else %}
-  {% include publication-list.html entries=publications %}
+</nav>
+{% if site.author.googlescholar %}
+  <div class="wordwrap">For citation information, see my <a href="{{ site.author.googlescholar | escape_once }}">Google Scholar profile</a>.</div>
 {% endif %}
+
+{% assign publications = site.publications | sort: "publication_order" %}
+{% for group in site.publication_category %}
+  {% assign entries = publications | where: "category", group[0] %}
+  {% if entries.size > 0 %}
+    <h2 class="publication-group-heading" id="{{ group[1].title | slugify }}">{{ group[1].title }}</h2>
+    {% include publication-list.html entries=entries %}
+  {% endif %}
+{% endfor %}
