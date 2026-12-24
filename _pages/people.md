@@ -119,8 +119,8 @@ In March 2026, Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen wer
 | John Elliott | B.S. Mechatronic Engineering | Airbrake CFD and drag analysis |
 | Parker Truscott | B.S. Mechanical Engineering | Airbrake CFD and drag analysis |
 | Ariana McAvoy | B.S. Mechanical Engineering | Surrogate drag modeling for rocketry |
-| Saira Gill | B.S. Mechatronic Engineering | Fin flutter and elliptical fin design |
-| Alex Chavez | B.S. Mechanical Engineering | Fin flutter and modal analysis |
+| [Saira Gill](https://www.linkedin.com/in/sairarkgill/) | B.S. Mechatronic Engineering | Rocket motor thermal analysis, fin flutter, and elliptical fin design |
+| [Alex Chavez](https://www.linkedin.com/in/alexchavez1125/) | B.S. Mechanical Engineering | Rocket motor thermal analysis, fin flutter, and modal analysis |
 | Enrique Borgzinner | B.S. Mechanical Engineering | Apogee prediction modeling |
 | Pablo Adame | B.S. Mechanical Engineering | Simulation lead |
 

@@ -18,7 +18,7 @@ At Chico State, I work with undergraduate researchers and the Chico Rocketry and
 
 *CSU RSCA Grant · 2026–2027 · $7,656 · Principal investigator*
 
-A rocket motor’s outer casing can keep warming after the heat source shuts off. Heat stored in the liner continues to move outward. Alex Chavez and Saira Gill are studying this delay in their MECH 499H honors project, which I co-advise with Dr. Dennis O’Connor.
+A rocket motor’s outer casing can keep warming after the heat source shuts off. Heat stored in the liner continues to move outward. [Alex Chavez](https://www.linkedin.com/in/alexchavez1125/) and [Saira Gill](https://www.linkedin.com/in/sairarkgill/) are studying this delay in their MECH 499H honors project, which I co-advise with Dr. Dennis O’Connor.
 
 In Fall 2026, Alex and Saira built a transient thermal model in ANSYS Mechanical. They applied heat for the first 7.5 seconds of a 60-second simulation. Preliminary simulations indicated that the outer casing would reach its peak temperature of 34.75 °C at 15.94 seconds, about 8.4 seconds after heating ended.
 
