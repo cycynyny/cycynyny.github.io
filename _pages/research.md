@@ -110,15 +110,29 @@ At Chico State, I plan to investigate how upstream conditions affect heat transf
 
 [View all publications →](/publications/)
 
-## Engineering Education
+## Engineering education and AI literacy
+{: #engineering-education}
+
+A rocket is slowing down, but its altitude is still increasing. Is there a bug in the MATLAB code? In my introductory computing course, students can answer that question by checking the sign of the vertical velocity. As long as it remains positive, the rocket is still climbing.
+
+Suppose an AI tool suggests changing the code so that altitude falls as the rocket slows. What evidence would a student use to challenge that advice?
 
 ### AI literacy in the engineering curriculum
 
-*Chico State Office of Faculty Development · AI Curriculum Challenge · Fall 2025 · $12,000 · Co-principal investigator*
+*AI Curriculum Challenge · Chico State Office of Faculty Development · Fall 2025 · $12,000 · Co-PI*
 {: .research-funding}
 
-I co-led a project to integrate AI literacy across the mechanical engineering, mechatronic engineering, and advanced manufacturing curriculum. In MECH 208, I redesigned programming labs so that AI acts as a coach rather than an answer key. Guided prompts, expected-output comparisons, and common-error diagnostics help students debug on their own, building confidence in independent coding while reducing unproductive trial and error and answer copying.
+I co-led a project to integrate AI literacy across mechanical engineering, mechatronic engineering, and advanced manufacturing. In [MECH 208](/teaching/mech208), I redesigned MATLAB labs to give students practice checking their own results. Students may ask AI tools to explain an error message or suggest another approach. They document which tool they used and how it helped and remain responsible for explaining why their solution works.
 
+<figure style="max-width:790px;margin:1.5em auto;">
+  <a href="/images/engineering-judgment.svg"><img src="/images/engineering-judgment.svg" width="528" height="244" style="display:block;width:100%;height:auto;" alt="Developing engineering judgment across the curriculum. MECH 208 students check that altitude increases while vertical velocity is positive. MECH 338 students test whether grid refinement changes the conclusion about the 100 °C limit. MECH 498 students explain inlet pressure recovery using the shock pattern."></a>
+</figure>
+
+In [MECH 338](/teaching/mech338), students test whether a finer computational grid changes a thermal design decision. In the [MECH 498](/teaching/mech498) propulsion project, students choose the equations and make their own design decisions. If they consult an AI tool, they explain how they checked, changed, or rejected its suggestions.
+
+### Research directions
+
+Does predicting a physical trend before running a program help students catch errors in AI-generated code? I am particularly interested in whether students carry that habit into unfamiliar engineering problems when they work without AI assistance.
 
 ## Outreach
 
