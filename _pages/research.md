@@ -33,32 +33,52 @@ In Spring 2027, we plan to compare the model’s predictions with temperature me
 
 ## Supercritical CO₂ heat transfer
 
-How far must carbon dioxide travel through a tube before its inlet conditions stop influencing local heat transfer? During my graduate research at Embry-Riddle Aeronautical University, I used computational fluid dynamics (CFD) to study this question for supercritical carbon dioxide (sCO₂) cooling in horizontal tubes.
+Engineers designing compact heat exchangers for supercritical carbon dioxide (sCO₂) need to know how far downstream the inlet affects heat transfer. One approach is to look for the point where the heat transfer coefficient levels off. Near the pseudocritical temperature, however, fluid properties change so rapidly that the coefficient can keep changing long after the inlet’s influence has faded.
 
-Near the pseudocritical temperature, a small temperature change can cause a large change in fluid properties. As a result, the local heat transfer coefficient can keep changing even after the influence of the inlet has faded.
+In my doctoral research at Embry-Riddle Aeronautical University, I used computational fluid dynamics (CFD) to distinguish these effects in horizontal tubes. I examined two distances, each measured from a different starting point.
 
-<figure style="display:block;width:100%;max-width:620px;margin:1.5em auto;text-align:center;">
-  <img src="/images/sco2-entrance-regions.svg?v=2" alt="Black arrows show supercritical CO₂ flowing from an insulated inlet into a cooled tube. Blue arrows show heat leaving the wall downstream of the dashed line." style="display:block;width:100%;height:auto;margin:0 auto;">
-  <figcaption style="margin-top:0.6em;text-align:center;"><em>Figure 2. Schematic of the computational domain for supercritical CO₂ cooling in a horizontal circular tube.</em></figcaption>
+<figure style="max-width:620px;margin:1.5em auto;text-align:center;">
+  <a href="/images/sco2-entrance-regions.svg?v=2" aria-label="Open full-size figure. Insulated inlet followed by uniform wall cooling in a horizontal tube."><img src="/images/sco2-entrance-regions.svg?v=2" alt="Insulated inlet followed by uniform wall cooling in a horizontal tube." style="display:block;width:100%;height:auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>The velocity profile develops in the insulated inlet. The thermal entrance region begins at the dashed line, where cooling starts.</em></figcaption>
 </figure>
 
-### Where does the flow become fully developed?
+### How much tube length is enough?
 
-**Before cooling begins**, the velocity profile develops along the insulated inlet. My [hydrodynamic development study](https://doi.org/10.1080/10407782.2023.2287534) found that this process required about 60 tube diameters under the cooling conditions studied. A shorter inlet could affect the heat transfer predictions downstream.
+In [our study of the insulated inlet](https://doi.org/10.1080/10407782.2023.2287534), the velocity profile needed about 60 tube diameters (60D) to develop under the conditions we studied. Shortening this section could change the predicted heat transfer downstream.
 
-**Once cooling begins**, a second question arises. How do we decide when the thermal entrance region ends? In a [2025 study](https://doi.org/10.2514/6.2025-2844), we found that the usual estimate of 10 tube diameters could be too short. In one low-heat-flux case, the estimated length reached about 35 diameters using a 1% convergence criterion.
+The second distance begins where cooling starts. Here, the usual estimate of 10D for thermal development could be too short. In [one low-heat-flux case](https://doi.org/10.2514/6.2025-2844), the thermal entrance region extended about 35D when we used a 1% tolerance.
 
-Our [2026 paper on criterion sensitivity](https://doi.org/10.2514/1.T7535) compared four ways of identifying thermal development. We examined how the estimated length changes when we track wall temperature or heat transfer coefficient against bulk temperature or enthalpy.
+<figure style="max-width:790px;margin:1.5em auto;text-align:center;">
+  <a href="/images/sco2-coefficient.png" aria-label="Open full-size figure. Heat transfer coefficients for different inlet temperatures converge to a common downstream curve with a peak near the pseudocritical temperature."><img src="/images/sco2-coefficient.png" alt="Heat transfer coefficients for different inlet temperatures converge to a common downstream curve with a peak near the pseudocritical temperature." style="display:block;width:100%;height:auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>Each colored segment represents a different inlet temperature. Excluding the developing region reveals a common downstream curve. The heat transfer coefficient h still peaks near the pseudocritical temperature (dashed line). Adapted from Chao et al. (2026), Fig. 2a–b.</em></figcaption>
+</figure>
 
-### How reliable is the comparison with experiments?
+### Where does the inlet’s influence end?
 
-The same CFD solution can appear to agree more or less closely with an experiment depending on which temperatures enter the heat transfer calculation. My [work on model validation](https://doi.org/10.1115/1.4051637) showed why researchers should match the measurement locations and averaging methods used in the experiment.
+We look for the first point where the heat transfer coefficient comes within a chosen tolerance of the downstream curve and stays there. How much does that choice matter?
+
+In [our 2026 study](https://doi.org/10.2514/1.T7535), we compared four methods. We tracked either wall temperature or the heat transfer coefficient against bulk temperature or bulk enthalpy. For the 6 mm tube cooled at 8 MPa, the two fits shown below gave different results near the pseudocritical temperature.
+
+<figure style="max-width:790px;margin:1.5em auto;text-align:center;">
+  <a href="/images/sco2-tolerance.png" aria-label="Open full-size figure. The estimated entrance length peaks near 58 diameters for the temperature fit at 1% tolerance. The enthalpy fit shows a smoother trend."><img src="/images/sco2-tolerance.png" alt="The estimated entrance length peaks near 58 diameters for the temperature fit at 1% tolerance. The enthalpy fit shows a smoother trend." style="display:block;width:100%;height:auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>Each marker gives the estimated thermal entrance length in tube diameters. The dashed lines mark the pseudocritical inlet condition and the 10D benchmark. Both panels use the same simulations and tolerances. Adapted from Chao et al. (2026), Fig. 4.</em></figcaption>
+</figure>
+
+Near the peak in the left panel, a 1% tolerance gave an entrance length of about 58D, more than seven times the estimate at 5%. Using bulk enthalpy produced a smoother trend. That difference matters when choosing the length of a test section.
+
+### Comparing simulations with experiments
+
+Two researchers can calculate different heat transfer coefficients from the same CFD solution simply by choosing different wall temperature measurements. In [our validation study](https://doi.org/10.1115/1.4051637), we showed why it matters to sample the simulation at the experimental measurement locations and apply the same averaging procedure.
 
 ### Collaborative research
 
 In studies led by Nicholas C. Lopes, I contributed to investigations of [thermal boundary conditions](https://doi.org/10.1016/j.ijheatfluidflow.2024.109310), [water-cooled heat exchangers](https://doi.org/10.2514/1.T7211), and [neural networks and heat transfer correlations](https://doi.org/10.1016/j.applthermaleng.2024.125360).
 
-[View all publications](/publications/)
+### Research directions at Chico State
+
+At Chico State, I plan to investigate how upstream conditions affect heat transfer farther along a cooled tube and how experiments can distinguish those effects from changes in fluid properties.
+
+[View all publications →](/publications/)
 
 ## Engineering Education
 
