@@ -171,8 +171,8 @@ I welcome opportunities to collaborate with faculty, researchers, and industry p
 <script>
 (function () {
   function followLegacyOutreachLink() {
-    var oldLink = document.querySelector('.outreach-moved:target');
-    if (oldLink) window.location.replace(oldLink.href);
+    var oldLink = document.getElementById(window.location.hash.slice(1));
+    if (oldLink && oldLink.classList.contains('outreach-moved')) window.location.replace(oldLink.href);
   }
   followLegacyOutreachLink();
   window.addEventListener('hashchange', followLegacyOutreachLink);
