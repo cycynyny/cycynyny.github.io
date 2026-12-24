@@ -79,7 +79,7 @@ The design passed all seven required checks. When the student examined the stato
 
 *Figures and results from a Fall 2026 student project, shared anonymously with permission. Select either figure to enlarge it.*
 
-## Course Details
+## Course details
 
 - **Units:** 3
 - **First offered:** Fall 2026

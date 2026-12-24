@@ -17,7 +17,7 @@ I developed a series of MATLAB Live Scripts that put equations, code, and plots 
 
 I use representative operating conditions to help students develop a sense of scale. A program can run without errors and still predict an implausible cooling time. I want students to notice that and know where to look for the cause.
 
-## MATLAB Challenges
+## MATLAB challenges
 
 Selected labs include a required MATLAB Challenge. Every student attempts it, and I award partial credit for progress toward a solution.
 
@@ -66,7 +66,7 @@ Students may use generative AI on MATLAB Challenges to debug code, clarify unfam
 
 In course evaluations from Fall 2024 through Spring 2026, students described how worked examples helped them get started on lab assignments. Some also wanted more time in lecture to follow what each line of code did.
 
-## Topics Covered
+## Topics covered
 
 - MATLAB fundamentals, arrays, and matrix operations
 - Functions, logical indexing, conditionals, and loops
@@ -74,7 +74,7 @@ In course evaluations from Fall 2024 through Spring 2026, students described how
 - Linear systems, root finding, and optimization
 - Numerical integration, differentiation, and ordinary differential equations
 
-## Course Details
+## Course details
 
 - **Units:** 3 (one lecture and two lab sections)
 - **Offered:** Every semester since Fall 2024

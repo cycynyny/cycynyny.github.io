@@ -68,7 +68,7 @@ Using the fin base temperature from the two-dimensional model, students applied 
 
 In course evaluations from Fall 2024 through Spring 2026, students often described how working through examples helped them understand where equations come from and when to use them. They also valued connections to current engineering problems. On MATLAB assignments, some students appreciated the freedom to develop their own solutions, while others wanted more guided practice before working independently.
 
-## Topics Covered
+## Topics covered
 
 - Conduction: steady-state and transient analysis, including numerical methods for 2D problems
 - Convection: internal and external flows, forced and natural
@@ -77,7 +77,7 @@ In course evaluations from Fall 2024 through Spring 2026, students often describ
 - Heat exchangers: LMTD and NTU methods
 - Fins and extended surfaces
 
-## Course Details
+## Course details
 
 - **Units:** 3 (1 lecture + 1 activity section)
 - **Offered:** Every semester since Fall 2024
