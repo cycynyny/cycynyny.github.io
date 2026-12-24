@@ -72,6 +72,7 @@ html:has(#people-viewer[open]) { overflow:hidden; }
 <p><strong>May 2026 · AIAA ASCEND, Washington, D.C.</strong><br>Saira Gill and Benjamin Nelson presented their research on elliptical rocket fins. Alex Chavez joined them to answer questions about the simulations.</p>
 <p><strong>April 2026 · CSU Statewide Student Research Competition, San José, CA</strong><br>At San José State University, Chico State’s team presented a model that uses aerodynamic drag to predict a rocket’s maximum altitude.</p>
 <p><strong>March 2026 · Student Research and Creative Project Symposium, Chico, CA</strong><br>The rocket flight modeling team earned <a href="https://www.csuchico.edu/graduatestudies/events/student-research-symposium/2026-top-presenters.shtml">first place in its undergraduate session</a> at Chico State and qualified for the statewide competition.</p>
+<p><strong>November 2025 · ASME IMECE, Memphis, TN</strong><br>Enrique Borgzinner presented research on rocket apogee prediction, and David Nguiffo presented a study on vibration-based detection of defects in metal additive manufacturing.</p>
 <p><strong>Fall 2025 · Chico State Student Awards for Research &amp; Creativity</strong><br>Alex Chavez received a Catalyst award for research on fin flutter and vibration. John Elliott received a travel award to attend ASME IMECE in Memphis.</p>
 <p><a href="/publications/#conference-papers">View conference papers →</a></p>
 <h3>Student-led technical mentorship</h3>
@@ -112,7 +113,7 @@ box.ontouchend=e=>{const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45
 <p class="people-entry"><b>Benjamin Nelson</b><span class="people-degree">B.S. Mechanical Engineering</span><span>Dr. O’Connor and I jointly advised Benjamin on his research into rocket fin flutter. He is pursuing a master’s degree at the University of Minnesota Twin Cities.</span></p>
 <p class="people-entry"><b>David Nguiffo</b><span class="people-degree">MBA</span><span>David was first author of an AIAA SciTech 2026 paper on turbulence modeling for aerodynamic noise prediction. He also co-authored studies of rocket airbrakes and structural testing.</span></p>
 <h3>Class of 2025</h3>
-<p class="people-entry"><b>Forest Siewert</b><span class="people-degree">B.S. Mechanical Engineering</span><span>Dr. O’Connor and I jointly advised Forest. I guided his CFD simulations of Tesla-type valves designed to reduce backflow in rotary detonation engines. Forest presented at ASME SSDM and IMECE in 2025 and is pursuing a Ph.D. at the University of Utah.</span></p>
+<p class="people-entry"><b>Forest Siewert</b><span class="people-degree">B.S. Mechanical Engineering</span><span>Dr. O’Connor and I jointly advised Forest. I guided his CFD simulations of Tesla-type valves designed to reduce backflow in rotary detonation engines. Forest presented this research at ASME SSDM 2025 in Houston, TX and is pursuing a Ph.D. at the University of Utah.</span></p>
 <h2 id="research-collaborations"><span id="collaborators"></span>Research Collaborations</h2>
 <h3>Chico State</h3>
 <p>Dr. O’Connor was the primary advisor for the following students on our collaborative research projects.</p>
