@@ -5,6 +5,61 @@ permalink: /research/
 author_profile: true
 ---
 
+<style>
+/* Research archive only. Sizes scale with the site's base type. */
+#main .archive {
+  --research-heading: #303940;
+  --research-muted: #575f66;
+  --research-rule: #d6dce0;
+}
+html[data-theme="dark"] #main .archive {
+  --research-heading: #fff;
+  --research-muted: #e1e5e8;
+  --research-rule: #797f84;
+}
+#main .archive > h1.page__title {
+  font-size: 1.778em;
+  line-height: 1.18;
+  margin-bottom: .5em;
+  color: var(--research-heading);
+}
+#main .archive > h2 {
+  font-size: 1.5em;
+  line-height: 1.24;
+  margin: 1.25em 0 .5em;
+  color: var(--research-heading);
+}
+#main .archive > h2 ~ h2 {
+  border-top: 1px solid var(--research-rule);
+  margin-top: 1.65em;
+  padding-top: 1.05em;
+}
+#main .archive > h3 {
+  font-size: 1.222em;
+  line-height: 1.3;
+  margin: 1.55em 0 .42em;
+  color: var(--research-heading);
+}
+#main .archive > h2 + h3 { margin-top: .85em; }
+#main .archive > h3 + p, #main .archive > h2 + p { margin-top: 0; }
+#main .archive > p.research-project { margin: .72em 0; }
+#main .archive > h3 + p.research-project { margin-top: 0; }
+#main .archive > p.research-funding, #main .archive > figure > figcaption {
+  color: var(--research-muted);
+  font-size: .889em;
+  line-height: 1.45;
+}
+#main .archive > p.research-funding { margin-bottom: .85em; }
+#main .archive > p.research-funding + p { margin-top: 0; }
+@media (max-width: 48em) {
+  #main .archive > h1.page__title { font-size: 1.7em; }
+  #main .archive > h2 { font-size: 1.4em; }
+  #main .archive > h3 { font-size: 1.19em; }
+  #main .archive > h2 ~ h2 { margin-top: 1.35em; padding-top: .9em; }
+  #main .archive > p.research-funding, #main .archive > figure > figcaption { font-size: max(.9em, 15px); }
+}
+</style>
+
 My work at Chico State brings together thermal-fluid research, engineering education, and [hands-on outreach](/outreach/). I work with students through the Carroll A. Curtis Thermal-Fluids Laboratory and the Chico Rocketry and Aerospace Club (CRAC).
 
 <span id="thermal-fluids-and-rocketry"></span>
@@ -17,6 +72,7 @@ At Chico State, I work with undergraduate researchers and the Chico Rocketry and
 {: #thermal-response-in-small-scale-rocket-systems}
 
 *CSU RSCA Grant · 2026–2027 · $7,656 · Principal investigator*
+{: .research-funding}
 
 A rocket motor’s outer casing can keep warming after the heat source shuts off. Heat stored in the liner continues to move outward. [Alex Chavez](https://www.linkedin.com/in/alexchavez1125/) and [Saira Gill](https://www.linkedin.com/in/sairarkgill/) are studying this delay in their MECH 499H honors project, which I co-advise with Dr. Dennis O’Connor.
 
@@ -50,10 +106,13 @@ At both speeds studied, the predicted drag coefficient roughly doubled from full
 ### Other undergraduate research
 
 **Flight altitude.** Kyle Chen, Ariana McAvoy, Pablo Adame, and Enrique Borgzinner presented their [surrogate drag model](/publication/2026-c1-surrogate-drag) at the 2026 CSU Statewide Student Research Competition. Their model uses CFD results to estimate the highest altitude a rocket will reach.
+{: .research-project}
 
 **Fin flutter.** Saira Gill and colleagues modeled how elliptical rocket fins respond to aerodynamic forces. Alex Chavez received a 2025 Chico State Student Award for Research &amp; Creativity for this work and co-authored the [2026 AIAA ASCEND paper](/publication/2026-c4-fin-flutter).
+{: .research-project}
 
 **Structural failure.** Parker Truscott and colleagues compared a simplified model with finite element simulations to predict where a cantilever beam might fail under launch loads.
+{: .research-project}
 
 In November 2026, Chico State students presented the airbrake, drag modeling, and structural failure projects at ASME IMECE in Vancouver. [Meet the student researchers →](/people/#student-achievements)
 
@@ -111,6 +170,7 @@ At Chico State, I plan to investigate how upstream conditions affect heat transf
 ### AI literacy in the engineering curriculum
 
 *Chico State Office of Faculty Development · AI Curriculum Challenge · Fall 2025 · $12,000 · Co-principal investigator*
+{: .research-funding}
 
 I co-led a project to integrate AI literacy across the mechanical engineering, mechatronic engineering, and advanced manufacturing curriculum. In MECH 208, I redesigned programming labs so that AI acts as a coach rather than an answer key. Guided prompts, expected-output comparisons, and common-error diagnostics help students debug on their own, building confidence in independent coding while reducing unproductive trial and error and answer copying.
 
