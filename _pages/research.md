@@ -11,7 +11,21 @@ At Chico State, I direct the Carroll A. Curtis Thermal-Fluids Laboratory and co-
 
 <style>
 .research-nav { display:flex; flex-wrap:wrap; gap:.4em 1.2em; font-size:.94em; }
-.research-nav a { white-space:nowrap; }
+.research-nav a { white-space:nowrap; position:relative; }
+@media (min-width: 48.01em) {
+  /* Clip the divider before the first link on any wrapped line. */
+  .research-nav { overflow:clip; overflow-clip-margin:4px; }
+  .research-nav a + a::before {
+    content:"";
+    position:absolute;
+    inset-inline-start:-.6em;
+    top:50%;
+    transform:translateY(-50%);
+    height:1em;
+    border-inline-start:1px solid var(--content-rule);
+    pointer-events:none;
+  }
+}
 #main .archive > h2, .outreach-moved { scroll-margin-top:5rem; }
 .outreach-moved { display:none; }
 .outreach-moved:target { display:block; }
