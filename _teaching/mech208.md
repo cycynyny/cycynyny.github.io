@@ -31,14 +31,14 @@ These excerpts from three Fall 2026 MATLAB Live Scripts are shared anonymously w
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 310px),1fr));gap:1.5em;margin:1.4em 0;">
   <div style="min-width:0;">
-    <h3 style="margin:0 0 .65em;text-align:center;font-size:1em;">Lab 7: Flight model calibration</h3>
+    <h3 class="lab-heading">Lab 7: Flight model calibration</h3>
     <figure style="display:block;width:100%;margin:0;text-align:left;">
       <a href="/images/mech208-student-lab7.webp" aria-label="Enlarge flight model comparison"><img src="/images/mech208-student-lab7.webp" width="1600" height="1200" loading="lazy" alt="The calibrated trajectory passes through the measurement at two seconds, peaks lower, and reaches the ground sooner than the ideal trajectory." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
       <figcaption style="margin-top:.6em;text-align:left;">The calibrated model passes through the measured height of 12 m at 2 s. It predicts landing about 0.72 s earlier than the ideal model.</figcaption>
     </figure>
   </div>
   <div style="min-width:0;">
-    <h3 style="margin:0 0 .65em;text-align:center;font-size:1em;">Lab 12: Rocket motion</h3>
+    <h3 class="lab-heading">Lab 12: Rocket motion</h3>
     <figure style="display:block;width:100%;margin:0;text-align:left;">
       <a href="/images/mech208-student-lab12.webp" aria-label="Enlarge rocket velocity and position plots"><img src="/images/mech208-student-lab12.webp" width="1600" height="1200" loading="lazy" alt="Velocity peaks at 40 meters per second at seven seconds and stays positive. Position increases throughout the ten-second interval." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
       <figcaption style="margin-top:.6em;text-align:left;">The rocket slows after 7 s but continues to climb. Its velocity stays positive, so each interval adds to its altitude.</figcaption>

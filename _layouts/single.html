@@ -35,7 +35,7 @@ layout: default
         {% endif %}
         
         {% if page.collection == 'teaching' and page.teaching_term %}
-          <p style="font-size:0.9em;"><em>{{ page.type | escape }} · {{ page.teaching_term | escape }}</em></p>
+          <p class="course-term"><em>{{ page.type | escape }} · {{ page.teaching_term | escape }}</em></p>
         {% elsif page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.collection == 'publications' and page.publication_status %}
