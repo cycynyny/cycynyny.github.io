@@ -7,29 +7,55 @@ author_profile: true
 
 My work at Chico State brings together thermal-fluid research, engineering education, and [hands-on outreach](/outreach/). I work with students through the Carroll A. Curtis Thermal-Fluids Laboratory and the Chico Rocketry and Aerospace Club (CRAC).
 
-## Thermal fluids and rocketry
+<span id="thermal-fluids-and-rocketry"></span>
 
-### Thermal behavior of solid rocket motors
+## Aerospace engineering and rocketry
+
+At Chico State, I work with undergraduate researchers and the Chico Rocketry and Aerospace Club to study how rockets respond to heat, aerodynamic forces, and launch loads. Our recent projects follow a rocket from motor firing through its climb toward peak altitude.
+
+### Heat transfer through a rocket motor casing
 {: #thermal-response-in-small-scale-rocket-systems}
 
-*CSU Research, Scholarship and Creative Activity (RSCA) Grant · 2026–2027 · $7,656 · Principal investigator*
+*CSU RSCA Grant · 2026–2027 · $7,656 · Principal investigator*
 
-When does the outside of a solid rocket motor reach its highest temperature? At Chico State, I study how heat moves through the motor casing during and after firing. Dr. Dennis O’Connor and I co-advise undergraduate honors researchers Saira Gill and Alex Chavez on this project.
+A rocket motor’s outer casing can keep warming after the heat source shuts off. Heat stored in the liner continues to move outward. Alex Chavez and Saira Gill are studying this delay in their MECH 499H honors project, which I co-advise with Dr. Dennis O’Connor.
 
-In Fall 2026, Saira and Alex developed a transient thermal model in ANSYS Mechanical and examined how mesh resolution and time step affected their predictions. In their preliminary simulation, the outer casing reached its peak temperature about eight seconds after the applied heating ended.
+In Fall 2026, Alex and Saira built a transient thermal model in ANSYS Mechanical. They applied heat for the first 7.5 seconds of a 60-second simulation. Preliminary simulations indicated that the outer casing would reach its peak temperature of 34.75 °C at 15.94 seconds, about 8.4 seconds after heating ended.
 
-<figure style="display:block;width:100%;max-width:620px;margin:1.5em auto;text-align:center;">
-  <a href="/images/rsca-temperature-7-5s.png" aria-label="View the full-resolution temperature contour"><img src="/images/rsca-temperature-7-5s.png" width="1420" height="680" alt="Simulated motor cross section at 7.5 seconds. The inner surface is hotter than the outer casing." style="display:block;width:100%;height:auto;margin:0 auto;"></a>
-  <figcaption style="margin-top:0.6em;text-align:center;"><em>Figure 1. Predicted temperature distribution at the end of heating (7.5 s). Preliminary simulation by Saira Gill and Alex Chavez.</em></figcaption>
+<figure style="max-width:760px;margin:1.5em auto;text-align:center;">
+  <a href="/images/rocketry-casing.png" aria-label="Open full-size figure. Motor cross sections at 7.500 and 15.685 seconds on a shared scale from 21.951 to 62.800 °C. The casing warms as the inner surface cools."><img src="/images/rocketry-casing.png" alt="Motor cross sections at 7.500 and 15.685 seconds on a shared scale from 21.951 to 62.800 °C. The casing warms as the inner surface cools." style="display:block;width:100%;height:auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>At the end of heating, the inner surface is hotter than the outer casing. About eight seconds later, the temperature difference across the wall has narrowed. Both views share the same scale. ANSYS Mechanical 2026 R1 · Alex Chavez and Saira Gill · Fall 2026.</em></figcaption>
 </figure>
 
-In Spring 2027, we plan to compare the model’s predictions with temperature measurements from static tests. We also plan to conduct flight tests later at the 2027 Intercollegiate Rocket Engineering Competition (IREC).
+Alex and Saira also checked how the mesh and time step affected the predicted peak. The next step is to compare the simulated temperature history with measurements from static tests planned for Spring 2027.
 
-### Student research and presentations
+### How much do airbrakes change drag?
 
-- **Fin flutter in high-powered rocketry.** Alex Chavez received a 2025 Chico State Student Award for Research & Creativity for this work and co-authored the [2026 AIAA ASCEND paper](/publication/2026-c4-fin-flutter).
-- **Vibration-based detection of defects in metal additive manufacturing.** John Elliott was first author on the [2025 ASME IMECE paper](/publication/2025-c6-vibrational). A Chico State Student Award for Research & Creativity supported his conference travel.
-- **Surrogate drag modeling.** Pablo Adame, Ariana McAvoy, Enrique Borgzinner, and Kyle Chen presented the project at the [2026 CSU Statewide Student Research Competition](/people/#student-achievements). [Paper](/publication/2026-c1-surrogate-drag) · **Accepted** at ASME IMECE 2026.
+A rocket team can deploy airbrakes during ascent to limit how high the rocket climbs. To understand how much control the airbrakes provide, John Elliott and colleagues used computational fluid dynamics to simulate four deployment settings on the Chico State team’s rocket, SERVAL.
+
+<figure style="max-width:620px;margin:1.5em auto;text-align:center;">
+  <a href="/images/rocketry-pathlines.png" aria-label="Open full-size figure. Simulated flow paths around the partially deployed airbrakes on SERVAL."><img src="/images/rocketry-pathlines.png" alt="Simulated flow paths around the partially deployed airbrakes on SERVAL." style="display:block;width:100%;height:auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>Simulated airflow around SERVAL with the airbrakes 66% deployed. Elliott et al., ASME IMECE 2026, Fig. 7.</em></figcaption>
+</figure>
+
+At both speeds studied, the predicted drag coefficient roughly doubled from fully retracted to fully deployed. The reference area increased by only 8.6%. To predict drag, the team had to account for how the deployed airbrakes altered the flow around the rocket.
+
+<figure style="max-width:740px;margin:1.5em auto;text-align:center;">
+  <a href="/images/rocketry-drag.png" aria-label="Open full-size figure. From zero to full deployment, predicted drag coefficient rises from 0.369 to 0.733 at Mach 0.30 and from 0.377 to 0.762 at Mach 0.77."><img src="/images/rocketry-drag.png" alt="From zero to full deployment, predicted drag coefficient rises from 0.369 to 0.733 at Mach 0.30 and from 0.377 to 0.762 at Mach 0.77." style="display:block;width:100%;height:auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>Predicted drag coefficients from Elliott et al., ASME IMECE 2026, Table 5. Lines connect simulated cases.</em></figcaption>
+</figure>
+
+<span id="student-research-and-presentations"></span>
+
+### Other undergraduate research
+
+**Flight altitude.** Kyle Chen, Ariana McAvoy, Pablo Adame, and Enrique Borgzinner presented their [surrogate drag model](/publication/2026-c1-surrogate-drag) at the 2026 CSU Statewide Student Research Competition. Their model uses CFD results to estimate the highest altitude a rocket will reach.
+
+**Fin flutter.** Saira Gill and colleagues modeled how elliptical rocket fins respond to aerodynamic forces. Alex Chavez received a 2025 Chico State Student Award for Research &amp; Creativity for this work and co-authored the [2026 AIAA ASCEND paper](/publication/2026-c4-fin-flutter).
+
+**Structural failure.** Parker Truscott and colleagues compared a simplified model with finite element simulations to predict where a cantilever beam might fail under launch loads.
+
+In November 2026, Chico State students presented the airbrake, drag modeling, and structural failure projects at ASME IMECE in Vancouver. [Meet the student researchers →](/people/#student-achievements)
 
 ## Supercritical CO₂ heat transfer
 
