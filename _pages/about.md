@@ -2,7 +2,7 @@
 permalink: /
 title: "Yang Chao"
 chinese_name: "晁杨"
-share_title: "Yang Chao's Personal Website"
+share_title: "Dr. Yang Chao's Academic Website"
 excerpt: "About me"
 description: "Yang Chao, Assistant Professor of Mechanical and Mechatronic Engineering and Advanced Manufacturing at California State University, Chico. Research in thermal-fluid sciences, rocketry, and engineering education."
 author_profile: true
