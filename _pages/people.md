@@ -169,7 +169,6 @@ box.ontouchend=e=>{const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45
   function toggle(open){button.setAttribute('aria-expanded',String(open));}
   toggle(false);
   button.onclick=()=>toggle(!expanded());
-  // Handle these links before the theme applies its masthead-only scroll offset.
   nav.addEventListener('click',e=>{
     const a=e.target.closest('a');
     if(!a || e.button!==0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return;
