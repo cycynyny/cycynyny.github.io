@@ -66,7 +66,7 @@
   }
 }
 
-/* Current page: filled highlight. The side padding is taken out of the link's
+/* Current page: filled highlight (menu items only, not the site name). The side padding is taken out of the link's
    margin so the item keeps its width and the menu does not shift. */
 .masthead__menu-item.selected > a,
 .masthead__menu-item.selected > a:hover {
@@ -86,10 +86,6 @@
   &:before {
     display: none;
   }
-}
-
-.greedy-nav .visible-links .masthead__menu-item--lg.selected > a {
-  margin-left: -0.6rem;
 }
 
 /* Keep the Teaching arrow readable when it sits on the highlight */
