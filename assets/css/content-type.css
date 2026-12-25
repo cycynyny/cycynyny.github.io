@@ -38,14 +38,18 @@ html[data-theme="dark"] #main {
   margin-bottom: .5em;
   color: var(--content-heading);
 }
+/* Holds only 晁 and 杨; to show other characters, regenerate the font file. */
+@font-face {
+  font-family: "Noto Sans SC Name";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/noto-sans-sc-name-700.woff2") format("woff2");
+}
 #main .page__title-zh {
-  margin-left: .2em;
-  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
-  font-size: .8em;
-  font-weight: 400;
-  letter-spacing: .04em;
+  /* Chinese glyphs fill more of the em box; .9em looks level with the Latin capitals */
+  font-size: .9em;
+  font-family: "Noto Sans SC Name", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
   white-space: nowrap;
-  color: var(--content-detail, #7a8288);
 }
 #main :is(.archive, .page__content, .section-body) > h2 {
   font-size: var(--section-scale);
