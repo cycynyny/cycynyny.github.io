@@ -6,6 +6,8 @@
   --metal-dark: #6a757c;
   --metal-light: #e4e8ea;
   --marker: #7a3fb0;
+  --warning: #b3261e;
+  --warning-bg: #fcefed;
   display: block;
   width: 100%;
   max-width: 740px;
@@ -20,6 +22,8 @@ html[data-theme="dark"] #rotor-blade {
   --metal-light: #dfe5e8;
   --marker: #8a3fd0;
   --section-edge: #cfa6f5;
+  --warning: #ffc4bc;
+  --warning-bg: rgba(255, 130, 115, .16);
 }
 #rotor-blade[hidden] { display: none; }
 #rotor-blade :is(.blade-controls, .blade-values) { font-size: 15px; line-height: 1.4; }
@@ -35,8 +39,8 @@ html[data-theme="dark"] #rotor-blade {
 #rotor-blade input[type="range"] {
   display: block;
   width: 100%;
-  height: 32px;
-  margin: 0;
+  height: 28px;
+  margin: 8px 0 4px;
   padding: 0;
   background: transparent;
   border: 0;
@@ -59,7 +63,7 @@ html[data-theme="dark"] #rotor-blade {
 #rotor-blade :is(button, input):focus-visible { outline: 2px solid var(--global-link-color); outline-offset: 2px; }
 #rotor-blade .blade-views {
   display: grid;
-  grid-template-columns: minmax(0, 185px) minmax(0, 260px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 170px) minmax(0, 250px) minmax(0, 1fr);
   gap: 1em;
   align-items: center;
   margin-top: 1em;
@@ -79,7 +83,27 @@ html[data-theme="dark"] #rotor-blade {
 #rotor-blade dl { display: grid; grid-template-columns: auto auto; justify-content: space-between; gap: .5em .8em; white-space: nowrap; margin: 0; }
 #rotor-blade dt { margin: 0; font-weight: 400; color: var(--content-muted); }
 #rotor-blade dd { margin: 0; font-size: inherit; font-weight: 600; text-align: right; color: var(--content-heading); font-variant-numeric: tabular-nums; }
-#rotor-blade .blade-values p[data-value] { min-height: 4.2em; margin: .9em 0 0; font-size: inherit; color: var(--content-heading); }
+/* Always takes up its space, so the layout stays still when the warning appears */
+#rotor-blade .blade-warning {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  visibility: hidden;
+  margin: .9em 0 0;
+  padding: 7px 6px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  color: var(--warning);
+  background: var(--warning-bg);
+  border: 1px solid var(--warning);
+  border-radius: 4px;
+}
+#rotor-blade.stator-warning .blade-warning { visibility: visible; }
+#rotor-blade.stator-warning dd[data-value="stator"] { color: var(--warning); }
+#rotor-blade .blade-warning svg { flex: none; width: 17px; margin: 0; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 #rotor-blade .blade-key { display: flex; flex-direction: column; gap: .2em 1.4em; width: fit-content; margin: 0 auto 1.1em; font-size: inherit; color: var(--content-muted); }
 #rotor-blade .blade-key span::before { content: ""; display: inline-block; width: 20px; height: 3px; margin-right: .5em; vertical-align: middle; background: var(--line); }
 #rotor-blade figcaption { margin-top: .6em; text-align: center; }
@@ -87,7 +111,6 @@ html[data-theme="dark"] #rotor-blade {
   #rotor-blade .blade-views { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: .8em .4em; }
   #rotor-blade canvas { height: 340px; }
   #rotor-blade .blade-values { grid-column: 1 / -1; }
-  #rotor-blade .blade-values p[data-value] { min-height: 1.4em; }
 }
 @container (min-width: 480px) and (max-width: 690px) {
   #rotor-blade .blade-key { flex-direction: row; }

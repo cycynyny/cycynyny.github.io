@@ -101,7 +101,7 @@ The student found an eight-stage compressor design that met all seven requiremen
         <dt>Rotor de Haller (≥ 0.72)</dt><dd data-value="rotor"></dd>
         <dt>Stator de Haller (≥ 0.72)</dt><dd data-value="stator"></dd>
       </dl>
-      <p data-value="note"></p>
+      <p class="blade-warning"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.5 21h21L12 3Zm0 6.5V15m0 2.4v1.2"/></svg>Higher risk of stator separation</p>
     </div>
   </div>
   <figcaption><em>Rotor inlet is 1 and rotor exit is 2. Calculated from the project’s mean-radius design, assuming free vortex flow and constant axial velocity. Blade thickness and chord are schematic. The project applied the 0.72 de Haller criterion only at the mean radius.</em></figcaption>
