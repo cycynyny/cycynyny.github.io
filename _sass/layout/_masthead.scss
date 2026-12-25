@@ -66,16 +66,41 @@
   }
 }
 
-.masthead__menu-item.selected a {
-  color: var(--global-text-color);
+/* Current page: filled highlight. The side padding is taken out of the link's
+   margin so the item keeps its width and the menu does not shift. */
+.masthead__menu-item.selected > a,
+.masthead__menu-item.selected > a:hover {
+  color: #fff;
+  background: $info-color;
+  border-radius: $border-radius;
   font-weight: 700;
-  border-bottom: 2px solid var(--global-text-color);
-  pointer-events: none; /* Move this here */
-  cursor: default; /* Move this here too */
+  pointer-events: none;
+  cursor: default;
 }
 
-.masthead__menu-item.selected a:hover {
-  color: var(--global-text-color);
-  border-bottom: 2px solid var(--global-text-color);
-  /* No need to repeat pointer-events and cursor here */
+.greedy-nav .visible-links .masthead__menu-item.selected > a {
+  margin: 0 0.4rem;
+  padding-left: 0.6rem;
+  padding-right: 0.6rem;
+
+  &:before {
+    display: none;
+  }
+}
+
+.greedy-nav .visible-links .masthead__menu-item--lg.selected > a {
+  margin-left: -0.6rem;
+}
+
+/* Keep the Teaching arrow readable when it sits on the highlight */
+#site-nav .course-nav.selected > a {
+  padding-right: 1.7rem;
+}
+
+#site-nav .hidden-links .course-nav.selected > a {
+  padding-right: 2.6rem;
+}
+
+#site-nav .course-nav.selected .course-picker > summary {
+  color: #fff;
 }
