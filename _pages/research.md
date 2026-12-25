@@ -123,7 +123,7 @@ At both speeds studied, the predicted drag coefficient roughly doubled from full
 **Fin flutter.** Saira Gill and colleagues modeled how elliptical rocket fins respond to aerodynamic forces. Alex Chavez received a 2025 Chico State Student Award for Research &amp; Creativity for this work and co-authored the [2026 AIAA ASCEND paper](/publication/2026-c4-fin-flutter).
 {: .research-project}
 
-**Structural failure.** Parker Truscott and colleagues compared a simplified model with finite element simulations to predict where a cantilever beam might fail under launch loads.
+**Structural failure.** [Parker Truscott](https://www.linkedin.com/in/parker-truscott-5247212b0/) and colleagues compared a simplified model with finite element simulations to predict where a cantilever beam might fail under launch loads.
 {: .research-project}
 
 In November 2026, Chico State students presented the airbrake, drag modeling, and structural failure projects at ASME IMECE in Vancouver. [Meet the student researchers →](/people/#student-achievements)
