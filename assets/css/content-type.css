@@ -38,6 +38,18 @@ html[data-theme="dark"] #main {
   margin-bottom: .5em;
   color: var(--content-heading);
 }
+/* Holds only 晁 and 杨; to show other characters, regenerate the font file. */
+@font-face {
+  font-family: "Ma Shan Zheng Name";
+  font-weight: 400 700; /* single weight; stops browsers adding artificial bold */
+  font-display: swap;
+  src: url("../fonts/ma-shan-zheng-name.woff2") format("woff2");
+}
+#main .page__title-zh {
+  font-family: "Ma Shan Zheng Name", "PingFang SC", "Microsoft YaHei", sans-serif;
+  letter-spacing: -.07em;
+  white-space: nowrap;
+}
 #main :is(.archive, .page__content, .section-body) > h2 {
   font-size: var(--section-scale);
   line-height: 1.24;
