@@ -112,6 +112,6 @@ html[data-theme="dark"] #rotor-blade {
   #rotor-blade canvas { height: 340px; }
   #rotor-blade .blade-values { grid-column: 1 / -1; }
 }
-@container (min-width: 480px) and (max-width: 690px) {
+@container (min-width: 640px) and (max-width: 690px) {
   #rotor-blade .blade-key { flex-direction: row; }
 }

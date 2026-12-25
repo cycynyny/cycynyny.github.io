@@ -93,7 +93,7 @@ The student found an eight-stage compressor design that met all seven requiremen
     <canvas role="img" aria-label="Twisted rotor blade with the selected section outlined"></canvas>
     <svg viewBox="0 0 270 470" role="img" aria-label="Blade section at the selected radius with velocity triangles at the rotor inlet and exit"></svg>
     <div class="blade-values" aria-live="polite">
-      <p class="blade-key"><span style="--line: var(--absolute)">Absolute velocity, V</span><span style="--line: var(--relative)">Relative velocity, W</span><span style="--line: var(--blade)">Blade speed, U</span></p>
+      <p class="blade-key"><span style="--line: var(--absolute)">Absolute velocity, V (m/s)</span><span style="--line: var(--relative)">Relative velocity, W (m/s)</span><span style="--line: var(--blade)">Blade speed, U (m/s)</span></p>
       <dl>
         <dt>Blade speed (m/s)</dt><dd data-value="speed"></dd>
         <dt>Rotor flow turning (°)</dt><dd data-value="turning"></dd>
@@ -109,8 +109,6 @@ The student found an eight-stage compressor design that met all seven requiremen
 <script defer src="/assets/js/rotor-blade.js"></script>
 
 The design passed all seven required checks. When the student examined the stator from hub to tip, a concern emerged. The de Haller number, a measure of how much the flow slows through the blade row, fell from 0.738 at the mean radius to 0.692 at the hub. The 0.72 minimum applied only at the mean radius, but the lower hub value flagged a risk of flow separation.
-
-*Figures and results from a Fall 2026 student project, shared anonymously with permission. Select either figure to enlarge it.*
 
 ## Course details
 
