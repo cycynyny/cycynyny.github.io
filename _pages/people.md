@@ -19,6 +19,8 @@ author_profile: true
 @media(max-width:74em) {
   .people-layout { display:block; }
   .people-nav { position:sticky; top:var(--mast); z-index:8; background:var(--global-bg-color,#fff); border-bottom:1px solid var(--content-rule); max-height:calc(100dvh - var(--mast) - .5em); }
+  .people-layout .people-nav { overflow:visible; max-height:none; }
+  .people-nav #people-links { position:absolute; top:100%; inset-inline:0; background:var(--global-bg-color,#fff); border-bottom:1px solid var(--content-rule); max-height:calc(100dvh - var(--mast) - 4.5rem); overflow:auto; }
   .people-nav strong { display:none; }
   .people-nav button { display:flex; justify-content:space-between; align-items:center; text-align:left; gap:.3em; width:100%; min-height:44px; padding:.45em .1em; background:none; border:0; color:inherit; font:inherit; cursor:pointer; }
   .people-nav button::after { content:"▾"; }
@@ -167,7 +169,26 @@ box.ontouchend=e=>{const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45
   function toggle(open){button.setAttribute('aria-expanded',String(open));}
   toggle(false);
   button.onclick=()=>toggle(!expanded());
-  nav.addEventListener('click',e=>{if(e.target.closest('a'))toggle(false);});
+  // Handle these links before the theme applies its masthead-only scroll offset.
+  nav.addEventListener('click',e=>{
+    const a=e.target.closest('a');
+    if(!a || e.button!==0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return;
+    e.preventDefault();
+    e.stopPropagation();
+    toggle(false);
+    const target=headings[links.indexOf(a)];
+    if(location.hash!==a.hash)history.pushState(null,'',a.hash);
+    const offset=(mast?mast.offsetHeight:65)+button.offsetHeight+18;
+    const top=target?window.scrollY+target.getBoundingClientRect().top-offset:0;
+    window.scrollTo({top:top,behavior:'instant'});
+    const focusTarget=target||document.querySelector('h1');
+    if(focusTarget){
+      focusTarget.setAttribute('tabindex','-1');
+      focusTarget.focus({preventScroll:true});
+    }
+    update();
+  },true);
+  nav.addEventListener('focusout',e=>{if(e.relatedTarget&&!nav.contains(e.relatedTarget))toggle(false);});
   nav.addEventListener('keydown',e=>{if(e.key==='Escape'&&expanded()){toggle(false);button.focus();}});
   document.addEventListener('click',e=>{if(!nav.contains(e.target))toggle(false);});
   function resize(){
