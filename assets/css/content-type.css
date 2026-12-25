@@ -50,7 +50,7 @@ html[data-theme="dark"] #main {
   letter-spacing: -.07em;
   white-space: nowrap;
 }
-#main :is(.archive, .page__content, .section-body) > h2 {
+#main :is(.archive, .page__content, .section-body, .people-body) > h2 {
   font-size: var(--section-scale);
   line-height: 1.24;
   margin: 1.25em 0 .5em;
@@ -58,7 +58,7 @@ html[data-theme="dark"] #main {
   border-bottom: 0;
   padding-bottom: 0;
 }
-#main :is(.archive, .page__content, .section-body) > h2 ~ h2 {
+#main :is(.archive, .page__content, .section-body, .people-body) > h2 ~ h2 {
   border-top: 1px solid var(--content-rule);
   margin-top: 1.65em;
   padding-top: 1.05em;
@@ -92,8 +92,26 @@ html[data-theme="dark"] #main {
     --subsection-scale: 1.19em;
     --detail-scale: max(.9rem, 15px);
   }
-  #main :is(.archive, .page__content, .section-body) > h2 ~ h2 {
+  #main :is(.archive, .page__content, .section-body, .people-body) > h2 ~ h2 {
     margin-top: 1.35em;
     padding-top: .9em;
   }
+}
+/* Research and Publications: at this width the "On this page" list would run past the right edge */
+@media (max-width: 84em) {
+  #main .section-layout { margin-right: 0; }
+}
+/* Publications: space below the collapsed "On this page" bar */
+@media (max-width: 78.99em) {
+  #main .section-body > .wordwrap { margin-top: 1em; }
+}
+/* Course and publication pages: space between Previous/Next and the mobile footer */
+@media (max-width: 57.81em) {
+  #main .pagination { margin-bottom: 1.5em; }
+}
+#main .pagination .disabled { opacity: .45; }
+/* Desktop: darken the faint gray text (light mode) and lighten it (dark mode) */
+@media (min-width: 57.82em) {
+  html:not([data-theme="dark"]) :is(#main .pagination a, .page__footer, .page__footer .page__footer-copyright) { color: #575f66; }
+  html[data-theme="dark"] #main { --content-detail: var(--content-muted); }
 }
