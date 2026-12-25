@@ -34,7 +34,7 @@ author_profile: true
 .people-photos { display:flex; gap:1em; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:.6em; }
 .people-photos figure { display:block; min-width:min(100%, 17em); margin:0; flex:0 0 calc((100% - 2em)/3); scroll-snap-align:start; }
 .people-photos figure img { display:block; width:100%; aspect-ratio:1.5; object-fit:contain; margin:0; }
-.people-photos figcaption { margin:.4em 0 0; font-family:inherit; font-style:normal; }
+.people-photos figcaption { text-align:center; margin:.4em 0 0; font-family:inherit; font-style:normal; }
 .people-photos figcaption > span {
   display:block;
   white-space:nowrap;
@@ -54,9 +54,9 @@ html:has(#people-viewer[open]) { overflow:hidden; }
   .people-degree { display:block; }
   .people-degree::before { content:none; }
   .people-photos figure { flex-basis:83%; }
-  #people-viewer .people-controls { flex-wrap:wrap; }
-  #people-viewer span { flex-basis:100%; }
 }
+#people-viewer .people-controls { flex-wrap:wrap; justify-content:center; }
+#people-viewer .people-controls span { flex-basis:100%; text-align:center; }
 </style>
 
 <p>I mentor undergraduate researchers in the Carroll A. Curtis Thermal-Fluids Laboratory at Chico State and co-advise the Chico Rocketry and Aerospace Club (CRAC) with Dr. Dennis O’Connor. Students use simulations, analytical calculations, and experiments to answer questions that arise as they design and build rockets.</p>
@@ -83,9 +83,12 @@ html:has(#people-viewer[open]) { overflow:hidden; }
 <p><a href="/publications/#conference-papers">View conference papers →</a></p>
 <h3>Student-led technical mentorship</h3>
 <p>Every other week, Alex Chavez leads a two-hour workshop on the fundamentals of ANSYS. The workshops began with the rocketry club and now welcome students from across campus. Alex and Saira Gill also mentor newer club members as they take on design and simulation work.</p>
-<h2 id="research-in-action">Research in Action</h2>
+<h2 id="research-in-action">Student Research Gallery</h2>
 <div class="people-gallery">
-<div class="people-photos" aria-label="Research photographs" role="region" tabindex="0"><figure><a href="/images/conferences/2026IMECE-Vancouver-6415268b.webp"><img loading="lazy" decoding="async" src="/images/conferences/2026IMECE-Vancouver-6415268b.webp" alt="Four members of the Chico State delegation wearing conference badges outside a ballroom in Vancouver"></a><figcaption data-full="ASME IMECE 2026 · Vancouver, BC, Canada"><span>Vancouver, BC, Canada</span><span>ASME IMECE 2026</span></figcaption></figure>
+<div class="people-photos" aria-label="Research photographs" role="region" tabindex="0"><figure><a href="/images/conferences/MECH499H-Gill-Chavez.webp"><img src="/images/conferences/MECH499H-Gill-Chavez.webp" alt="Two students presenting an Ansys temperature plot of a rocket motor casing."></a><figcaption data-full="Saira Gill and Alex Chavez present their study of rocket motor casing temperatures at their MECH 499H honors research final presentation."><span>Saira Gill and Alex Chavez</span><span>MECH 499H Honors Research</span></figcaption></figure>
+<figure><a href="/images/conferences/2026IREC-prelaunch.webp"><img src="/images/conferences/2026IREC-prelaunch.webp" alt="Club members holding their rocket together indoors before launch."></a><figcaption data-full="Chico Rocketry and Aerospace Club members hold their rocket before launch at the 2026 International Rocket Engineering Competition (IREC)."><span>CRAC team before launch</span><span>IREC 2026</span></figcaption></figure>
+<figure><a href="/images/conferences/2026CSC2-airbrakes.webp"><img src="/images/conferences/2026CSC2-airbrakes.webp" alt="Two students with an airbrake assembly and a poster showing numerical results."></a><figcaption data-full="John Elliott and Parker Truscott present “Analysis of Airbrake Performance Through Numerical Methods” at the 2026 CSC² STEM Undergraduate Research Poster Symposium."><span>John Elliott and Parker Truscott</span><span>CSC² STEM Poster Symposium 2026</span></figcaption></figure>
+<figure><a href="/images/conferences/2026IMECE-Vancouver-6415268b.webp"><img loading="lazy" decoding="async" src="/images/conferences/2026IMECE-Vancouver-6415268b.webp" alt="Four members of the Chico State delegation wearing conference badges outside a ballroom in Vancouver"></a><figcaption data-full="ASME IMECE 2026 · Vancouver, BC, Canada"><span>Vancouver, BC, Canada</span><span>ASME IMECE 2026</span></figcaption></figure>
 <figure><a href="/images/conferences/2026IMECE-Elliott-58d8ebcb.webp"><img loading="lazy" decoding="async" src="/images/conferences/2026IMECE-Elliott-58d8ebcb.webp" alt="John Elliott beside the title slide for the study of rocket airbrakes and drag coefficients"></a><figcaption data-full="John Elliott presenting rocket airbrake research · ASME IMECE 2026"><span>John Elliott — Rocket airbrakes</span><span>ASME IMECE 2026</span></figcaption></figure>
 <figure><a href="/images/conferences/2026IMECE-Truscott-f4bd1db0.webp"><img loading="lazy" decoding="async" src="/images/conferences/2026IMECE-Truscott-f4bd1db0.webp" alt="Parker Truscott at the lectern beside the IMECE opening slide in Vancouver"></a><figcaption data-full="Parker Truscott presenting aerospace structural failure research · ASME IMECE 2026"><span>Parker Truscott — Structural failure</span><span>ASME IMECE 2026</span></figcaption></figure>
 <figure><a href="/images/conferences/2026IREC-1.jpeg"><img loading="lazy" decoding="async" src="/images/conferences/2026IREC-1.jpeg" alt="Team members holding their rocket on stage"></a><figcaption data-full="Chico State rocketry team · IREC 2026"><span>Chico State rocketry team</span><span>IREC 2026</span></figcaption></figure>
@@ -98,7 +101,7 @@ html:has(#people-viewer[open]) { overflow:hidden; }
 <figure><a href="/images/conferences/2025IMECE-1.JPG"><img loading="lazy" decoding="async" src="/images/conferences/2025IMECE-1.JPG" alt="Six attendees in business attire with conference badges at ASME IMECE 2025"></a><figcaption data-full="Chico State delegation · ASME IMECE 2025"><span>Chico State delegation</span><span>ASME IMECE 2025</span></figcaption></figure>
 <figure><a href="/images/conferences/2025IMECE-2.JPG"><img loading="lazy" decoding="async" src="/images/conferences/2025IMECE-2.JPG" alt="Speaker at the conference lectern beside the opening slide"></a><figcaption data-full="Conference session · ASME IMECE 2025"><span>Conference session</span><span>ASME IMECE 2025</span></figcaption></figure>
 <figure><a href="/images/conferences/2025IMECE-3.JPG"><img loading="lazy" decoding="async" src="/images/conferences/2025IMECE-3.JPG" alt="Presenter beside a slide showing the computational mesh around a rocket"></a><figcaption data-full="Rocket simulation mesh · ASME IMECE 2025"><span>Rocket simulation mesh</span><span>ASME IMECE 2025</span></figcaption></figure>
-<figure><a href="/images/conferences/2025SSDM.jpeg"><img loading="lazy" decoding="async" src="/images/conferences/2025SSDM.jpeg" alt="Conference group riding a carousel at ASME SSDM 2025"></a><figcaption data-full="Conference outing · ASME SSDM 2025"><span>Conference outing</span><span>ASME SSDM 2025</span></figcaption></figure></div><div class="people-controls"><span>Select a photo to enlarge it. 14 photos in total.</span><button aria-label="Previous photos">‹</button><button aria-label="Next photos">›</button></div>
+<figure><a href="/images/conferences/2025SSDM.jpeg"><img loading="lazy" decoding="async" src="/images/conferences/2025SSDM.jpeg" alt="Conference group riding a carousel at ASME SSDM 2025"></a><figcaption data-full="Conference outing · ASME SSDM 2025"><span>Conference outing</span><span>ASME SSDM 2025</span></figcaption></figure></div><div class="people-controls"><span>Select a photo to enlarge it. 17 photos in total.</span><button aria-label="Previous photos">‹</button><button aria-label="Next photos">›</button></div>
 <dialog id="people-viewer" aria-label="Photo viewer"><img alt=""><div class="people-controls"><span aria-live="polite"></span><button aria-label="Previous photo">‹</button><button aria-label="Next photo">›</button><button aria-label="Close">×</button></div></dialog>
 </div>
 <script>
