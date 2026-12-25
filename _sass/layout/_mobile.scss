@@ -1,0 +1,127 @@
+/* ==========================================================================
+   MOBILE LAYOUT
+   Below $large: the photo sits beside the site name, the sidebar is hidden,
+   and the footer is a green block at the end of the page with the contact links.
+   Desktop only hides the mobile parts.
+   ========================================================================== */
+
+.masthead__photo,
+.footer-links,
+.footer-short {
+  display: none;
+}
+
+@media (max-width: 57.81em) {
+  .sidebar {
+    display: none;
+  }
+
+  .greedy-nav .visible-links .masthead__menu-item--lg {
+    padding-right: 0.5em;
+
+    a {
+      display: flex;
+      align-items: center;
+      margin-right: 0;
+      padding: 0.15rem 0;
+      white-space: nowrap;
+    }
+  }
+
+  .masthead__photo {
+    display: block;
+    flex: none;
+    width: 36px;
+    height: 36px;
+    margin-right: 0.6rem;
+    border-radius: 50%;
+  }
+
+  /* Footer at the end of the page, or of the screen when the page is short */
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin-bottom: 0 !important; // the script leaves room for the fixed desktop footer
+
+    > * {
+      flex: none;
+      width: 100%;
+    }
+  }
+
+  .page__footer {
+    --footer-bg: #2c4036;
+    --footer-line: #6b8076;
+    --footer-text: #fff;
+
+    position: static;
+    margin-top: auto;
+    color: var(--footer-text);
+    background: var(--footer-bg);
+    border-top: 0;
+
+    footer {
+      margin-top: 0;
+      padding: 0.75rem 1rem 0.7rem;
+    }
+  }
+
+  html[data-theme="dark"] .page__footer {
+    --footer-bg: #1a3d3f;
+    --footer-line: #4a6d6c;
+    --footer-text: #cbd3cf;
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    max-width: 480px;
+    margin: 0 -6px;
+    padding: 0;
+    list-style: none;
+
+    li {
+      margin: 0;
+    }
+
+    a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 50px;
+      color: #fff;
+      font-size: 12px;
+      line-height: 1;
+    }
+
+    .page__footer & i {
+      color: #fff;
+      font-size: 21px;
+    }
+  }
+
+  .page__footer-copyright {
+    margin-top: 0.6rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--footer-line);
+    font-size: 12px;
+    line-height: 1.4;
+    white-space: nowrap;
+
+    @media (max-width: 350px) {
+      font-size: 11px;
+      white-space: normal;
+    }
+  }
+
+  .footer-long {
+    display: none;
+  }
+
+  .footer-short {
+    display: inline;
+  }
+}
