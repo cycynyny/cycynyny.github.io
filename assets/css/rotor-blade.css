@@ -108,7 +108,7 @@ html[data-theme="dark"] #rotor-blade {
 #rotor-blade .blade-key span::before { content: ""; display: inline-block; width: 20px; height: 3px; margin-right: .5em; vertical-align: middle; background: var(--line); }
 #rotor-blade figcaption { margin-top: .6em; text-align: center; }
 @container (max-width: 690px) {
-  #rotor-blade .blade-views { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: .8em .4em; }
+  #rotor-blade .blade-views { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: .8em .4em; }
   #rotor-blade canvas { height: 340px; }
   #rotor-blade .blade-values { grid-column: 1 / -1; }
 }

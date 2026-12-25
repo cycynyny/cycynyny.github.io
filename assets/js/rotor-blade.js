@@ -93,7 +93,7 @@
   }
 
   /* ---- Turnable blade ---- */
-  const SPAN = 26, N = 14, EDGE_ROW = 4, SIZE = 0.062; // SIZE: drawn axial chord, m (schematic)
+  const SPAN = 26, N = 14, SIZE = 0.062; // SIZE: drawn axial chord, m (schematic)
   const rows = Array.from({ length: SPAN + 1 }, (_, i) => {
     const r = HUB + (TIP - HUB) * i / SPAN;
     return ring(r).map(p => [p[0], p[1], r]);
@@ -126,7 +126,8 @@
     const css = getComputedStyle(root);
     const token = name => css.getPropertyValue(name).trim();
     const dark = token('--metal-dark'), light = token('--metal-light');
-    const scale = Math.min((h - 60) / (TIP - HUB + 0.045), w / 0.14);
+    const size = w < 150 ? 12 : 14; // label size, px
+    const scale = Math.min((h - 60) / (TIP - HUB + 0.045), w / 0.14, (w - 3.6 * size - 13) / 0.09); // leaves room for LE and TE
     const cos = Math.cos(yaw), sin = Math.sin(yaw), tilt = 0.32;
     const project = ([x, y, z]) => {
       const across = x * cos - y * sin, depth = x * sin + y * cos;
@@ -166,17 +167,18 @@
     c.stroke();
     const label = getComputedStyle(root.querySelector('label'));
     c.fillStyle = label.color;
-    c.font = '14px ' + label.fontFamily;
+    c.font = size + 'px ' + label.fontFamily;
     c.textAlign = 'center';
     const heights = [...points[0], ...points[SPAN]].map(p => p[1]);
     c.fillText('Tip', w / 2, Math.min(...heights) - 12);
     c.fillText('Hub', w / 2, Math.max(...heights) + 24);
-    // Edge names sit just outside the blade near the hub, on whichever side each edge is
-    const row = points[EDGE_ROW], across = row.map(p => p[0]);
-    const leading = row[0], trailing = row[N], leadingLeft = leading[0] < trailing[0];
-    [['LE', leading, leadingLeft], ['TE', trailing, !leadingLeft]].forEach(([name, edge, left]) => {
+    // Edge names share one height at midspan, just outside the blade, on whichever side each edge is
+    const leading = points[SPAN / 2][0], trailing = points[SPAN / 2][N], leadingLeft = leading[0] < trailing[0];
+    const middle = (leading[1] + trailing[1]) / 2;
+    const beside = points.flat().filter(p => Math.abs(p[1] - middle) < 10).map(p => p[0]);
+    [['LE', leadingLeft], ['TE', !leadingLeft]].forEach(([name, left]) => {
       c.textAlign = left ? 'right' : 'left';
-      c.fillText(name, left ? Math.min(...across) - 5 : Math.max(...across) + 5, edge[1] + 5);
+      c.fillText(name, left ? Math.min(...beside) - 6 : Math.max(...beside) + 6, middle + 5);
     });
   }
 
