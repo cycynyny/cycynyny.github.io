@@ -75,6 +75,39 @@ The student found an eight-stage compressor design that met all seven requiremen
   <figcaption style="margin-top:0.6em;"><em>The three rotor sections use the same velocity scale. Green arrows show blade speed, blue arrows show absolute velocity, and orange arrows show velocity relative to the blade.</em></figcaption>
 </figure>
 
+<link rel="stylesheet" href="/assets/css/rotor-blade.css">
+<figure id="rotor-blade" hidden>
+  <p>Move along the blade from hub to tip and watch it twist to meet the flow. Drag the blade sideways to turn it.</p>
+  <div class="blade-controls">
+    <div>
+      <label for="blade-radius">Radius (m) <strong data-value="radius"></strong></label>
+      <input type="range" id="blade-radius" min="0.3133" max="0.4857" step="0.0001" value="0.3995" autocomplete="off">
+    </div>
+    <div class="blade-stops">
+      <button type="button" name="hub">Hub</button>
+      <button type="button" name="mean">Mean</button>
+      <button type="button" name="tip">Tip</button>
+    </div>
+  </div>
+  <div class="blade-views">
+    <canvas role="img" aria-label="Twisted rotor blade with the selected section outlined"></canvas>
+    <svg viewBox="0 0 270 470" role="img" aria-label="Blade section at the selected radius with velocity triangles at the rotor inlet and exit"></svg>
+    <div class="blade-values" aria-live="polite">
+      <p class="blade-key"><span style="--line: var(--absolute)">Absolute velocity, V</span><span style="--line: var(--relative)">Relative velocity, W</span><span style="--line: var(--blade)">Blade speed, U</span></p>
+      <dl>
+        <dt>Blade speed (m/s)</dt><dd data-value="speed"></dd>
+        <dt>Rotor flow turning (°)</dt><dd data-value="turning"></dd>
+        <dt>Degree of reaction</dt><dd data-value="reaction"></dd>
+        <dt>Rotor de Haller (≥ 0.72)</dt><dd data-value="rotor"></dd>
+        <dt>Stator de Haller (≥ 0.72)</dt><dd data-value="stator"></dd>
+      </dl>
+      <p data-value="note"></p>
+    </div>
+  </div>
+  <figcaption><em>Rotor inlet is 1 and rotor exit is 2. Calculated from the project’s mean-radius design, assuming free vortex flow and constant axial velocity. Blade thickness and chord are schematic. The project applied the 0.72 de Haller criterion only at the mean radius.</em></figcaption>
+</figure>
+<script defer src="/assets/js/rotor-blade.js"></script>
+
 The design passed all seven required checks. When the student examined the stator from hub to tip, a concern emerged. The de Haller number, a measure of how much the flow slows through the blade row, fell from 0.738 at the mean radius to 0.692 at the hub. The 0.72 minimum applied only at the mean radius, but the lower hub value flagged a risk of flow separation.
 
 *Figures and results from a Fall 2026 student project, shared anonymously with permission. Select either figure to enlarge it.*

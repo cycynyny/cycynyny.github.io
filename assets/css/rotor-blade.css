@@ -1,0 +1,94 @@
+/* Interactive rotor blade on the MECH 498 page */
+#rotor-blade {
+  --absolute: #1f5aa6;
+  --relative: #d9651f;
+  --blade: #0b6e4f;
+  --metal-dark: #6a757c;
+  --metal-light: #e4e8ea;
+  --marker: #7a3fb0;
+  display: block;
+  width: 100%;
+  max-width: 740px;
+  container-type: inline-size;
+  margin: 1.4em auto;
+}
+html[data-theme="dark"] #rotor-blade {
+  --absolute: #7db4f0;
+  --relative: #ee8245;
+  --blade: #a5e8bf;
+  --metal-dark: #6d777d;
+  --metal-light: #dfe5e8;
+  --marker: #8a3fd0;
+  --section-edge: #cfa6f5;
+}
+#rotor-blade[hidden] { display: none; }
+#rotor-blade :is(.blade-controls, .blade-values) { font-size: 15px; line-height: 1.4; }
+#rotor-blade .blade-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .6em 1.4em;
+}
+#rotor-blade .blade-controls > div:first-child { flex: 1 1 280px; }
+#rotor-blade label { display: flex; justify-content: space-between; margin: 0; font: inherit; color: var(--content-muted); }
+#rotor-blade label strong { color: var(--content-heading); }
+#rotor-blade input[type="range"] {
+  display: block;
+  width: 100%;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  accent-color: var(--section-current-edge);
+  cursor: pointer;
+}
+#rotor-blade .blade-stops { display: flex; gap: .5em; }
+#rotor-blade button {
+  min-height: 40px;
+  padding: 0 1em;
+  font: inherit;
+  color: var(--content-heading);
+  background: transparent;
+  border: 1px solid var(--content-muted);
+  border-radius: 4px;
+  cursor: pointer;
+}
+#rotor-blade button[aria-pressed="true"] { border-color: var(--section-current-edge); box-shadow: inset 0 0 0 1px var(--section-current-edge); font-weight: 600; }
+#rotor-blade :is(button, input):focus-visible { outline: 2px solid var(--global-link-color); outline-offset: 2px; }
+#rotor-blade .blade-views {
+  display: grid;
+  grid-template-columns: minmax(0, 185px) minmax(0, 260px) minmax(0, 1fr);
+  gap: 1em;
+  align-items: center;
+  margin-top: 1em;
+}
+#rotor-blade canvas { display: block; width: 100%; height: 400px; touch-action: pan-y; cursor: grab; }
+#rotor-blade canvas:active { cursor: grabbing; }
+#rotor-blade svg { display: block; width: 100%; max-width: 300px; margin: 0 auto; height: auto; }
+#rotor-blade svg text { font-size: 15px; fill: var(--content-heading); stroke: var(--global-bg-color); stroke-width: 4px; paint-order: stroke; }
+#rotor-blade svg line { stroke-width: 2.5; }
+#rotor-blade svg .section { fill: var(--content-rule); stroke: var(--section-edge, var(--marker)); stroke-width: 2; stroke-linejoin: round; }
+#rotor-blade svg line.absolute { stroke: var(--absolute); }
+#rotor-blade svg line.relative { stroke: var(--relative); }
+#rotor-blade svg line.blade { stroke: var(--blade); }
+#rotor-blade svg .absolute.head { fill: var(--absolute); }
+#rotor-blade svg .relative.head { fill: var(--relative); }
+#rotor-blade svg .blade.head { fill: var(--blade); }
+#rotor-blade dl { display: grid; grid-template-columns: auto auto; justify-content: space-between; gap: .5em .8em; white-space: nowrap; margin: 0; }
+#rotor-blade dt { margin: 0; font-weight: 400; color: var(--content-muted); }
+#rotor-blade dd { margin: 0; font-size: inherit; font-weight: 600; text-align: right; color: var(--content-heading); font-variant-numeric: tabular-nums; }
+#rotor-blade .blade-values p[data-value] { min-height: 4.2em; margin: .9em 0 0; font-size: inherit; color: var(--content-heading); }
+#rotor-blade .blade-key { display: flex; flex-direction: column; gap: .2em 1.4em; width: fit-content; margin: 0 auto 1.1em; font-size: inherit; color: var(--content-muted); }
+#rotor-blade .blade-key span::before { content: ""; display: inline-block; width: 20px; height: 3px; margin-right: .5em; vertical-align: middle; background: var(--line); }
+#rotor-blade figcaption { margin-top: .6em; text-align: center; }
+@container (max-width: 690px) {
+  #rotor-blade .blade-views { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: .8em .4em; }
+  #rotor-blade canvas { height: 340px; }
+  #rotor-blade .blade-values { grid-column: 1 / -1; }
+  #rotor-blade .blade-values p[data-value] { min-height: 1.4em; }
+}
+@container (min-width: 480px) and (max-width: 690px) {
+  #rotor-blade .blade-key { flex-direction: row; }
+}
