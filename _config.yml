@@ -22,7 +22,7 @@ repository               : "cycynyny/cycynyny.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Self.jpg"
+  avatar           : "Self-web.webp" # 800x800 copy of images/Self.jpg; remake it if that photo changes
   name             : # URL
   pronouns         : # example: "he/him"  
   bio              : # URL
