@@ -6,23 +6,27 @@ author_profile: true
 ---
 
 <style>
-.people-nav { display:flex; flex-wrap:wrap; gap:.4em 1.2em; font-size:.94em; }
-.people-nav a { white-space:nowrap; position:relative; }
-@media (min-width: 48.01em) {
-  /* Clip the divider before the first link on any wrapped line. */
-  .people-nav { overflow:clip; overflow-clip-margin:4px; }
-  .people-nav a + a::before {
-    content:"";
-    position:absolute;
-    inset-inline-start:-.6em;
-    top:50%;
-    transform:translateY(-50%);
-    height:1em;
-    border-inline-start:1px solid var(--content-rule);
-    pointer-events:none;
-  }
+.people-layout { --mast:65px; display:grid; grid-template-columns:minmax(0,1fr) 12em; gap:2em; }
+.people-body { grid-area:1/1; min-width:0; }
+.people-nav { grid-area:1/2; align-self:start; position:sticky; top:calc(var(--mast) + 1em); font-size:var(--detail-scale); color:var(--content-heading); max-height:calc(100dvh - var(--mast) - 2em); overflow:auto; }
+.people-nav strong,.people-nav a { display:block; padding:.4em .7em; }
+.people-nav a { text-decoration:none; border-left:2px solid var(--content-rule); }
+.people-nav a:hover,.people-nav a:focus-visible { text-decoration:underline; }
+.people-nav a[aria-current] { color:var(--content-heading); background:rgba(64,146,185,.13); border-color:var(--global-link-color); font-weight:600; }
+.people-nav a:last-child { border:0; margin-top:.5em; }
+.people-nav button { display:none; }
+.people-body h3 { background:rgba(112,145,165,.095); padding:.34em .5em; }
+@media(max-width:74em) {
+  .people-layout { display:block; }
+  .people-nav { position:sticky; top:var(--mast); z-index:8; background:var(--global-bg-color,#fff); border-bottom:1px solid var(--content-rule); max-height:calc(100dvh - var(--mast) - .5em); }
+  .people-nav strong { display:none; }
+  .people-nav button { display:flex; justify-content:space-between; align-items:center; text-align:left; gap:.3em; width:100%; min-height:44px; padding:.45em .1em; background:none; border:0; color:inherit; font:inherit; cursor:pointer; }
+  .people-nav button::after { content:"▾"; }
+  .people-nav button[aria-expanded=true]::after { content:"▴"; }
+  .people-nav button[aria-expanded=false] + div { display:none; }
+  .people-nav a { padding:.65em; min-height:44px; }
+  .people-layout .people-body h2[id] { scroll-margin-top:calc(var(--mast) + 4.5rem); }
 }
-.people-nav { margin:1.2em 0; }
 .archive h2[id] { scroll-margin-top:5rem; text-wrap:balance; }
 .people-entry { margin:0 0 1.08em; text-wrap:pretty; }
 .people-entry b { font-weight:600; color:var(--content-heading); }
@@ -58,9 +62,23 @@ html:has(#people-viewer[open]) { overflow:hidden; }
 #people-viewer .people-controls { flex-wrap:wrap; justify-content:center; }
 #people-viewer .people-controls span { flex-basis:100%; text-align:center; }
 </style>
+<div class="people-layout">
+<nav class="people-nav" aria-label="People sections">
+<strong>On this page</strong>
+<button type="button" aria-controls="people-links" aria-expanded="true"><span>On this page</span></button>
+<div id="people-links">
+<a href="#current-research-students">Current students</a>
+<a href="#research-in-action">Gallery</a>
+<a href="#student-achievements">Student achievements</a>
+<a href="#former-research-students">Former students</a>
+<a href="#faculty-advising">Faculty advising</a>
+<a href="#research-opportunities">Research opportunities</a>
+<a href="#top">↑ Back to top</a>
+</div>
+</nav>
+<div class="people-body">
 
-<p>I mentor undergraduate researchers in the Carroll A. Curtis Thermal-Fluids Laboratory at Chico State and co-advise the Chico Rocketry and Aerospace Club (CRAC) with <a href="https://apps.csuchico.edu/directory/Employee/dmoconnor">Dr. Dennis O’Connor</a>. Students use simulations, analytical calculations, and experiments to answer questions that arise as they design and build rockets.</p>
-<nav class="people-nav" aria-label="People sections"><a href="#current-research-students">Current students</a><a href="#student-achievements">Student achievements</a><a href="#research-in-action">Gallery</a><a href="#former-research-students">Former students</a><a href="#faculty-advising">Faculty advising</a></nav>
+<p>I mentor undergraduate researchers in the Carroll A. Curtis Thermal-Fluids Laboratory at Chico State and serve as a faculty advisor to the <a href="https://csuchico.campuslabs.com/engage/organization/chico-rocketry-and-aerospace-club">Chico Rocketry and Aerospace Club (CRAC)</a> with <a href="https://apps.csuchico.edu/directory/Employee/dmoconnor">Dr. Dennis O’Connor</a>. Students use simulations, analytical calculations, and experiments to answer questions that arise as they design and build rockets.</p>
 <h2 id="current-research-students">Current Research Students</h2>
 <h3>Undergraduate research assistants</h3>
 <p>Dr. O’Connor and I co-advise Alex Chavez and Saira Gill on their MECH 499H honors project. They are investigating why a rocket motor casing can continue to heat up after the motor stops firing. I guide the thermal simulations and help the students select and acquire equipment for experiments.</p>
@@ -72,17 +90,6 @@ html:has(#people-viewer[open]) { overflow:hidden; }
 <p class="people-entry"><b>John Elliott</b><span class="people-degree">B.S. Mechatronic Engineering · Expected May 2028</span><span>Dr. O’Connor and I co-advise John. He wrote the manuscript for the team’s airbrake study and was first author of an earlier paper on detecting voids in metal parts made by additive manufacturing. He serves as CRAC president.</span></p>
 <p class="people-entry"><b>Parker Truscott</b><span class="people-degree">B.S. Mechanical Engineering · Expected May 2028</span><span>Parker developed an onboard test rig for the International Rocket Engineering Competition (IREC) and leads CRAC’s payload team for IREC 2027. She helped write the airbrake paper, and I advised her on simulation questions. Dr. O’Connor was her primary advisor for her research on structural failure under launch loads.</span></p>
 <p><a href="/research/#aerospace-engineering-and-rocketry">Explore aerospace engineering and rocketry research →</a></p>
-<h2 id="student-achievements">Student Achievements</h2>
-<h3>Presentations and awards</h3>
-<p><strong>November 2026 · ASME IMECE, Vancouver, BC, Canada</strong><br>John Elliott presented the team’s airbrake research, and Parker Truscott presented her study of structural failure under launch loads. A third presentation covered the use of CFD data to predict rocket altitude.</p>
-<p><strong>May 2026 · AIAA ASCEND, Washington, D.C.</strong><br>Saira Gill and Benjamin Nelson presented their research on elliptical rocket fins. Alex Chavez joined them to answer questions about the simulations.</p>
-<p><strong>April 2026 · CSU Statewide Student Research Competition, San José, CA</strong><br>At San José State University, Chico State’s team presented a model that uses aerodynamic drag to predict a rocket’s maximum altitude.</p>
-<p><strong>March 2026 · Student Research and Creative Project Symposium, Chico, CA</strong><br>The rocket flight modeling team earned <a href="https://www.csuchico.edu/graduatestudies/events/student-research-symposium/2026-top-presenters.shtml">first place in its undergraduate session</a> at Chico State and qualified for the statewide competition.</p>
-<p><strong>November 2025 · ASME IMECE, Memphis, TN</strong><br>Enrique Borgzinner presented research on rocket apogee prediction, and David Nguiffo presented a study on vibration-based detection of defects in metal additive manufacturing.</p>
-<p><strong>Fall 2025 · Chico State Student Awards for Research &amp; Creativity</strong><br>Alex Chavez received a Catalyst award for research on fin flutter and vibration. John Elliott received a travel award to attend ASME IMECE in Memphis.</p>
-<p><a href="/publications/#conference-papers">View conference papers →</a></p>
-<h3>Student-led technical mentorship</h3>
-<p>Every other week, Alex Chavez leads a two-hour workshop on the fundamentals of ANSYS. The workshops began with the rocketry club and now welcome students from across campus. Alex and Saira Gill also mentor newer club members as they take on design and simulation work.</p>
 <h2 id="research-in-action">Student Research Gallery</h2>
 <div class="people-gallery">
 <div class="people-photos" aria-label="Research photographs" role="region" tabindex="0"><figure><a href="/images/conferences/MECH499H-Gill-Chavez.webp"><img src="/images/conferences/MECH499H-Gill-Chavez.webp" alt="Two students presenting an Ansys temperature plot of a rocket motor casing."></a><figcaption data-full="Saira Gill and Alex Chavez present their study of rocket motor casing temperatures at their MECH 499H honors research final presentation."><span>Saira Gill and Alex Chavez</span><span>MECH 499H Honors Research</span></figcaption></figure>
@@ -119,6 +126,17 @@ box.ontouchstart=e=>start=e.touches[0].clientX;
 box.ontouchend=e=>{const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45)show(index+(dx<0?1:-1))};
 })();
 </script>
+<h2 id="student-achievements">Student Achievements</h2>
+<h3>Presentations and awards</h3>
+<p><strong>November 2026 · ASME IMECE, Vancouver, BC, Canada</strong><br>John Elliott presented the team’s airbrake research, and Parker Truscott presented her study of structural failure under launch loads. A third presentation covered the use of CFD data to predict rocket altitude.</p>
+<p><strong>May 2026 · AIAA ASCEND, Washington, D.C.</strong><br>Saira Gill and Benjamin Nelson presented their research on elliptical rocket fins. Alex Chavez joined them to answer questions about the simulations.</p>
+<p><strong>April 2026 · CSU Statewide Student Research Competition, San José, CA</strong><br>At San José State University, Chico State’s team presented a model that uses aerodynamic drag to predict a rocket’s maximum altitude.</p>
+<p><strong>March 2026 · Student Research and Creative Project Symposium, Chico, CA</strong><br>The rocket flight modeling team earned <a href="https://www.csuchico.edu/graduatestudies/events/student-research-symposium/2026-top-presenters.shtml">first place in its undergraduate session</a> at Chico State and qualified for the statewide competition.</p>
+<p><strong>November 2025 · ASME IMECE, Memphis, TN</strong><br>Enrique Borgzinner presented research on rocket apogee prediction, and David Nguiffo presented a study on vibration-based detection of defects in metal additive manufacturing.</p>
+<p><strong>Fall 2025 · Chico State Student Awards for Research &amp; Creativity</strong><br>Alex Chavez received a Catalyst award for research on fin flutter and vibration. John Elliott received a travel award to attend ASME IMECE in Memphis.</p>
+<p><a href="/publications/#conference-papers">View conference papers →</a></p>
+<h3>Student-led technical mentorship</h3>
+<p>Every other week, Alex Chavez leads a two-hour workshop on the fundamentals of ANSYS. The workshops began with the rocketry club and now welcome students from across campus. Alex and Saira Gill also mentor newer club members as they take on design and simulation work.</p>
 <h2 id="former-research-students"><span id="research-collaborations"></span><span id="collaborators"></span>Former Research Students</h2>
 <h3>Class of 2026</h3>
 <p class="people-entry"><b>Kyle Chen</b><span class="people-degree">B.S. Computer Engineering</span><span>Kyle was first author of the ASME IMECE 2026 paper on using CFD results to estimate aerodynamic drag and predict a rocket’s maximum altitude.</span></p>
@@ -131,9 +149,49 @@ box.ontouchend=e=>{const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45
 <p class="people-entry"><b>Kevin Walsh</b><span class="people-degree">M.S. Mechanical Engineering, Embry-Riddle Aeronautical University</span><span>I mentored Kevin in supercritical CO₂ heat transfer research while at Embry-Riddle Aeronautical University. He later published a <a href="https://doi.org/10.2514/6.2026-2271">first-author paper at AIAA SciTech 2026</a> on adiabatic entrance length selection for supercritical CO₂ flows.</span></p>
 <h2 id="faculty-advising">Faculty Advising</h2>
 <h3>Chico Rocketry and Aerospace Club</h3>
-<p class="course-term">Faculty co-advisor · 2024–present</p>
+<p class="course-term">Faculty advisor · 2024–present</p>
 <p>I advise students on heat transfer, aerodynamics, and flight simulation. Dr. O’Connor guides the team’s work on structural mechanics and vibration.</p>
 <p>In June 2026, CRAC placed 23rd among 141 teams at the International Rocket Engineering Competition in Midland, Texas, its best finish to date. The team launched and recovered its rocket in the 10,000-foot category.</p>
 <p><a href="https://today.csuchico.edu/chico-state-rocketry-team-soars-to-best-ever-finish-at-international-competition/">Read the Chico State Today feature →</a></p>
 <h2 id="research-opportunities">Research Opportunities</h2>
 <p>Chico State students interested in joining a project can <a href="/research/#research-opportunities">explore undergraduate research opportunities</a> or <a href="mailto:ychao@csuchico.edu">email me</a>.</p>
+</div>
+</div>
+<script>
+(function(){
+  const nav=document.querySelector('.people-nav'),button=nav.querySelector('button');
+  const links=[...nav.querySelectorAll('a')].slice(0,-1);
+  const headings=links.map(a=>document.getElementById(a.hash.slice(1)));
+  const mast=document.querySelector('.masthead');
+  const expanded=()=>button.getAttribute('aria-expanded')==='true';
+  function toggle(open){button.setAttribute('aria-expanded',String(open));}
+  toggle(false);
+  button.onclick=()=>toggle(!expanded());
+  nav.addEventListener('click',e=>{if(e.target.closest('a'))toggle(false);});
+  nav.addEventListener('keydown',e=>{if(e.key==='Escape'&&expanded()){toggle(false);button.focus();}});
+  document.addEventListener('click',e=>{if(!nav.contains(e.target))toggle(false);});
+  function resize(){
+    nav.parentElement.style.setProperty('--mast',(mast?mast.offsetHeight:65)+'px');
+    update();
+  }
+  function update(){
+    const edge=(mast?mast.offsetHeight:65)+button.offsetHeight+36;
+    let current=-1;
+    headings.forEach((h,i)=>{if(h.getBoundingClientRect().top<=edge)current=i;});
+    if(window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-3){
+      const requested=links.findIndex(a=>a.hash===location.hash);
+      current=requested>=0 && headings[requested].getBoundingClientRect().top>=edge-45 ? requested : links.length-1;
+    }
+    links.forEach((a,i)=>{
+      if(i===current)a.setAttribute('aria-current','location');
+      else a.removeAttribute('aria-current');
+    });
+    button.firstElementChild.textContent=current<0?'On this page':'Sections · '+links[current].textContent;
+  }
+  window.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('hashchange',update);
+  window.addEventListener('resize',resize);
+  window.addEventListener('load',resize);
+  resize();
+})();
+</script>
