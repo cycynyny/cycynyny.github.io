@@ -110,6 +110,8 @@ The student found an eight-stage compressor design that met all seven requiremen
 
 The design passed all seven required checks. When the student examined the stator from hub to tip, a concern emerged. The de Haller number, a measure of how much the flow slows through the blade row, fell from 0.738 at the mean radius to 0.692 at the hub. The 0.72 minimum applied only at the mean radius, but the lower hub value flagged a risk of flow separation.
 
+*From a Fall 2026 student project.*
+
 ## Course details
 
 - **Units:** 3
