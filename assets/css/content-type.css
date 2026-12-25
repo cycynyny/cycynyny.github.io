@@ -40,15 +40,14 @@ html[data-theme="dark"] #main {
 }
 /* Holds only 晁 and 杨; to show other characters, regenerate the font file. */
 @font-face {
-  font-family: "Noto Sans SC Name";
-  font-weight: 700;
+  font-family: "Ma Shan Zheng Name";
+  font-weight: 400 700; /* single weight; stops browsers adding artificial bold */
   font-display: swap;
-  src: url("../fonts/noto-sans-sc-name-700.woff2") format("woff2");
+  src: url("../fonts/ma-shan-zheng-name.woff2") format("woff2");
 }
 #main .page__title-zh {
-  /* Chinese glyphs fill more of the em box; .9em looks level with the Latin capitals */
-  font-size: .9em;
-  font-family: "Noto Sans SC Name", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+  font-family: "Ma Shan Zheng Name", "PingFang SC", "Microsoft YaHei", sans-serif;
+  letter-spacing: -.07em;
   white-space: nowrap;
 }
 #main :is(.archive, .page__content, .section-body) > h2 {
