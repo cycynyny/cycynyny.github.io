@@ -1,0 +1,89 @@
+/* Interactive ramjet performance chart on the MECH 498 page */
+#ramjet-chart {
+  --thrust: #0072bd;
+  --tsfc: #d95319;
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  margin: 1.4em auto;
+}
+html[data-theme="dark"] #ramjet-chart { --thrust: #6bb5ee; --tsfc: #f5935f; }
+#ramjet-chart[hidden] { display: none; }
+#ramjet-chart .ramjet-controls {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: .5em 1.4em;
+  align-items: end;
+}
+#ramjet-chart .ramjet-controls > div { grid-column: span 2; }
+#ramjet-chart .ramjet-controls > .wide { grid-column: span 3; }
+#ramjet-chart .ramjet-controls p {
+  grid-column: 1 / -1;
+  margin: .3em 0 -.3em;
+}
+#ramjet-chart :is(.ramjet-controls, .ramjet-values) { font-size: 15px; line-height: 1.4; }
+#ramjet-chart label {
+  display: flex;
+  justify-content: space-between;
+  gap: .5em;
+  margin: 0;
+  font: inherit;
+  color: var(--content-muted);
+}
+#ramjet-chart output { color: var(--content-heading); font-weight: 600; white-space: nowrap; }
+#ramjet-chart input[type="range"] {
+  display: block;
+  width: 100%;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  accent-color: var(--section-current-edge);
+  cursor: pointer;
+}
+#ramjet-chart .ramjet-values {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .3em 1.4em;
+  margin: .5em 0 1em;
+  color: var(--content-muted);
+}
+#ramjet-chart .ramjet-values strong { color: var(--content-heading); }
+#ramjet-chart button {
+  min-height: 36px;
+  margin-left: auto;
+  padding: 0 .9em;
+  font: inherit;
+  color: var(--content-heading);
+  background: transparent;
+  border: 1px solid var(--content-muted);
+  border-radius: 4px;
+  cursor: pointer;
+}
+#ramjet-chart :is(button, input):focus-visible { outline: 2px solid var(--global-link-color); outline-offset: 2px; }
+#ramjet-chart svg { display: block; width: 100%; height: 502px; touch-action: pan-y; cursor: crosshair; }
+#ramjet-chart svg text { font-size: 13px; fill: var(--content-muted); }
+#ramjet-chart svg :is(.title, .label) { font-weight: 600; fill: var(--content-heading); }
+#ramjet-chart svg .label { stroke: var(--global-bg-color); stroke-width: 4px; paint-order: stroke; }
+#ramjet-chart svg .title { font-size: 14px; }
+#ramjet-chart svg path { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
+#ramjet-chart svg .grid { stroke: var(--content-rule); opacity: .6; }
+#ramjet-chart svg .axis { stroke: var(--content-muted); }
+#ramjet-chart svg .cursor { stroke: var(--content-muted); stroke-width: 1; }
+#ramjet-chart svg .ideal { stroke: var(--content-muted); stroke-width: 1.5; stroke-dasharray: 5 4; }
+#ramjet-chart svg path.thrust { stroke: var(--thrust); }
+#ramjet-chart svg path.tsfc { stroke: var(--tsfc); }
+#ramjet-chart svg .dot { stroke: var(--global-bg-color); stroke-width: 2; }
+#ramjet-chart svg .thrust.dot { fill: var(--thrust); }
+#ramjet-chart svg .tsfc.dot { fill: var(--tsfc); }
+#ramjet-chart svg .ring { fill: var(--global-bg-color); stroke-width: 2; }
+#ramjet-chart svg .thrust.ring { stroke: var(--thrust); }
+#ramjet-chart svg .tsfc.ring { stroke: var(--tsfc); }
+#ramjet-chart .ramjet-key { font-size: 14px; text-align: center; margin: 0; color: var(--content-muted); }
+#ramjet-chart figcaption { margin-top: .6em; text-align: center; }
+@media (max-width: 36em) {
+  #ramjet-chart .ramjet-controls > :is(div, .wide) { grid-column: 1 / -1; }
+}
