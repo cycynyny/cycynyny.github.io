@@ -36,8 +36,8 @@ Does the flight speed that maximizes specific thrust also minimize fuel consumpt
 How does the same airflow look to an observer moving with a rotor blade and one standing beside the engine? Students draw velocity triangles in both frames of reference, then use them to explain how the rotor transfers energy to the air and how the stator redirects the flow.
 
 <figure style="display:block;width:100%;max-width:620px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech498-compressor.webp" aria-label="Enlarge compressor velocity diagram"><img src="/images/mech498-compressor.webp" width="1600" height="1089" alt="Velocity triangles at the rotor inlet and exit show the relationship between absolute velocity, blade speed, and relative velocity. The stator turns the flow toward the axial direction." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
-  <figcaption style="margin-top:0.6em;"><em>Velocity triangles through an axial compressor stage. Black arrows show absolute velocity, teal arrows show velocity relative to the rotor, and orange arrows show blade speed.</em></figcaption>
+  <a href="/images/mech498-compressor-matched-colors.webp" aria-label="Enlarge compressor velocity diagram"><img src="/images/mech498-compressor-matched-colors.webp" width="1600" height="1089" alt="Velocity triangles at the rotor inlet and exit show the relationship between absolute velocity, blade speed, and relative velocity. The stator turns the flow toward the axial direction." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <figcaption style="margin-top:0.6em;"><em>Velocity triangles through an axial compressor stage. Blue arrows show absolute velocity, orange arrows show velocity relative to the rotor, and green arrows show blade speed.</em></figcaption>
 </figure>
 
 ## Engineering documentation and professional practice
