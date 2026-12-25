@@ -59,7 +59,7 @@ Each student designs a turbojet to deliver 50 kN of thrust at Mach 2 and an alti
 
 ### Which inlet preserves more total pressure?
 
-One student compared a pitot inlet with a wedge inlet. The pitot inlet slows the flow through a single normal shock. The wedge splits the compression between an oblique shock and a normal shock, reducing the total pressure loss.
+In a Fall 2026 project, one student compared a pitot inlet with a wedge inlet. The pitot inlet slows the flow through a single normal shock. The wedge splits the compression between an oblique shock and a normal shock, reducing the total pressure loss.
 
 <figure style="display:block;width:100%;max-width:660px;margin:1.4em auto;text-align:center;">
   <a href="/images/mech498-project-inlet.webp" aria-label="Enlarge the inlet pressure recovery plot"><img src="/images/mech498-project-inlet.webp" width="1129" height="743" loading="lazy" alt="The wedge inlet recovery curve peaks at 16.4 degrees and stays above the horizontal pitot inlet line throughout the 6 to 20 degree range." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
@@ -109,8 +109,6 @@ The student found an eight-stage compressor design that met all seven requiremen
 <script defer src="/assets/js/rotor-blade.js"></script>
 
 The design satisfied all seven required checks. The student’s hub-to-tip analysis, however, showed increased diffusion in the stator near the hub. The stator de Haller number, V₃/V₂, defined as the ratio of outlet to inlet velocity, decreased from 0.738 at the mean radius to 0.692 at the hub. The 0.72 minimum applied only at the mean radius, so the design met the requirement. The lower hub value nevertheless indicates stronger flow deceleration and a higher risk of boundary layer separation.
-
-*From a Fall 2026 student project.*
 
 ## Course details
 
