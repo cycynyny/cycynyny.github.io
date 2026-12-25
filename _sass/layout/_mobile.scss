@@ -11,6 +11,13 @@
   display: none;
 }
 
+/* The site name links home on desktop */
+@media (min-width: 57.8125em) {
+  #site-nav .masthead__menu-item--home {
+    display: none;
+  }
+}
+
 @media (max-width: 57.81em) {
   .sidebar {
     display: none;
