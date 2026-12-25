@@ -13,46 +13,47 @@ var $hlinks = $('#site-nav .hidden-links');
 
 var breaks = [];
 
+// Same width as the mobile rules in _sass/layout/_navigation.scss
+var mobileLayout = window.matchMedia('(max-width: 57.81em)');
+
 function updateNav() {
 
-  var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
+  var isMobile = mobileLayout.matches;
+  var space = function () {
+    return $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
+  };
 
-  // The visible list is overflowing the nav
-  if ($vlinks.width() > availableSpace) {
-
-    while ($vlinks.width() > availableSpace && $vlinks.children("*:not(.persist)").length > 0) {
-      // Record the width of the list
-      breaks.push($vlinks.width());
-
-      // Move item to the hidden list
-      $vlinks.children("*:not(.persist)").last().prependTo($hlinks);
-
-      availableSpace = $btn.hasClass("hidden") ? $nav.width() : $nav.width() - $btn.width() - 30;
-
-      // Show the dropdown btn
-      $btn.removeClass("hidden");
+  // Bring back items that fit again. The mobile layout keeps them all in the menu.
+  while (!isMobile && breaks.length > 0 && space() > breaks[breaks.length - 1]) {
+    // Move the item to the visible list
+    if ($vlinks_persist_tail.children().length > 0) {
+      $hlinks.children().first().insertBefore($vlinks_persist_tail);
+    } else {
+      $hlinks.children().first().appendTo($vlinks);
     }
+    breaks.pop();
+  }
 
-    // The visible list is not overflowing
-  } else {
+  // Move items to the menu: all of them on mobile, otherwise only those that overflow
+  var availableSpace = space();
+  while ((isMobile || $vlinks.width() > availableSpace) && $vlinks.children("*:not(.persist)").length > 0) {
+    // Record the width of the list (0 on mobile, so desktop brings the item back and measures again)
+    breaks.push(isMobile ? 0 : $vlinks.width());
 
-    // There is space for another item in the nav
-    while (breaks.length > 0 && availableSpace > breaks[breaks.length - 1]) {
-      // Move the item to the visible list
-      if ($vlinks_persist_tail.children().length > 0) {
-        $hlinks.children().first().insertBefore($vlinks_persist_tail);
-      } else {
-        $hlinks.children().first().appendTo($vlinks);
-      }
-      breaks.pop();
-    }
+    // Move item to the hidden list
+    $vlinks.children("*:not(.persist)").last().prependTo($hlinks);
 
-    // Hide the dropdown btn if hidden list is empty
-    if (breaks.length < 1) {
-      $btn.addClass('hidden');
-      $btn.removeClass('close');
-      $hlinks.addClass('hidden');
-    }
+    availableSpace = space();
+
+    // Show the dropdown btn
+    $btn.removeClass("hidden");
+  }
+
+  // Hide the dropdown btn if hidden list is empty
+  if (breaks.length < 1) {
+    $btn.addClass('hidden');
+    $btn.removeClass('close');
+    $hlinks.addClass('hidden');
   }
 
   // Keep counter updated

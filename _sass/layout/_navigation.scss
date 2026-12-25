@@ -252,11 +252,28 @@
                 transform: scaleX(0); /* hide*/
       }
 
-      &:hover:before {
-        -webkit-transform: scaleX(1);
-            -ms-transform: scaleX(1);
-                transform: scaleX(1); /* reveal*/
+      /* Desktop pointers only: on touch screens the bar stays after a tap */
+      @media (hover: hover) and (min-width: 57.8125em) {
+        &:hover:before {
+          -webkit-transform: scaleX(1);
+              -ms-transform: scaleX(1);
+                  transform: scaleX(1); /* reveal*/
+        }
       }
+    }
+  }
+
+  /* Mobile: only the site name and the theme button stay in the bar, with the
+     theme button beside the menu button. The script moves every page into the menu. */
+  @media (max-width: 57.81em) {
+    .visible-links {
+      display: flex;
+      align-items: center;
+      margin-right: 3.5rem;
+    }
+
+    #theme-toggle {
+      margin-left: auto;
     }
   }
 
