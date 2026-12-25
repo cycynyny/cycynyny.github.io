@@ -31,43 +31,6 @@ Does the flight speed that maximizes specific thrust also minimize fuel consumpt
   <figcaption style="margin-top:0.6em;"><em>Specific thrust (blue, left axis) and thrust-specific fuel consumption (orange, right axis) versus flight Mach number. Line styles distinguish three maximum temperatures.</em></figcaption>
 </figure>
 
-<link rel="stylesheet" href="/assets/css/ramjet-chart.css">
-<figure id="ramjet-chart" hidden>
-  <p>Try it yourself. Raise the maximum temperature or add losses, and watch where each curve peaks or bottoms out.</p>
-  <div class="ramjet-controls">
-    <div class="wide">
-      <label for="ramjet-mach">Flight Mach number <output for="ramjet-mach"></output></label>
-      <input type="range" id="ramjet-mach" name="mach" min="1" max="8" step="0.01" value="2" autocomplete="off">
-    </div>
-    <div class="wide">
-      <label for="ramjet-tmax">Maximum temperature <output for="ramjet-tmax"></output></label>
-      <input type="range" id="ramjet-tmax" name="tmax" min="1800" max="3000" step="50" value="2000" autocomplete="off">
-    </div>
-    <p>Total pressure kept through each component</p>
-    <div>
-      <label for="ramjet-inlet">Inlet <output for="ramjet-inlet"></output></label>
-      <input type="range" id="ramjet-inlet" name="inlet" min="70" max="100" step="1" value="100" autocomplete="off">
-    </div>
-    <div>
-      <label for="ramjet-combustor">Combustion chamber <output for="ramjet-combustor"></output></label>
-      <input type="range" id="ramjet-combustor" name="combustor" min="70" max="100" step="1" value="100" autocomplete="off">
-    </div>
-    <div>
-      <label for="ramjet-nozzle">Nozzle <output for="ramjet-nozzle"></output></label>
-      <input type="range" id="ramjet-nozzle" name="nozzle" min="70" max="100" step="1" value="100" autocomplete="off">
-    </div>
-  </div>
-  <div class="ramjet-values">
-    <span>Specific thrust <strong class="ramjet-thrust"></strong></span>
-    <span>Fuel consumption <strong class="ramjet-tsfc"></strong></span>
-    <button type="button">Reset</button>
-  </div>
-  <svg role="img" aria-label="Specific thrust and thrust-specific fuel consumption versus flight Mach number for the selected temperature and pressure losses. The values at the selected Mach number appear above the plots."></svg>
-  <p class="ramjet-key">Dashed line: same temperature, no pressure losses</p>
-  <figcaption><em>Calculated for γ = 1.4, 220 K ambient air, and a fuel heating value of 45,000 kJ/kg, with exhaust expanded to ambient pressure. Pressure losses are held constant at every Mach number, a simplification.</em></figcaption>
-</figure>
-<script defer src="/assets/js/ramjet-chart.js"></script>
-
 ### Axial compressor aerodynamics
 
 How does the same airflow look to an observer moving with a rotor blade and one standing beside the engine? Students draw velocity triangles in both frames of reference, then use them to explain how the rotor transfers energy to the air and how the stator redirects the flow.
