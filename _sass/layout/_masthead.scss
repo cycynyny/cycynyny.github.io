@@ -100,3 +100,40 @@
 #site-nav .course-nav.selected .course-picker > summary {
   color: #fff;
 }
+
+/* Desktop tabs: a teal bar under the word instead of the highlight. Phones and
+   the overflow menu keep the highlight, where a line gets lost between rows.
+   Starts at 925px, just above the mobile width in theme/_mobile_jade.scss. */
+@media (min-width: 57.8125em) {
+  .greedy-nav .visible-links .masthead__menu-item.selected > a {
+    margin: 0 1rem;
+    padding-left: 0;
+    padding-right: 0;
+    color: var(--global-text-color);
+    background: none;
+    border-radius: 0;
+    font-weight: 400;
+
+    &:before {
+      display: block;
+      background: var(--global-base-color);
+      transform: none;
+    }
+  }
+
+  #site-nav .visible-links .course-nav.selected {
+    > a {
+      margin-right: 0;
+      padding-right: 1.7rem;
+
+      /* Stop the bar at the end of the word, before the arrow */
+      &:before {
+        width: calc(100% - 1.7rem);
+      }
+    }
+
+    .course-picker > summary {
+      color: var(--global-text-color);
+    }
+  }
+}
