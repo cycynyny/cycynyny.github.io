@@ -15,7 +15,7 @@ author_profile: true
 .people-nav a[aria-current] { color:var(--content-heading); background:rgba(64,146,185,.13); border-color:var(--global-link-color); font-weight:600; }
 .people-nav a:last-child { border:0; margin-top:.5em; }
 .people-nav button { display:none; }
-.people-body h3 { background:rgba(112,145,165,.095); padding:.34em .5em; }
+.archive .people-body h2 + h3 { margin-top:1.2em; }
 @media(max-width:74em) {
   .people-layout { display:block; }
   .people-nav { position:sticky; top:var(--mast); z-index:8; background:var(--global-bg-color,#fff); border-bottom:1px solid var(--content-rule); max-height:calc(100dvh - var(--mast) - .5em); }
