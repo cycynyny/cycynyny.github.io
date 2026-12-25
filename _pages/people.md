@@ -123,7 +123,7 @@ box.ontouchend=e=>{const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45
 <h3>Class of 2026</h3>
 <p class="people-entry"><b>Kyle Chen</b><span class="people-degree">B.S. Computer Engineering</span><span>Kyle was first author of the ASME IMECE 2026 paper on using CFD results to estimate aerodynamic drag and predict a rocket’s maximum altitude.</span></p>
 <p class="people-entry"><b>Benjamin Nelson</b><span class="people-degree">B.S. Mechanical Engineering</span><span>Dr. O’Connor and I jointly advised Benjamin on his research into rocket fin flutter. He is pursuing a master’s degree at the University of Minnesota Twin Cities.</span></p>
-<p class="people-entry"><b>David Nguiffo</b><span class="people-degree">MBA</span><span>David was first author of an AIAA SciTech 2026 paper on turbulence modeling for aerodynamic noise prediction. He also co-authored studies of rocket airbrakes and structural testing.</span></p>
+<p class="people-entry"><b>David Nguiffo</b><span class="people-degree">B.S. Mechanical Engineering · MBA</span><span>David was first author of an AIAA SciTech 2026 paper on turbulence modeling for aerodynamic noise prediction. He also co-authored studies of rocket airbrakes and structural testing.</span></p>
 <h3>Class of 2025</h3>
 <p class="people-entry"><b>Forest Siewert</b><span class="people-degree">B.S. Mechanical Engineering</span><span>Dr. O’Connor and I jointly advised Forest. I guided his CFD simulations of Tesla-type valves designed to reduce backflow in rotary detonation engines. Forest presented this research at ASME SSDM 2025 in Houston, TX and is pursuing a Ph.D. at the University of Utah.</span></p>
 <h2 id="research-collaborations"><span id="collaborators"></span>Research Collaborations</h2>
