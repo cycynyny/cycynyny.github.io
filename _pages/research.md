@@ -117,7 +117,7 @@ At both speeds studied, the predicted drag coefficient roughly doubled from full
 
 ### Other undergraduate research
 
-**Flight altitude.** Kyle Chen, Ariana McAvoy, Pablo Adame, and Enrique Borgzinner presented their [surrogate drag model](/publication/2026-c1-surrogate-drag) at the 2026 CSU Statewide Student Research Competition. Their model uses CFD results to estimate the highest altitude a rocket will reach.
+**Flight altitude.** Kyle Chen, Ariana McAvoy, [Pablo Adame](https://www.linkedin.com/in/pablo-adame-8720321a1/), and [Enrique Borgzinner](https://www.linkedin.com/in/enriqueborgzinner/) presented their [surrogate drag model](/publication/2026-c1-surrogate-drag) at the 2026 CSU Statewide Student Research Competition. Their model uses CFD results to estimate the highest altitude a rocket will reach.
 {: .research-project}
 
 **Fin flutter.** Saira Gill and colleagues modeled how elliptical rocket fins respond to aerodynamic forces. Alex Chavez received a 2025 Chico State Student Award for Research &amp; Creativity for this work and co-authored the [2026 AIAA ASCEND paper](/publication/2026-c4-fin-flutter).
