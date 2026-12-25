@@ -187,9 +187,7 @@
     set('reaction', f.reaction.toFixed(2));
     set('rotor', f.rotor.toFixed(3));
     set('stator', f.stator.toFixed(3));
-    set('note', f.stator < LIMIT
-      ? 'Higher risk of stator separation'
-      : '');
+    root.classList.toggle('stator-warning', f.stator < LIMIT);
     drawTriangles(r);
     drawBlade(r);
   }
