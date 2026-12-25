@@ -84,7 +84,7 @@ The design passed all seven required checks. When the student examined the stato
 - **Units:** 3
 - **First offered:** Fall 2026
 - **Next offered:** Spring 2027
-- **Prerequisites:** MECH 332 (Thermodynamics), CIVL 321 (Fluid Mechanics)
-- **Recommended:** MECH 338 (Heat Transfer)
+- **Prerequisites:** MECH 332 Thermodynamics and CIVL 321 Fluid Mechanics
+- **Recommended:** MECH 338 Heat Transfer
 - **Textbook:** Hill and Peterson, *Mechanics and Thermodynamics of Propulsion*, 2nd ed.
 - **Optional reference:** Farokhi, *Aircraft Propulsion*, 2nd ed.

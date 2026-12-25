@@ -79,6 +79,6 @@ In course evaluations from Fall 2024 through Spring 2026, students described how
 - **Units:** 3 (one lecture and two lab sections)
 - **Offered:** Every semester since Fall 2024
 - **Fall 2026 enrollment:** 46 students across both lab sections
-- **Prerequisite:** MATH 121
-- **Recommended:** PHYS 204A
+- **Prerequisite:** MATH 121 Analytic Geometry and Calculus
+- **Recommended:** PHYS 204A Mechanics
 - **Textbook:** William J. Palm, *Introduction to MATLAB for Engineers*
