@@ -147,6 +147,8 @@ facebook:
   publisher              :
 og_image                 : "Self.jpg" # Social media default site image
 og_description           :  # Social media default site image description
+share_image              : "share-card.jpg" # 1200x630 picture in /images/ shown when a link to the site is shared
+share_image_alt          : "Portrait of Yang Chao, Assistant Professor, California State University, Chico"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
