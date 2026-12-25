@@ -1,7 +1,8 @@
 {% include base_path %}
 
+{% include footer-links.html %}
 <div class="page__footer-copyright">
-  Site last updated {{ "now" | date: '%Y-%m-%d' }} &nbsp;|&nbsp; Visitors today: <span id="visits-today">...</span> &nbsp;|&nbsp; Total visitors: <span id="visits-total">...</span>
+  <span class="footer-long">Site last updated</span><span class="footer-short">Updated</span> {{ "now" | date: '%Y-%m-%d' }} &nbsp;|&nbsp; Visitors today: <span id="visits-today">...</span> &nbsp;|&nbsp; <span class="footer-long">Total visitors:</span><span class="footer-short">Total:</span> <span id="visits-total">...</span>
 </div>
 <script>
 (function () {
