@@ -1,8 +1,21 @@
 ---
-layout: archive
+layout: sectioned-archive
 title: "Research"
 permalink: /research/
 author_profile: true
+section_links:
+  - id: supercritical-co-heat-transfer
+    label: Supercritical CO₂ heat transfer
+    short: Supercritical CO₂
+  - id: aerospace-engineering-and-rocketry
+    label: Aerospace engineering and rocketry
+    short: Aerospace
+  - id: engineering-education
+    label: Engineering education and AI literacy
+    short: Engineering education
+  - id: research-opportunities
+    label: Research opportunities
+    short: Opportunities
 ---
 
 My research spans thermal-fluid sciences, aerospace engineering, and engineering education. I use computational modeling and experimental methods to investigate how heat and fluid flow influence the performance of engineering systems, from heat exchangers operating with supercritical carbon dioxide to rocket motors. I am also interested in how engineering students develop the judgment to evaluate computational results as artificial intelligence becomes increasingly accessible.
@@ -10,32 +23,9 @@ My research spans thermal-fluid sciences, aerospace engineering, and engineering
 At Chico State, I direct the Carroll A. Curtis Thermal-Fluids Laboratory and co-advise the Chico Rocketry and Aerospace Club. Undergraduate researchers are actively involved in my work, from developing numerical models and designing experiments to presenting their findings at professional conferences.
 
 <style>
-.research-nav { display:flex; flex-wrap:wrap; gap:.4em 1.2em; font-size:.94em; }
-.research-nav a { white-space:nowrap; position:relative; }
-@media (min-width: 48.01em) {
-  /* Clip the divider before the first link on any wrapped line. */
-  .research-nav { overflow:clip; overflow-clip-margin:4px; }
-  .research-nav a + a::before {
-    content:"";
-    position:absolute;
-    inset-inline-start:-.6em;
-    top:50%;
-    transform:translateY(-50%);
-    height:1em;
-    border-inline-start:1px solid var(--content-rule);
-    pointer-events:none;
-  }
-}
-#main .archive > h2, .outreach-moved { scroll-margin-top:5rem; }
 .outreach-moved { display:none; }
 .outreach-moved:target { display:block; }
 </style>
-<nav class="research-nav" aria-label="Research sections">
-  <a href="#supercritical-co-heat-transfer">Supercritical CO₂</a>
-  <a href="#aerospace-engineering-and-rocketry">Aerospace engineering</a>
-  <a href="#engineering-education">Engineering education</a>
-  <a href="#research-opportunities">Research opportunities</a>
-</nav>
 
 ## Supercritical CO₂ heat transfer
 
