@@ -104,7 +104,7 @@ The student found an eight-stage compressor design that met all seven requiremen
       <p class="blade-warning"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.5 21h21L12 3Zm0 6.5V15m0 2.4v1.2"/></svg>Higher risk of stator separation</p>
     </div>
   </div>
-  <figcaption><em>LE is the leading edge and TE is the trailing edge. Rotor inlet is 1 and rotor exit is 2. Calculated from the project’s mean-radius design, assuming free vortex flow and constant axial velocity. Blade thickness and chord are schematic. The project applied the 0.72 de Haller criterion only at the mean radius.</em></figcaption>
+  <figcaption><em>LE is the leading edge and TE is the trailing edge. Rotor inlet is 1, rotor exit (stator inlet) is 2, and stator exit is 3. Calculated from the project’s mean-radius design, assuming free vortex flow and constant axial velocity. Blade thickness and chord are schematic. The project applied the 0.72 de Haller criterion only at the mean radius.</em></figcaption>
 </figure>
 <script defer src="/assets/js/rotor-blade.js"></script>
 
