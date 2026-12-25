@@ -1,0 +1,50 @@
+/* ==========================================================================
+    MOBILE COLORS - JADE
+    Jade green accents with warm sand neutrals, for the mobile layout only
+    (below $large, where the sidebar collapses). Desktop keeps the colors of
+    the theme set by site_theme. Matching heading and rule colors for page
+    content are in assets/css/content-type.css.
+    ========================================================================== */
+
+@media (max-width: 57.81em) {
+    :root {
+        --global-base-color                 : #005d63;
+        --global-footer-bg-color            : #f5f2eb;
+        --global-border-color               : #e3ded3;
+        --global-dark-border-color          : #cbc4b5;
+        --global-code-background-color      : #faf8f4;
+        --global-fig-caption-color          : #5f6563;
+        --global-link-color                 : #006f76;
+        --global-link-color-hover           : #00464b;
+        --global-link-color-visited         : #33797e;
+        --global-masthead-link-color        : #3c4544;
+        --global-masthead-link-color-hover  : #005d63;
+        --global-text-color                 : #3c4544;
+        --global-text-color-light           : #666c69;
+        --global-thead-color                : #ebe6db;
+        --section-current-bg                : rgba(0, 117, 124, 0.13);
+    }
+
+    html[data-theme="dark"] {
+        --global-base-color                 : #00757c;
+        --global-bg-color                   : #10282a;
+        --global-footer-bg-color            : #0b1e20;
+        --global-border-color               : #35524f;
+        --global-dark-border-color          : #35524f;
+        --global-code-background-color      : #fafafa;
+        --global-fig-caption-color          : #cbd3cf;
+        --global-link-color                 : #7ccbc9;
+        --global-link-color-hover           : #b5e3e1;
+        --global-link-color-visited         : #9dd8d7;
+        --global-masthead-link-color        : #f4f1ea;
+        --global-masthead-link-color-hover  : #7ccbc9;
+        --global-text-color                 : #f4f1ea;
+        --global-text-color-light           : #cbd3cf;
+        --global-thead-color                : #1d3b3d;
+    }
+
+    .masthead__menu-item.selected > a,
+    .masthead__menu-item.selected > a:hover {
+        background: var(--global-base-color);
+    }
+}

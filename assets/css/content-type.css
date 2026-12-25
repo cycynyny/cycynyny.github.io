@@ -13,6 +13,20 @@ html[data-theme="dark"] #main {
   --content-muted: #e1e5e8;
   --content-rule: #797f84;
 }
+/* Mobile layout: jade colors, see _sass/theme/_mobile_jade.scss */
+@media (max-width: 57.81em) {
+  #main {
+    --content-heading: #22403f;
+    --content-muted: #5a625f;
+    --content-rule: #e0dacd;
+    --content-detail: var(--content-muted);
+  }
+  html[data-theme="dark"] #main {
+    --content-heading: #f4f1ea;
+    --content-muted: #cbd3cf;
+    --content-rule: #35524f;
+  }
+}
 #main h1.page__title {
   font-size: var(--title-scale);
   line-height: 1.18;
