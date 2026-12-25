@@ -81,4 +81,4 @@ In course evaluations from Fall 2024 through Spring 2026, students often describ
 
 - **Units:** 3 (1 lecture + 1 activity section)
 - **Offered:** Every semester since Fall 2024
-- **Prerequisites:** CIVL 321, MATH 260, and MECH 332
+- **Prerequisites:** CIVL 321 Fluid Mechanics, MATH 260 Elementary Differential Equations, and MECH 332 Thermodynamics
