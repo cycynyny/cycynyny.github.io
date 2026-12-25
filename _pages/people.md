@@ -59,7 +59,7 @@ html:has(#people-viewer[open]) { overflow:hidden; }
 #people-viewer .people-controls span { flex-basis:100%; text-align:center; }
 </style>
 
-<p>I mentor undergraduate researchers in the Carroll A. Curtis Thermal-Fluids Laboratory at Chico State and co-advise the Chico Rocketry and Aerospace Club (CRAC) with Dr. Dennis O’Connor. Students use simulations, analytical calculations, and experiments to answer questions that arise as they design and build rockets.</p>
+<p>I mentor undergraduate researchers in the Carroll A. Curtis Thermal-Fluids Laboratory at Chico State and co-advise the Chico Rocketry and Aerospace Club (CRAC) with <a href="https://apps.csuchico.edu/directory/Employee/dmoconnor">Dr. Dennis O’Connor</a>. Students use simulations, analytical calculations, and experiments to answer questions that arise as they design and build rockets.</p>
 <nav class="people-nav" aria-label="People sections"><a href="#current-research-students">Current students</a><a href="#student-achievements">Student achievements</a><a href="#research-in-action">Gallery</a><a href="#former-research-students">Former students</a><a href="#faculty-advising">Faculty advising</a></nav>
 <h2 id="current-research-students">Current Research Students</h2>
 <h3>Undergraduate research assistants</h3>
@@ -119,20 +119,16 @@ box.ontouchstart=e=>start=e.touches[0].clientX;
 box.ontouchend=e=>{const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45)show(index+(dx<0?1:-1))};
 })();
 </script>
-<h2 id="former-research-students">Former Research Students</h2>
+<h2 id="former-research-students"><span id="research-collaborations"></span><span id="collaborators"></span>Former Research Students</h2>
 <h3>Class of 2026</h3>
 <p class="people-entry"><b>Kyle Chen</b><span class="people-degree">B.S. Computer Engineering</span><span>Kyle was first author of the ASME IMECE 2026 paper on using CFD results to estimate aerodynamic drag and predict a rocket’s maximum altitude.</span></p>
 <p class="people-entry"><b>Benjamin Nelson</b><span class="people-degree">B.S. Mechanical Engineering</span><span>Dr. O’Connor and I jointly advised Benjamin on rocket fin flutter. He performed finite element analyses to verify Saira Gill’s analytical calculations. He is pursuing a master’s degree at the University of Minnesota Twin Cities.</span></p>
 <p class="people-entry"><b>David Nguiffo</b><span class="people-degree">B.S. Mechanical Engineering · MBA</span><span>David was first author of an AIAA SciTech 2026 paper on turbulence modeling for aerodynamic noise prediction. He also co-authored studies of rocket airbrakes and structural testing.</span></p>
+<p class="people-entry"><b>Elizabeth Rodriguez</b><span class="people-degree">B.S. Computer Science</span><span>Primarily advised by <a href="https://apps.csuchico.edu/directory/Employee/dmoconnor">Dr. Dennis O’Connor</a>, Elizabeth contributed code to our research on structural testing. Her research experiences include an NSF REU through Johns Hopkins University in 2025 and a DOE SULI internship at the National Laboratory of the Rockies in 2026.</span></p>
 <h3>Class of 2025</h3>
+<p class="people-entry"><b>Samaher Shaheen</b><span class="people-degree">B.S. Mechanical Engineering</span><span>Primarily advised by Dr. Dennis O’Connor, Samaher was first author of a paper on vibration-based testing of aerospace structures and co-authored a study of defects in additively manufactured parts. She is pursuing a master’s degree at the University of Utah.</span></p>
 <p class="people-entry"><b>Forest Siewert</b><span class="people-degree">B.S. Mechanical Engineering</span><span>Dr. O’Connor and I jointly advised Forest. I guided his CFD simulations of Tesla-type valves designed to reduce backflow in rotary detonation engines. Forest presented this research at ASME SSDM 2025 in Houston, TX and is pursuing a Ph.D. at the University of Utah.</span></p>
-<h2 id="research-collaborations"><span id="collaborators"></span>Research Collaborations</h2>
-<h3>Chico State</h3>
-<p>Dr. O’Connor was the primary advisor for the following students on our collaborative research projects.</p>
-<p class="people-entry"><b>Elizabeth Rodriguez</b><span class="people-degree">B.S. Computer Science, 2026</span><span>Elizabeth contributed code to our research on structural testing. Her research experiences include an NSF REU through Johns Hopkins University in 2025 and a DOE SULI internship at the National Laboratory of the Rockies in 2026.</span></p>
-<p class="people-entry"><b>Samaher Shaheen</b><span class="people-degree">B.S. Mechanical Engineering, 2025</span><span>Samaher was first author of a paper on vibration-based testing of aerospace structures and co-authored a study of defects in additively manufactured parts. She is pursuing a master’s degree at the University of Utah.</span></p>
-<h3>Embry-Riddle Aeronautical University</h3>
-<p class="people-entry"><b>Kevin Walsh</b><span class="people-degree">M.S. Mechanical Engineering, 2025</span><span>Kevin and I collaborated on supercritical CO₂ heat transfer research.</span></p>
+<p class="people-entry"><b>Kevin Walsh</b><span class="people-degree">M.S. Mechanical Engineering, Embry-Riddle Aeronautical University</span><span>I mentored Kevin in supercritical CO₂ heat transfer research while at Embry-Riddle Aeronautical University. He later published a <a href="https://doi.org/10.2514/6.2026-2271">first-author paper at AIAA SciTech 2026</a> on adiabatic entrance length selection for supercritical CO₂ flows.</span></p>
 <h2 id="faculty-advising">Faculty Advising</h2>
 <h3>Chico Rocketry and Aerospace Club</h3>
 <p class="course-term">Faculty co-advisor · 2024–present</p>
