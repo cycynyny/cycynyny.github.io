@@ -66,22 +66,12 @@
   }
 }
 
-/* Current page: same colors as the current item in "On this page" (menu items
-   only, not the site name). Phones override them in theme/_mobile_jade.scss.
-   The side padding is taken out of the link's margin so the item keeps its
-   width and the menu does not shift. */
-.masthead {
-  --menu-current-color: #303940; /* --content-heading in content-type.css */
-}
-
-html[data-theme="dark"] .masthead {
-  --menu-current-color: #fff;
-}
-
+/* Current page: filled highlight (menu items only, not the site name). The side padding is taken out of the link's
+   margin so the item keeps its width and the menu does not shift. */
 .masthead__menu-item.selected > a,
 .masthead__menu-item.selected > a:hover {
-  color: var(--menu-current-color);
-  background: var(--section-current-bg, rgba(64, 146, 185, 0.13));
+  color: #fff;
+  background: $info-color;
   border-radius: $border-radius;
   font-weight: 700;
   pointer-events: none;
@@ -108,5 +98,5 @@ html[data-theme="dark"] .masthead {
 }
 
 #site-nav .course-nav.selected .course-picker > summary {
-  color: var(--menu-current-color);
+  color: #fff;
 }

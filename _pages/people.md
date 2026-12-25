@@ -12,7 +12,7 @@ author_profile: true
 .people-nav strong,.people-nav a { display:block; padding:.4em .7em; }
 .people-nav a { text-decoration:none; border-left:2px solid var(--content-rule); }
 .people-nav a:hover,.people-nav a:focus-visible { text-decoration:underline; }
-.people-nav a[aria-current] { color:var(--content-heading); background:var(--section-current-bg,rgba(64,146,185,.13)); border-color:var(--global-link-color); font-weight:600; }
+.people-nav a[aria-current] { color:var(--section-current-text); background:var(--section-current-bg,#2f7f93); border-color:var(--section-current-edge); font-weight:600; }
 .people-nav a:last-child { border:0; margin-top:.5em; }
 .people-nav button { display:none; }
 .archive .people-body h2 + h3 { margin-top:1.2em; }

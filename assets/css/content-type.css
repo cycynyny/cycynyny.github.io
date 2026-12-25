@@ -3,6 +3,9 @@
   --content-heading: #303940;
   --content-muted: #575f66;
   --content-rule: #d6dce0;
+  /* Current item in "On this page": same teal as the current menu tab */
+  --section-current-text: #fff;
+  --section-current-edge: #2f7f93;
   --title-scale: 1.778em;
   --section-scale: 1.5em;
   --subsection-scale: 1.222em;
@@ -20,6 +23,8 @@ html[data-theme="dark"] #main {
     --content-muted: #5a625f;
     --content-rule: #e0dacd;
     --content-detail: var(--content-muted);
+    --section-current-text: var(--content-heading);
+    --section-current-edge: var(--global-link-color);
   }
   html[data-theme="dark"] #main {
     --content-heading: #f4f1ea;
