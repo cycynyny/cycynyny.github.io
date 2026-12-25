@@ -93,7 +93,7 @@
   }
 
   /* ---- Turnable blade ---- */
-  const SPAN = 26, N = 14, SIZE = 0.062; // SIZE: drawn axial chord, m (schematic)
+  const SPAN = 26, N = 14, EDGE_ROW = 4, SIZE = 0.062; // SIZE: drawn axial chord, m (schematic)
   const rows = Array.from({ length: SPAN + 1 }, (_, i) => {
     const r = HUB + (TIP - HUB) * i / SPAN;
     return ring(r).map(p => [p[0], p[1], r]);
@@ -126,7 +126,7 @@
     const css = getComputedStyle(root);
     const token = name => css.getPropertyValue(name).trim();
     const dark = token('--metal-dark'), light = token('--metal-light');
-    const scale = Math.min((h - 60) / (TIP - HUB + 0.045), w / 0.135);
+    const scale = Math.min((h - 60) / (TIP - HUB + 0.045), w / 0.14);
     const cos = Math.cos(yaw), sin = Math.sin(yaw), tilt = 0.32;
     const project = ([x, y, z]) => {
       const across = x * cos - y * sin, depth = x * sin + y * cos;
@@ -171,6 +171,13 @@
     const heights = [...points[0], ...points[SPAN]].map(p => p[1]);
     c.fillText('Tip', w / 2, Math.min(...heights) - 12);
     c.fillText('Hub', w / 2, Math.max(...heights) + 24);
+    // Edge names sit just outside the blade near the hub, on whichever side each edge is
+    const row = points[EDGE_ROW], across = row.map(p => p[0]);
+    const leading = row[0], trailing = row[N], leadingLeft = leading[0] < trailing[0];
+    [['LE', leading, leadingLeft], ['TE', trailing, !leadingLeft]].forEach(([name, edge, left]) => {
+      c.textAlign = left ? 'right' : 'left';
+      c.fillText(name, left ? Math.min(...across) - 5 : Math.max(...across) + 5, edge[1] + 5);
+    });
   }
 
   /* ---- Controls ---- */

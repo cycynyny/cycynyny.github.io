@@ -77,7 +77,7 @@ The student found an eight-stage compressor design that met all seven requiremen
 
 <link rel="stylesheet" href="/assets/css/rotor-blade.css">
 <figure id="rotor-blade" hidden>
-  <p>Move along the blade from hub to tip and watch it twist to meet the flow. Drag the blade sideways to turn it.</p>
+  <p>Select a radius from hub to tip to see how the blade section and velocity triangles change. Drag the blade to rotate the view.</p>
   <div class="blade-controls">
     <div>
       <label for="blade-radius">Radius (m) <strong data-value="radius"></strong></label>
@@ -90,7 +90,7 @@ The student found an eight-stage compressor design that met all seven requiremen
     </div>
   </div>
   <div class="blade-views">
-    <canvas role="img" aria-label="Twisted rotor blade with the selected section outlined"></canvas>
+    <canvas role="img" aria-label="Twisted rotor blade with its leading and trailing edges labeled and the selected section outlined"></canvas>
     <svg viewBox="0 0 270 470" role="img" aria-label="Blade section at the selected radius with velocity triangles at the rotor inlet and exit"></svg>
     <div class="blade-values" aria-live="polite">
       <p class="blade-key"><span style="--line: var(--absolute)">Absolute velocity, V (m/s)</span><span style="--line: var(--relative)">Relative velocity, W (m/s)</span><span style="--line: var(--blade)">Blade speed, U (m/s)</span></p>
@@ -104,11 +104,11 @@ The student found an eight-stage compressor design that met all seven requiremen
       <p class="blade-warning"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.5 21h21L12 3Zm0 6.5V15m0 2.4v1.2"/></svg>Higher risk of stator separation</p>
     </div>
   </div>
-  <figcaption><em>Rotor inlet is 1 and rotor exit is 2. Calculated from the project’s mean-radius design, assuming free vortex flow and constant axial velocity. Blade thickness and chord are schematic. The project applied the 0.72 de Haller criterion only at the mean radius.</em></figcaption>
+  <figcaption><em>LE is the leading edge and TE is the trailing edge. Rotor inlet is 1 and rotor exit is 2. Calculated from the project’s mean-radius design, assuming free vortex flow and constant axial velocity. Blade thickness and chord are schematic. The project applied the 0.72 de Haller criterion only at the mean radius.</em></figcaption>
 </figure>
 <script defer src="/assets/js/rotor-blade.js"></script>
 
-The design passed all seven required checks. When the student examined the stator from hub to tip, a concern emerged. The de Haller number, a measure of how much the flow slows through the blade row, fell from 0.738 at the mean radius to 0.692 at the hub. The 0.72 minimum applied only at the mean radius, but the lower hub value flagged a risk of flow separation.
+The design satisfied all seven required checks. The student’s hub-to-tip analysis, however, showed increased diffusion in the stator near the hub. The stator de Haller number, V₃/V₂, defined as the ratio of outlet to inlet velocity, decreased from 0.738 at the mean radius to 0.692 at the hub. The 0.72 minimum applied only at the mean radius, so the design met the requirement. The lower hub value nevertheless indicates stronger flow deceleration and a higher risk of boundary layer separation.
 
 *From a Fall 2026 student project.*
 
