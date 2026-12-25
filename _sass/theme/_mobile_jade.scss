@@ -45,11 +45,6 @@
 
     .masthead__menu-item.selected > a,
     .masthead__menu-item.selected > a:hover {
-        color: #fff;
         background: var(--global-base-color);
-    }
-
-    #site-nav .course-nav.selected .course-picker > summary {
-        color: #fff;
     }
 }
