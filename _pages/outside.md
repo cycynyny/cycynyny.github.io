@@ -1,8 +1,21 @@
 ---
-layout: archive
+layout: sectioned-archive
 title: "Outside the Office"
 permalink: /outside/
 author_profile: true
+section_links:
+  - id: books
+    label: Books
+    short: Books
+  - id: ai-and-technology
+    label: AI and Technology
+    short: AI and Technology
+  - id: cooking
+    label: Cooking
+    short: Cooking
+  - id: travel
+    label: Travel
+    short: Travel
 ---
 
 ## Books
