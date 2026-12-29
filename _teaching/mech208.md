@@ -1,6 +1,29 @@
 ---
 title: "MECH 208 -- Introduction to Technical Computing"
 collection: teaching
+layout: sectioned-course
+section_links:
+  - id: learning-matlab-through-engineering-applications
+    label: "Learning MATLAB"
+    short: "Learning MATLAB"
+  - id: matlab-challenges
+    label: "MATLAB challenges"
+    short: "MATLAB challenges"
+  - id: selected-student-work
+    label: "Student work"
+    short: "Student work"
+  - id: responsible-use-of-artificial-intelligence
+    label: "Responsible use of AI"
+    short: "AI use"
+  - id: student-perspectives
+    label: "Student perspectives"
+    short: "Perspectives"
+  - id: topics-covered
+    label: "Topics covered"
+    short: "Topics covered"
+  - id: course-details
+    label: "Course details"
+    short: "Course details"
 type: "Undergraduate course"
 teaching_term: "Teaching since Fall 2024"
 permalink: /teaching/mech208

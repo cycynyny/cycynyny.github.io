@@ -1,6 +1,23 @@
 ---
 title: "MECH 338 -- Heat Transfer"
 collection: teaching
+layout: sectioned-course
+section_links:
+  - id: engineering-problem-solving
+    label: "Engineering problem-solving"
+    short: "Problem-solving"
+  - id: thermal-design-of-a-finned-electric-water-heater
+    label: "Thermal design project"
+    short: "Thermal design"
+  - id: student-perspectives
+    label: "Student perspectives"
+    short: "Perspectives"
+  - id: topics-covered
+    label: "Topics covered"
+    short: "Topics covered"
+  - id: course-details
+    label: "Course details"
+    short: "Course details"
 type: "Undergraduate course"
 teaching_term: "Teaching since Fall 2024"
 permalink: /teaching/mech338

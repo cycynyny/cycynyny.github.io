@@ -1,0 +1,13 @@
+---
+layout: single
+---
+<style>
+/* Use the course template's existing right gutter so figures retain their width. */
+@media (min-width:79em) {
+  #main .page__content .section-layout { width:calc(100% + 202px); margin-right:0; }
+}
+#main .page__content .section-nav a { text-decoration:none; }
+#main .page__content .section-nav a:hover,
+#main .page__content .section-nav a:focus-visible { text-decoration:underline; }
+</style>
+{% include sectioned-content.html %}

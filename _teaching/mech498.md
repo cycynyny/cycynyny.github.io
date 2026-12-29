@@ -1,6 +1,23 @@
 ---
 title: "MECH 498 -- Introduction to Aerospace Propulsion"
 collection: teaching
+layout: sectioned-course
+section_links:
+  - id: from-fundamentals-to-propulsion-systems
+    label: "Propulsion fundamentals"
+    short: "Fundamentals"
+  - id: selected-teaching-examples
+    label: "Teaching examples"
+    short: "Teaching examples"
+  - id: engineering-documentation-and-professional-practice
+    label: "Engineering documentation"
+    short: "Documentation"
+  - id: final-design-project
+    label: "Final design project"
+    short: "Final design project"
+  - id: course-details
+    label: "Course details"
+    short: "Course details"
 type: "Undergraduate elective"
 teaching_term: "Developed and first offered Fall 2026"
 permalink: /teaching/mech498
