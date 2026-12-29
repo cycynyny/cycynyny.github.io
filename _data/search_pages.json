@@ -1,0 +1,111 @@
+{
+  "/": {
+    "title": "Yang Chao, Ph.D. | Mechanical Engineering | Chico State",
+    "description": "Yang Chao is an Assistant Professor of Mechanical Engineering at Chico State specializing in thermal-fluid sciences, aerospace engineering, and undergraduate research.",
+    "share": "Yang Chao, Ph.D. | Mechanical Engineering | Chico State",
+    "kind": "ProfilePage",
+    "summary": "Assistant Professor of Mechanical Engineering at California State University, Chico. Research in thermal-fluid sciences, aerospace engineering, and engineering education."
+  },
+  "/research/": {
+    "title": "Research in Thermal-Fluid Sciences and Aerospace Engineering | Yang Chao",
+    "description": "Yang Chao’s research at Chico State focuses on supercritical CO₂ heat transfer, aerospace thermal systems, computational fluid dynamics, and engineering education.",
+    "share": "Thermal-Fluid Sciences and Aerospace Research | Yang Chao",
+    "kind": "WebPage"
+  },
+  "/publications/": {
+    "title": "Publications | Yang Chao, Ph.D.",
+    "description": "Journal articles, conference papers, and abstracts by Yang Chao on supercritical CO₂ heat transfer, thermal-fluid sciences, and aerospace engineering.",
+    "share": "Publications | Yang Chao, Ph.D.",
+    "kind": "CollectionPage"
+  },
+  "/teaching/": {
+    "title": "Mechanical Engineering Teaching | Yang Chao",
+    "description": "Mechanical engineering courses taught by Yang Chao at Chico State, including technical computing, heat transfer, and aerospace propulsion.",
+    "share": "Mechanical Engineering Teaching | Yang Chao",
+    "kind": "CollectionPage"
+  },
+  "/outreach/": {
+    "title": "Engineering Outreach | Yang Chao",
+    "description": "Engineering outreach at Chico State through high school rocketry partnerships, undergraduate mentoring, and student-designed virtual reality experiences.",
+    "share": "Engineering Outreach | Yang Chao",
+    "kind": "WebPage"
+  },
+  "/people/": {
+    "title": "Undergraduate Research and Mentorship | Yang Chao",
+    "description": "Undergraduate researchers, student achievements, conference presentations, and research mentorship in thermal-fluid sciences and rocketry at Chico State.",
+    "share": "Undergraduate Research and Mentorship | Yang Chao",
+    "kind": "WebPage"
+  },
+  "/outside/": {
+    "title": "Outside the Office | Yang Chao",
+    "description": "Yang Chao’s interests outside academia, including reading, artificial intelligence, cooking, and travel.",
+    "share": "Outside the Office | Yang Chao",
+    "kind": "WebPage"
+  },
+  "/cv/": {
+    "title": "Curriculum Vitae | Yang Chao, Ph.D.",
+    "description": "Yang Chao’s academic appointments, education, research grants, publications, teaching experience, professional service, and selected honors.",
+    "share": "Curriculum Vitae | Yang Chao, Ph.D.",
+    "kind": "WebPage"
+  },
+  "/news/": {
+    "title": "Earlier News | Yang Chao",
+    "description": "Previous research announcements, student accomplishments, teaching activities, and professional recognition from Yang Chao at Chico State.",
+    "share": "Earlier News | Yang Chao",
+    "kind": "CollectionPage"
+  },
+  "/teaching/mech208": {
+    "title": "MECH 208 – Introduction to Technical Computing | Yang Chao",
+    "description": "Introduction to Technical Computing at Chico State. MATLAB programming, numerical methods, engineering applications, and selected student projects.",
+    "share": "MECH 208 – Introduction to Technical Computing | Chico State",
+    "kind": "WebPage",
+    "code": "MECH 208",
+    "school": "California State University, Chico",
+    "name": "Introduction to Technical Computing"
+  },
+  "/teaching/mech338": {
+    "title": "MECH 338 – Heat Transfer | Yang Chao",
+    "description": "Heat Transfer at Chico State. Conduction, convection, radiation, numerical modeling, and engineering design applications.",
+    "share": "MECH 338 – Heat Transfer | Chico State",
+    "kind": "WebPage",
+    "code": "MECH 338",
+    "school": "California State University, Chico",
+    "name": "Heat Transfer"
+  },
+  "/teaching/mech498": {
+    "title": "MECH 498 – Introduction to Aerospace Propulsion | Yang Chao",
+    "description": "Introduction to Aerospace Propulsion at Chico State. Jet engine performance, thermodynamics, supersonic inlets, and axial compressor design.",
+    "share": "MECH 498 – Introduction to Aerospace Propulsion | Chico State",
+    "kind": "WebPage",
+    "code": "MECH 498",
+    "school": "California State University, Chico",
+    "name": "Introduction to Aerospace Propulsion"
+  },
+  "/teaching/erau-jet-propulsion": {
+    "title": "AE 403 – Jet Propulsion | Yang Chao",
+    "description": "Jet propulsion at Embry-Riddle Aeronautical University. Yang Chao served as a graduate teaching assistant from Spring 2018 through Spring 2019.",
+    "share": "AE 403 – Jet Propulsion | Embry-Riddle Aeronautical University",
+    "kind": "WebPage",
+    "code": "AE 403",
+    "school": "Embry-Riddle Aeronautical University",
+    "name": "Jet Propulsion"
+  },
+  "/teaching/erau-intermediate-heat-transfer": {
+    "title": "AE 508 – Intermediate Heat Transfer | Yang Chao",
+    "description": "Intermediate heat transfer at Embry-Riddle Aeronautical University. Yang Chao served as a graduate teaching assistant in Fall 2019 and Spring 2020.",
+    "share": "AE 508 – Intermediate Heat Transfer | Embry-Riddle Aeronautical University",
+    "kind": "WebPage",
+    "code": "AE 508",
+    "school": "Embry-Riddle Aeronautical University",
+    "name": "Intermediate Heat Transfer"
+  },
+  "/teaching/erau-heat-transfer": {
+    "title": "ES 403 – Heat Transfer | Yang Chao",
+    "description": "Heat transfer at Embry-Riddle Aeronautical University. Yang Chao taught ES 403 as instructor of record from Spring 2022 through Spring 2024.",
+    "share": "ES 403 – Heat Transfer | Embry-Riddle Aeronautical University",
+    "kind": "WebPage",
+    "code": "ES 403",
+    "school": "Embry-Riddle Aeronautical University",
+    "name": "Heat Transfer"
+  }
+}

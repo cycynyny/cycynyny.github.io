@@ -1,73 +1,57 @@
 {% include base_path %}
-
-<!-- begin SEO -->
-{% if site.url %}
-  {% assign seo_url = site.url | append: site.baseurl %}
-{% endif %}
-{% assign seo_url = seo_url | default: site.github.url %}
-
-{% if page.browser_title %}
-  {% assign seo_title = page.browser_title | strip_newlines | escape_once %}
-{% elsif page.title %}
-  {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
-  {% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}
-{% endif %}
-
-{% if site.url %}
-  {% assign canonical_url = page.url | replace: "index.html", "" | prepend: site.url %}
-{% endif %}
-
-<title>{{ seo_title | default: site.title }}{% if paginator %}{% unless paginator.page == 1 %} {{ site.title_separator }} {{ site.data.ui-text[site.locale].page | default: "Page" }} {{ paginator.page }}{% endunless %}{% endif %}</title>
-
-{% assign seo_description = page.description | default: page.excerpt | default: site.description %}
-{% if seo_description %}
-  {% assign seo_description = seo_description | markdownify | strip_html | strip_newlines | escape_once | strip %}
-{% endif %}
-{% if seo_description == "" %}{% assign seo_description = site.description %}{% endif %}
-<meta name="description" content="{{ seo_description }}">
-
-{% assign seo_author = page.author | default: page.author[0] | default: site.author[0] %}
-{% if seo_author %}
-  {% if seo_author.twitter %}
-    {% assign seo_author_twitter = seo_author.twitter %}
+{% assign seo_url = site.url | default: site.github.url | append: site.baseurl %}
+{% assign canonical_url = page.url | replace: "/index.html", "/" | absolute_url %}
+{% assign info = site.data.search_pages[page.url] %}
+{% assign heading = page.title | strip_html | strip_newlines | strip %}
+{% assign fallback = heading | append: " | " | append: site.title %}
+{% assign seo_title = info.title | default: page.browser_title | default: fallback %}
+{% assign share_title = info.share | default: page.share_title | default: heading | default: site.title %}
+{% assign description = info.description | default: page.description | default: page.excerpt | strip_html | strip_newlines | strip | default: site.description %}
+{% assign og_type = 'website' %}
+{% assign published = false %}
+{% if page.collection == 'publications' %}
+  {% assign authors = page.authors | replace: ', and ', ', ' | split: ', ' %}
+  {% if page.publication_status %}
+    {% capture description %}{{ page.venue }}, {{ page.location | replace: 'Vancouver, Canada', 'Vancouver, BC, Canada' }}. {{ page.paper_number }}. {{ page.publication_status }}.{% endcapture %}
+  {% elsif page.category == 'abstracts' %}
+    {% capture description %}{{ page.publication_type }} at {{ page.venue }}, {{ page.details }} {{ page.authors }}{% endcapture %}
   {% else %}
-    {% if site.data.authors and site.data.authors[seo_author] %}
-      {% assign seo_author_twitter = site.data.authors[seo_author].twitter  %}
-    {% else %}
-      {% assign seo_author_twitter = seo_author  %}
+    {% assign published = true %}
+    {% assign og_type = 'article' %}
+    {% assign pub_date = page.date | date: "%Y" %}
+    {% if page.verified_publication_date %}
+      {% assign pub_date = page.verified_publication_date | date: "%Y-%m-%d" %}
+      <meta property="article:published_time" content="{{ page.verified_publication_date | date_to_xmlschema }}">
     {% endif %}
-  {% endif %}
-  {% assign seo_author_twitter = seo_author_twitter | replace: "@", "" %}
-{% endif %}
-
-{% if page.date %}
-  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
-{% endif %}
-
-{% if seo_url %}
-  <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
-{% endif %}
-
-{% if site.twitter.username %}
-  <meta name="twitter:site" content="@{{ site.twitter.username | replace: "@", "" }}">
-  <meta name="twitter:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
-  <meta name="twitter:description" content="{{ seo_description }}">
-  <meta name="twitter:url" content="{{ canonical_url }}">
-
-  {% if page.header.image %}
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="{% if page.header.image contains "://" %}{{ page.header.image }}{% else %}{{ page.header.image | prepend: "/images/" | prepend: base_path }}{% endif %}">
-  {% else %}
-    <meta name="twitter:card" content="summary">
-    {% if site.og_image %}
-      <meta name="twitter:image" content="{{ site.og_image | prepend: "/images/" | prepend: base_path }}">
-    {% endif %}
-  {% endif %}
-
-  {% if seo_author_twitter %}
-    <meta name="twitter:creator" content="@{{ seo_author_twitter }}">
+    {% capture description %}{{ page.authors }}. {{ page.venue }}, {{ page.details }}{% if page.doi %} DOI {{ page.doi }}{% endif %}{% endcapture %}
+    {% assign description = description | replace: '.. ', '. ' %}
+    {% include citation-tags.html %}
   {% endif %}
 {% endif %}
+<title>{{ seo_title | escape_once }}{% if paginator and paginator.page > 1 %} – {{ paginator.page }}{% endif %}</title>
+<meta name="description" content="{{ description | escape_once }}">
+<link rel="canonical" href="{{ canonical_url | escape_once }}">
+
+{% assign share_image = site.share_image | prepend: '/images/' | absolute_url %}
+{% assign summary = info.summary | default: description %}
+<meta property="og:locale" content="{{ site.locale | replace: '-', '_' }}">
+<meta property="og:site_name" content="{{ site.title | escape_once }}">
+<meta property="og:type" content="{{ og_type }}">
+<meta property="og:title" content="{{ share_title | escape_once }}">
+<meta property="og:description" content="{{ summary | escape_once }}">
+<meta property="og:url" content="{{ canonical_url | escape_once }}">
+<meta property="og:image" content="{{ share_image }}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site.share_image_alt | escape_once }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ share_title | escape_once }}">
+<meta name="twitter:description" content="{{ summary | escape_once }}">
+<meta name="twitter:image" content="{{ share_image }}">
+<meta name="twitter:image:alt" content="{{ site.share_image_alt | escape_once }}">
+{% if site.twitter.username %}<meta name="twitter:site" content="@{{ site.twitter.username | remove: '@' | escape }}">{% endif %}
+{% include academic-schema.html %}
 
 {% if site.facebook %}
   {% if site.facebook.publisher %}
@@ -86,18 +70,6 @@
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-{% if site.social %}
-  <script type="application/ld+json">
-    {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
-    }
-  </script>
-{% endif %}
-
 {% if site.google_site_verification %}
   <meta name="google-site-verification" content="{{ site.google_site_verification }}" />
 {% endif %}
@@ -110,43 +82,3 @@
 {% if site.yandex_site_verification %}
   <meta name="yandex-verification" content="{{ site.yandex_site_verification }}">
 {% endif %}
-<!-- end SEO -->
-
-<!-- Open Graph protocol data (https://ogp.me/), used by social media -->
-<meta property="og:locale" content="{{ site.locale | default: "en" }}">
-<meta property="og:site_name" content="{{ site.title }}"> 
-<meta property="og:title" content="{{ page.share_title | default: page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
-{% if page.date %}
-  <meta property="og:type" content="article">
-{% endif %}
-<meta property="og:description" content="{{ seo_description }}">
-{% if seo_url %}
-  <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
-{% endif %}
-
-{% if site.og_image %}
-  <script type="application/ld+json">
-    {
-      "@context": "http://schema.org",
-      "@type": "Organization",
-      "url": {{ seo_url | jsonify }},
-      "logo": {{ site.og_image | prepend: "/images/" | prepend: base_path | jsonify }}
-    }
-  </script>
-{% endif %}
-
-{% if page.header.image %}
-  <meta property="og:image" content="{% if page.header.image contains "://" %}{{ page.header.image }}{% else %}{{ page.header.image | prepend: "/images/" | prepend: base_path }}{% endif %}">
-{% elsif page.header.overlay_image %}
-  <meta property="og:image" content="{% if page.header.overlay_image contains "://" %}{{ page.header.overlay_image }}{% else %}{{ page.header.overlay_image | prepend: "/images/" | prepend: base_path }}{% endif %}">
-{% elsif site.share_image %}
-  <meta property="og:image" content="{{ site.share_image | prepend: "/images/" | prepend: base_path }}">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="{{ site.share_image_alt | escape_once }}">
-  {% unless site.twitter.username %}
-    <meta name="twitter:card" content="summary_large_image">
-  {% endunless %}
-{% endif %}
-<!-- end Open Graph protocol -->

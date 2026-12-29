@@ -1,0 +1,89 @@
+{% assign home = '/' | absolute_url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ home }}#website",
+      "url": "{{ home }}",
+      "name": {{ site.title | jsonify }},
+      "author": {"@id": "{{ home }}#yang-chao"}
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ home }}#yang-chao",
+      "name": {{ site.name | jsonify }},
+      "url": "{{ home }}",
+      "alternateName": "晁杨",
+      "honorificSuffix": "Ph.D.",
+      "image": {{ site.author.avatar | prepend: '/images/' | absolute_url | jsonify }},
+      "jobTitle": "Assistant Professor of Mechanical Engineering",
+      "description": "Director, Carroll A. Curtis Thermal-Fluids Laboratory",
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": "California State University, Chico",
+        "url": {{ site.author.employer_url | jsonify }},
+        "department": {"@type": "Organization", "name": "Department of Mechanical and Mechatronic Engineering and Advanced Manufacturing"}
+      },
+      "alumniOf": [
+        {"@type":"CollegeOrUniversity","name":"Embry-Riddle Aeronautical University"},
+        {"@type":"CollegeOrUniversity","name":"Civil Aviation University of China"}
+      ],
+      "knowsAbout": ["Heat transfer","Thermal-fluid sciences","Supercritical carbon dioxide","Computational fluid dynamics","Aerospace engineering","Aerospace propulsion","Engineering education"],
+      "sameAs": [
+        {{ site.author.googlescholar | jsonify }},
+        {{ site.author.orcid | jsonify }},
+        {{ site.author.linkedin | prepend: "https://www.linkedin.com/in/" | jsonify }},
+        {{ site.author.github | prepend: "https://github.com/" | jsonify }},
+        "https://apps.csuchico.edu/directory/Employee/ychao"
+      ]
+    },
+    {
+      "@type": {{ info.kind | default: "WebPage" | jsonify }},
+      "@id": "{{ canonical_url }}#webpage",
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ seo_title | jsonify }},
+      "description": {{ description | jsonify }},
+      "isPartOf": {"@id": "{{ home }}#website"}
+      {% if page.url == '/' %}
+        ,"mainEntity": {"@id": "{{ home }}#yang-chao"}
+      {% elsif info.code %}
+        ,"mainEntity": {
+          "@type": "Course",
+          "courseCode": {{ info.code | jsonify }},
+          "name": {{ info.name | jsonify }},
+          "description": {{ description | jsonify }},
+          "provider": {"@type":"CollegeOrUniversity","name":{{ info.school | jsonify }}}
+        }
+      {% elsif page.collection == 'publications' %}
+        ,"mainEntity": {
+          "@type": "{% if published %}ScholarlyArticle{% else %}CreativeWork{% endif %}",
+          "name": {{ heading | jsonify }},
+          "author": [
+            {% for author_name in authors %}
+              {% if author_name == 'Y. Chao' %}{"@id":"{{ home }}#yang-chao"}{% else %}{"@type":"Person","name":{{ author_name | jsonify }}}{% endif %}{% unless forloop.last %},{% endunless %}
+            {% endfor %}
+          ],
+          "description": {{ description | jsonify }}
+          {% if published %}
+            ,"datePublished": {{ pub_date | jsonify }}
+            {% if page.doi %},"sameAs": {{ page.doi | prepend: 'https://doi.org/' | jsonify }}{% endif %}
+            {% if page.category == 'manuscripts' %}
+              ,"isPartOf": {"@type":"Periodical","name":{{ page.venue | jsonify }}}
+              {% if page.pages contains '–' %},"pagination": {{ page.pages | jsonify }}{% elsif page.pages %},"identifier": {{ page.pages | jsonify }}{% endif %}
+            {% else %}
+              ,"isPartOf": {"@type":"CreativeWork","name":{{ page.venue | jsonify }}}
+              {% if page.paper_number %},"identifier": {{ page.paper_number | jsonify }}{% endif %}
+            {% endif %}
+          {% elsif page.publication_status %}
+            ,"creativeWorkStatus": {{ page.publication_status | jsonify }}
+          {% else %}
+            ,"genre": {{ page.publication_type | jsonify }}
+          {% endif %}
+        }
+      {% endif %}
+    }
+  ]
+}
+</script>
