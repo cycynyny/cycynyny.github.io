@@ -8,21 +8,21 @@
 
   <div class="author__avatar">
     {% if author.avatar contains "://" %}
-    	<img src="{{ author.avatar }}" alt="{{ author.name }}"  fetchpriority="high" loading="lazy" />
+    	<img src="{{ author.avatar }}" alt="{{ author.name | default: site.name | escape }}" fetchpriority="high" />
     {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}"  fetchpriority="high" loading="lazy" />
+    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name | default: site.name | escape }}" fetchpriority="high" />
     {% endif %}
   </div>
 
   <div class="author__content{% unless author.name or author.pronouns or author.bio %} author__content--empty{% endunless %}">
-    <h3 class="author__name">{{ author.name }}</h3>
+    {% if author.name and author.name != blank %}<h3 class="author__name">{{ author.name }}</h3>{% endif %}
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
 
   <div class="author__urls-wrapper">
-    <button class="btn btn--inverse">Contact &amp; Links</button>
-    <ul class="author__urls social-icons">
+    <button type="button" class="btn btn--inverse" aria-controls="author-contact-links" aria-expanded="false">Contact &amp; Links</button>
+    <ul id="author-contact-links" class="author__urls social-icons">
       <!-- Font Awesome icons / Biographic information  -->
       {% if author.location %}
         <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>{{ author.location }}</li>
@@ -40,40 +40,40 @@
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
       {% if author.academia %}
-        <li><a href="{{ author.academia }}"><i class="ai ai-academia ai-fw icon-pad-right" aria-hidden="true"></i>Academia</a></li>
+        <li><a href="{{ author.academia }}"><i aria-hidden="true" class="ai ai-academia ai-fw icon-pad-right" aria-hidden="true"></i>Academia</a></li>
       {% endif %}
       {% if author.arxiv %}
-        <li><a href="{{ author.arxiv }}"><i class="ai ai-arxiv ai-fw icon-pad-right"></i>arXiv</a></li>
+        <li><a href="{{ author.arxiv }}"><i aria-hidden="true" class="ai ai-arxiv ai-fw icon-pad-right"></i>arXiv</a></li>
       {% endif %}      
       {% if author.googlescholar %}
-        <li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar</a></li>
+        <li><a href="{{ author.googlescholar }}"><i aria-hidden="true" class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar</a></li>
       {% endif %}
       {% if author.inspire-hep %}
-        <li><a href="{{ author.inspire-hep }}"><i class="ai ai-inspire ai-fw icon-pad-right"></i>INSPIRE-HEP</a></li>
+        <li><a href="{{ author.inspire-hep }}"><i aria-hidden="true" class="ai ai-inspire ai-fw icon-pad-right"></i>INSPIRE-HEP</a></li>
       {% endif %}      
       {% if author.impactstory %}
-        <li><a href="{{ author.impactstory }}"><i class="ai ai-impactstory ai-fw icon-pad-right"></i>Impactstory</a></li>
+        <li><a href="{{ author.impactstory }}"><i aria-hidden="true" class="ai ai-impactstory ai-fw icon-pad-right"></i>Impactstory</a></li>
       {% endif %}
       {% if author.orcid %}
-        <li><a href="{{ author.orcid }}"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
+        <li><a href="{{ author.orcid }}"><i aria-hidden="true" class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
       {% endif %}
       {% if author.pubmed %}
-        <li><a href="{{ author.pubmed }}"><i class="ai ai-pubmed ai-fw icon-pad-right"></i>PubMed</a></li>
+        <li><a href="{{ author.pubmed }}"><i aria-hidden="true" class="ai ai-pubmed ai-fw icon-pad-right"></i>PubMed</a></li>
       {% endif %}                        
       {% if author.researchgate %}
         <li><a href="{{ author.researchgate }}"><i class="fab fa-fw fa-researchgate icon-pad-right" aria-hidden="true"></i>ResearchGate</a></li>
       {% endif %}
       {% if author.scopus %}
-        <li><a href="{{ author.scopus }}"><i class="ai ai-scopus ai-fw icon-pad-right"></i>Scopus</a></li>
+        <li><a href="{{ author.scopus }}"><i aria-hidden="true" class="ai ai-scopus ai-fw icon-pad-right"></i>Scopus</a></li>
       {% endif %}
       {% if author.semantic %}
-        <li><a href="{{ author.semantic }}"><i class="ai ai-semantic-scholar ai-fw icon-pad-right"></i>Semantic Scholar</a></li>
+        <li><a href="{{ author.semantic }}"><i aria-hidden="true" class="ai ai-semantic-scholar ai-fw icon-pad-right"></i>Semantic Scholar</a></li>
       {% endif %}
       {% if author.ssrn %}
-        <li><a href="{{ author.ssrn }}"><i class="ai ai-ssrn ai-fw icon-pad-right"></i>SSRN</a></li>
+        <li><a href="{{ author.ssrn }}"><i aria-hidden="true" class="ai ai-ssrn ai-fw icon-pad-right"></i>SSRN</a></li>
       {% endif %}
       {% if author.zotero %}
-        <li><a href="{{ author.zotero }}"><i class="ai ai-zotero ai-fw icon-pad-right"></i>Zotero</a></li>
+        <li><a href="{{ author.zotero }}"><i aria-hidden="true" class="ai ai-zotero ai-fw icon-pad-right"></i>Zotero</a></li>
       {% endif %}
 
       <!-- Font Awesome icons / Repositories and software development -->
@@ -173,5 +173,15 @@
       <li><a href="https://www.zhihu.com/people/{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu icon-pad-right" aria-hidden="true"></i>Zhihu</a></li>
       {% endif %}      
     </ul>
+    <script>
+      (() => {
+        const links = document.getElementById('author-contact-links');
+        const button = links.previousElementSibling;
+        // Follow the existing fade toggle and responsive layout without a second click handler.
+        const syncExpanded = () => button.setAttribute('aria-expanded', String(links.getClientRects().length > 0));
+        syncExpanded();
+        new ResizeObserver(syncExpanded).observe(links);
+      })();
+    </script>
   </div>
 </div>

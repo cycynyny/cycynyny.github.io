@@ -32,7 +32,7 @@ Students interested in undergraduate research in thermal-fluid sciences or rocke
 - **Dec 2026** Completed the inaugural offering of [MECH 498 – Introduction to Aerospace Propulsion](/teaching/mech498), a technical elective I developed for mechanical engineering students at Chico State.
 - **Nov 2026** Accompanied three undergraduate researchers to [ASME IMECE 2026](/people/#student-achievements) in Vancouver, BC, Canada, where our team presented three papers on aerodynamic drag modeling, airbrake design, and aerospace structural failure.
 - **Nov 2026** Received the NSF-sponsored ASME IMECE 2026 Rising Stars Travel Grant.
-- **Jun 2026** The Chico Rocketry and Aerospace Club achieved its best finish to date at IREC 2026, placing 23rd among 141 teams in the 10,000-foot COTS category. [Chico State Today](https://today.csuchico.edu/chico-state-rocketry-team-soars-to-best-ever-finish-at-international-competition/)
+- **Jun 2026** The Chico Rocketry and Aerospace Club placed 23rd among 141 teams at IREC 2026, its best finish to date. [Chico State Today](https://today.csuchico.edu/chico-state-rocketry-team-soars-to-best-ever-finish-at-international-competition/)
 - **May 2026** Received a 2026–2027 [CSU RSCA Grant](/research/#thermal-response-in-small-scale-rocket-systems) of $7,656 as principal investigator.
 {: .news-items}
 
