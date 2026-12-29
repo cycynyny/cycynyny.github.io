@@ -115,3 +115,16 @@ html[data-theme="dark"] #main {
   html:not([data-theme="dark"]) :is(#main .pagination a, .page__footer, .page__footer .page__footer-copyright) { color: #575f66; }
   html[data-theme="dark"] #main { --content-detail: var(--content-muted); }
 }
+
+/* Keep dates together in the homepage and archive news lists. */
+#main .news-items > li { margin-bottom: .72em; }
+#main .news-items > li > strong:first-child {
+  display: inline-block;
+  min-width: 5.1em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 30em) {
+  #main .news-items > li > strong:first-child { display: block; }
+}
+#main #news { scroll-margin-top: 5rem; }
