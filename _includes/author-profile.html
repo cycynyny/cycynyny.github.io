@@ -177,7 +177,6 @@
       (() => {
         const links = document.getElementById('author-contact-links');
         const button = links.previousElementSibling;
-        // Follow the existing fade toggle and responsive layout without a second click handler.
         const syncExpanded = () => button.setAttribute('aria-expanded', String(links.getClientRects().length > 0));
         syncExpanded();
         new ResizeObserver(syncExpanded).observe(links);
