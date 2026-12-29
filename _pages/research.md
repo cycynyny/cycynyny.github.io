@@ -20,7 +20,7 @@ section_links:
 
 My research spans thermal-fluid sciences, aerospace engineering, and engineering education. I use computational modeling and experimental methods to investigate how heat and fluid flow influence the performance of engineering systems, from heat exchangers operating with supercritical carbon dioxide to rocket motors. I am also interested in how engineering students develop the judgment to evaluate computational results as artificial intelligence becomes increasingly accessible.
 
-At Chico State, I direct the Carroll A. Curtis Thermal-Fluids Laboratory and co-advise the Chico Rocketry and Aerospace Club. Undergraduate researchers are actively involved in my work, from developing numerical models and designing experiments to presenting their findings at professional conferences.
+At Chico State, I direct the Carroll A. Curtis Thermal-Fluids Laboratory and serve as a faculty advisor to the Chico Rocketry and Aerospace Club. Undergraduate researchers are actively involved in my work, from developing numerical models and designing experiments to presenting their findings at professional conferences.
 
 <style>
 .outreach-moved { display:none; }
@@ -86,7 +86,7 @@ My undergraduate researchers and I investigate how rockets respond to heat, aero
 *CSU RSCA Grant · 2026–2027 · $7,656 · Principal investigator*
 {: .research-funding}
 
-A rocket motor’s outer casing can keep warming after the heat source shuts off. Heat stored in the liner continues to move outward. [Alex Chavez](https://www.linkedin.com/in/alexchavez1125/) and [Saira Gill](https://www.linkedin.com/in/sairarkgill/) are studying this delay in their MECH 499H honors project, which I co-advise with Dr. Dennis O’Connor.
+A rocket motor’s outer casing can keep warming after the heat source shuts off. Heat stored in the liner continues to move outward. Alex Chavez and Saira Gill are studying this delay in their MECH 499H honors project, which I co-advise with Dr. Dennis O’Connor.
 
 In Fall 2026, Alex and Saira built a transient thermal model in ANSYS Mechanical. They applied heat for the first 7.5 seconds of a 60-second simulation. Preliminary simulations indicated that the outer casing would reach its peak temperature of 34.75 °C at 15.94 seconds, about 8.4 seconds after heating ended.
 
@@ -117,13 +117,13 @@ At both speeds studied, the predicted drag coefficient roughly doubled from full
 
 ### Other undergraduate research
 
-**Flight altitude.** Kyle Chen, Ariana McAvoy, [Pablo Adame](https://www.linkedin.com/in/pablo-adame-8720321a1/), and [Enrique Borgzinner](https://www.linkedin.com/in/enriqueborgzinner/) presented their [surrogate drag model](/publication/2026-c1-surrogate-drag) at the 2026 CSU Statewide Student Research Competition. Their model uses CFD results to estimate the highest altitude a rocket will reach.
+**Flight altitude.** Kyle Chen, Ariana McAvoy, Pablo Adame, and Enrique Borgzinner presented their [surrogate drag model](/publication/2026-c1-surrogate-drag) at the 2026 CSU Statewide Student Research Competition. Their model uses CFD results to estimate the highest altitude a rocket will reach.
 {: .research-project}
 
 **Fin flutter.** Saira Gill and colleagues modeled how elliptical rocket fins respond to aerodynamic forces. Alex Chavez received a 2025 Chico State Student Award for Research &amp; Creativity for this work and co-authored the [2026 AIAA ASCEND paper](/publication/2026-c4-fin-flutter).
 {: .research-project}
 
-**Structural failure.** [Parker Truscott](https://www.linkedin.com/in/parker-truscott-5247212b0/) and colleagues compared a simplified model with finite element simulations to predict where a cantilever beam might fail under launch loads.
+**Structural failure.** Parker Truscott and colleagues compared a simplified model with finite element simulations to predict where a cantilever beam might fail under launch loads.
 {: .research-project}
 
 In November 2026, Chico State students presented the airbrake, drag modeling, and structural failure projects at ASME IMECE in Vancouver. [Meet the student researchers →](/people/#student-achievements)

@@ -16,7 +16,7 @@ redirect_from:
 
 ---
 
-At California State University, Chico, I direct the **Carroll A. Curtis Thermal-Fluids Laboratory** and co-advise the **Chico Rocketry and Aerospace Club (CRAC)**.
+At California State University, Chico, I direct the **Carroll A. Curtis Thermal-Fluids Laboratory** and serve as a faculty advisor to the **Chico Rocketry and Aerospace Club (CRAC)**.
 
 My [research](/research/) focuses on **thermal-fluid sciences and aerospace systems**. I study how supercritical carbon dioxide transfers heat as it flows through heat exchangers and how temperatures change inside small rockets during flight.
 

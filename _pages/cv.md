@@ -48,7 +48,7 @@ Graduate Teaching Assistant, Mechanical and Aerospace Engineering, 2018–2022
 
 At Chico State, I teach Introduction to Technical Computing (MECH 208) and Heat Transfer (MECH 338). I developed Introduction to Aerospace Propulsion (MECH 498) and first taught it in Fall 2026.
 
-I mentor undergraduate researchers in thermal-fluid sciences and rocketry. I also serve as faculty advisor to the Chico Rocketry and Aerospace Club and technical advisor to SAE Baja.
+I mentor undergraduate researchers in thermal-fluid sciences and rocketry. I also serve as a faculty advisor to the Chico Rocketry and Aerospace Club.
 
 [Courses](/teaching/) · [Student research and mentorship](/people/)
 
