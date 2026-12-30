@@ -191,7 +191,14 @@ Professors do research in the lab. I also do research in my kitchen. Cooking kee
 </div>
 
 <style>
-#cooking { display:flex; align-items:center; justify-content:space-between; }
+#travel select { margin:0; width:auto; max-width:54%; min-height:44px; padding:4px 8px; border:1px solid var(--content-rule); border-radius:6px; font-family:inherit; font-weight:400; font-size:16px; color:inherit; background-color:transparent; }
+#main .section-body > .trip-heading { display:flex; align-items:center; gap:8px; justify-content:space-between; margin:1.2em 0 .5em; scroll-margin-top:5rem; }
+.trip-heading small { font-size:15px; font-weight:400; margin-left:auto; margin-right:5px; white-space:nowrap; }
+.trip-heading .cook-controls { flex:none; }
+.travel-strip { display:flex; overflow-x:auto; gap:16px; padding:2px 0 6px; scrollbar-width:thin; }
+.travel-strip a, .travel-strip img { display:block; margin:0; }
+@media(max-width:680px) { .trip-heading small { display:none; } }
+#travel, #cooking { display:flex; align-items:center; justify-content:space-between; }
 .cook-controls { display:flex; align-items:center; gap:6px; }
 .cook-controls button { box-sizing:border-box; width:44px; height:44px; display:grid; place-items:center; padding:0; border-radius:50%; border:1px solid var(--content-rule); background:transparent; color:inherit; cursor:pointer; }
 .cook-controls button:hover { background:rgba(120,145,155,.13); }
@@ -205,79 +212,127 @@ Professors do research in the lab. I also do research in my kitchen. Cooking kee
 </style>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  const strip = document.getElementById('cooking-photos');
-  const links = Array.from(strip.querySelectorAll('a'));
-  const controls = (move, name) => {
-    const bar = document.createElement('span');
-    bar.className = 'cook-controls';
-    for (const step of [-1, 1]) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.setAttribute('aria-label', (step < 0 ? 'Previous' : 'Next') + ' dish');
-      button.setAttribute('aria-controls', name);
-      button.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + (step < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>';
-      button.onclick = () => move(step);
-      bar.append(button);
-    }
-    return bar;
-  };
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-  const scroll = left => strip.scrollTo({left, behavior:reduce.matches ? 'instant' : 'smooth'});
-  const offset = i => links[i].parentElement.getBoundingClientRect().left - strip.getBoundingClientRect().left + strip.scrollLeft;
-  function advance(step) {
-    const max = strip.scrollWidth - strip.clientWidth;
-    const x = strip.scrollLeft;
-    if (step > 0 && x >= max - 1) return scroll(0);
-    if (step < 0 && x <= 1) return scroll(max);
-    const stops = links.map((_,i) => offset(i));
-    if (step < 0) stops.reverse();
-    scroll(stops.find(px => step * (px - x) > 1) ?? (step > 0 ? max : 0));
-  }
-  document.getElementById('cooking').append(controls(advance,strip.id));
-  const viewer = document.getElementById('figure-viewer');
-  if (!viewer) return;
-  const photo = viewer.querySelector('img');
-  let index = -1;
-  const bar = controls(change,viewer.id);
-  bar.onclick = event => event.stopPropagation();
-  const label = document.createElement('span');
-  label.className = 'cook-label';
-  label.setAttribute('aria-live','polite');
-  label.setAttribute('aria-atomic','true');
-  bar.firstChild.after(label);
-  function caption() {
+  setupGallery(document.getElementById('cooking-photos'), document.getElementById('cooking'));
+  const menu = document.createElement('select');
+  menu.setAttribute('aria-label', 'Jump to a destination');
+  menu.add(new Option('Destinations', ''));
+  document.querySelectorAll('.travel-strip').forEach(strip => {
+    const heading = strip.previousElementSibling;
+    const destination = heading.textContent.trim();
+    heading.classList.add('trip-heading');
+    heading.tabIndex = -1;
+    menu.add(new Option(destination, heading.id));
+    strip.id = heading.id + '-photos';
+    strip.setAttribute('role','region');
+    strip.setAttribute('aria-label',destination + ' photos');
     const count = document.createElement('small');
-    count.textContent = (index + 1) + ' / ' + links.length;
-    label.replaceChildren(...links[index].nextElementSibling.cloneNode(true).childNodes, count);
-  }
-  function change(step) {
-    index = (index + step + links.length) % links.length;
-    if (photo.classList.contains('zoomed')) viewer.querySelector('.zoom').click();
-    photo.alt = links[index].querySelector('img').alt;
-    photo.src = links[index].href;
-    caption();
-  }
-  links.forEach((link,i) => link.addEventListener('click', () => {
-    if (!viewer.open || photo.src !== link.href) return;
-    index = i;
-    caption();
-    viewer.append(bar);
-  }));
-  viewer.addEventListener('keydown', event => {
-    if (index < 0 || !['ArrowLeft','ArrowRight'].includes(event.key)) return;
-    event.preventDefault();
-    change(event.key === 'ArrowLeft' ? -1 : 1);
+    count.textContent = strip.querySelectorAll('a').length + ' photos';
+    heading.append(count);
+    setupGallery(strip,heading,destination);
   });
-  viewer.addEventListener('close', () => {
-    if (index < 0) return;
-    bar.remove();
-    const x = offset(index);
-    const width = links[index].parentElement.offsetWidth;
-    if (x < strip.scrollLeft || x + width > strip.scrollLeft + strip.clientWidth)
-      strip.scrollLeft = x - (strip.clientWidth - width) / 2;
-    links[index].focus({preventScroll:true});
-    index = -1;
-  });
+  menu.onchange = () => {
+    if (!menu.value) return;
+    const target = document.getElementById(menu.value);
+    location.hash = menu.value;
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:'start'});
+    menu.selectedIndex = 0;
+  };
+  document.getElementById('travel').append(menu);
+
+  function setupGallery(strip,heading,destination) {
+    const links = Array.from(strip.querySelectorAll('a'));
+    const controls = (move, name, item) => {
+      const bar = document.createElement('span');
+      bar.className = 'cook-controls';
+      for (const step of [-1, 1]) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.setAttribute('aria-label', (step < 0 ? 'Previous' : 'Next') + ' ' + item);
+        button.setAttribute('aria-controls', name);
+        button.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + (step < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>';
+        button.onclick = () => move(step);
+        bar.append(button);
+      }
+      return bar;
+    };
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+    const scroll = left => strip.scrollTo({left, behavior:reduce.matches ? 'instant' : 'smooth'});
+    const offset = i => links[i].parentElement.getBoundingClientRect().left - strip.getBoundingClientRect().left + strip.scrollLeft;
+    function advance(step) {
+      const max = strip.scrollWidth - strip.clientWidth;
+      const x = strip.scrollLeft;
+      if (step > 0 && x >= max - 1) return scroll(0);
+      if (step < 0 && x <= 1) return scroll(max);
+      const stops = links.map((_,i) => offset(i));
+      if (step < 0) stops.reverse();
+      scroll(stops.find(px => step * (px - x) > 1) ?? (step > 0 ? max : 0));
+    }
+    heading.append(controls(advance,strip.id, destination ? 'photo in ' + destination : 'dish'));
+    const viewer = document.getElementById('figure-viewer');
+    if (!viewer) return;
+    const photo = viewer.querySelector('img');
+    let index = -1;
+    const bar = controls(change,viewer.id,destination ? 'photo' : 'dish');
+    bar.onclick = event => event.stopPropagation();
+    const label = document.createElement('span');
+    label.className = 'cook-label';
+    label.setAttribute('aria-live','polite');
+    label.setAttribute('aria-atomic','true');
+    bar.firstChild.after(label);
+    function caption() {
+      const count = document.createElement('small');
+      count.textContent = (index + 1) + ' / ' + links.length;
+      if (destination) return label.replaceChildren(destination, count);
+      label.replaceChildren(...links[index].nextElementSibling.cloneNode(true).childNodes, count);
+    }
+    function change(step) {
+      index = (index + step + links.length) % links.length;
+      if (photo.classList.contains('zoomed')) viewer.querySelector('.zoom').click();
+      photo.alt = links[index].querySelector('img').alt;
+      photo.src = links[index].href;
+      caption();
+    }
+    links.forEach((link,i) => link.addEventListener('click', () => {
+      if (!viewer.open || photo.src !== link.href) return;
+      index = i;
+      caption();
+      viewer.append(bar);
+    }));
+    viewer.addEventListener('keydown', event => {
+      if (index < 0 || !['ArrowLeft','ArrowRight'].includes(event.key)) return;
+      event.preventDefault();
+      change(event.key === 'ArrowLeft' ? -1 : 1);
+    });
+    if (destination) {
+      let start;
+      const stage = viewer.querySelector('.figure-stage');
+      stage.addEventListener('touchstart', event => {
+        start = index >= 0 && event.touches.length === 1 && !photo.classList.contains('zoomed') ? event.touches[0] : null;
+      }, {passive:true});
+      stage.addEventListener('touchend', event => {
+        if (!start || index < 0 || photo.classList.contains('zoomed')) return;
+        const end = event.changedTouches[0];
+        const dx = end.clientX - start.clientX;
+        const dy = end.clientY - start.clientY;
+        start = null;
+        if (Math.abs(dx) > Math.max(50, Math.abs(dy) * 1.5)) {
+          if (event.cancelable) event.preventDefault();
+          change(dx < 0 ? 1 : -1);
+        }
+      }, {passive:false});
+    }
+    viewer.addEventListener('close', () => {
+      if (index < 0) return;
+      bar.remove();
+      const x = offset(index);
+      const width = links[index].parentElement.offsetWidth;
+      if (x < strip.scrollLeft || x + width > strip.scrollLeft + strip.clientWidth)
+        strip.scrollLeft = x - (strip.clientWidth - width) / 2;
+      links[index].focus({preventScroll:true});
+      index = -1;
+    });
+  }
 });
 </script>
 
@@ -287,7 +342,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ### New York City, NY
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+<div class="travel-strip">
   <div style="min-width: 260px;"><a href="/images/travel/NYC/NYC-1.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/NYC/NYC-1-320.webp 320w, /images/previews/travel/NYC/NYC-1-640.webp 640w" sizes="260px" src="/images/travel/NYC/NYC-1.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Aerial view of Lower Manhattan and the Hudson River from an airplane window, with the wing in the foreground"></a></div>
   <div style="min-width: 140px;"><a href="/images/travel/NYC/NYC-9.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/NYC/NYC-9-320.webp 320w, /images/previews/travel/NYC/NYC-9-640.webp 640w" sizes="140px" src="/images/travel/NYC/NYC-9.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Three people at a graduation, the one in the middle wearing purple doctoral regalia"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/NYC/NYC-2.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/NYC/NYC-2-320.webp 320w, /images/previews/travel/NYC/NYC-2-640.webp 640w" sizes="260px" src="/images/travel/NYC/NYC-2.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Busy Manhattan avenue with yellow taxis and traffic, seen from above"></a></div>
@@ -302,7 +357,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ### Washington, D.C.
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+<div class="travel-strip">
   <div style="min-width: 140px;"><a href="/images/travel/DC/DC-1.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/DC/DC-1-320.webp 320w, /images/previews/travel/DC/DC-1-640.webp 640w" sizes="140px" src="/images/travel/DC/DC-1.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Airport terminal concourse with domed ceilings and a large American flag"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/DC/DC-7.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/DC/DC-7-320.webp 320w, /images/previews/travel/DC/DC-7-640.webp 640w" sizes="260px" src="/images/travel/DC/DC-7.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Four people in conference badges in front of the AIAA ASCEND backdrop"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/DC/DC-6.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/DC/DC-6-320.webp 320w, /images/previews/travel/DC/DC-6-640.webp 640w" sizes="260px" src="/images/travel/DC/DC-6.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Four people beside the California pillar at the National World War II Memorial"></a></div>
@@ -314,7 +369,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ### Acadia National Park, ME
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+<div class="travel-strip">
   <div style="min-width: 260px;"><a href="/images/travel/Acadia%20National%20Park/acadia-1.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Acadia-National-Park/acadia-1-320.webp 320w, /images/previews/travel/Acadia-National-Park/acadia-1-640.webp 640w" sizes="260px" src="/images/travel/Acadia National Park/acadia-1.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Yang pointing to a Welcome to Maine sign at the Kittery visitor center in fresh snow"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/Acadia%20National%20Park/acadia-2.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Acadia-National-Park/acadia-2-320.webp 320w, /images/previews/travel/Acadia-National-Park/acadia-2-640.webp 640w" sizes="260px" src="/images/travel/Acadia National Park/acadia-2.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Snow-covered Jordan Pond with rounded mountains behind it and a park sign"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/Acadia%20National%20Park/acadia-3.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Acadia-National-Park/acadia-3-320.webp 320w, /images/previews/travel/Acadia-National-Park/acadia-3-640.webp 640w" sizes="260px" src="/images/travel/Acadia National Park/acadia-3.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Sun setting over calm ocean water beyond dark coastal rocks"></a></div>
@@ -326,7 +381,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ### Boston, MA
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+<div class="travel-strip">
   <div style="min-width: 140px;"><a href="/images/travel/Boston/BOS-1.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Boston/BOS-1-320.webp 320w, /images/previews/travel/Boston/BOS-1-640.webp 640w" sizes="140px" src="/images/travel/Boston/BOS-1.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Bunker Hill Monument obelisk with a statue in front under a blue sky with clouds"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/Boston/BOS-2.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Boston/BOS-2-320.webp 320w, /images/previews/travel/Boston/BOS-2-640.webp 640w" sizes="260px" src="/images/travel/Boston/BOS-2.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Bronze plaque reading &quot;Don't fire 'til you see the whites of their eyes&quot; at Bunker Hill Monument"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/Boston/BOS-3.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Boston/BOS-3-320.webp 320w, /images/previews/travel/Boston/BOS-3-640.webp 640w" sizes="260px" src="/images/travel/Boston/BOS-3.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Boston skyline across the harbor on a sunny day"></a></div>
@@ -337,7 +392,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ### San Francisco, CA
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+<div class="travel-strip">
   <div style="min-width: 140px;"><a href="/images/travel/SF/SF-3.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/SF/SF-3-320.webp 320w, /images/previews/travel/SF/SF-3-640.webp 640w" sizes="140px" src="/images/travel/SF/SF-3.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Looking up a downtown street between glass skyscrapers"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/SF/SF-1.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/SF/SF-1-320.webp 320w, /images/previews/travel/SF/SF-1-640.webp 640w" sizes="260px" src="/images/travel/SF/SF-1.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Golden Gate Bridge across the bay, seen from the shoreline"></a></div>
   <div style="min-width: 140px;"><a href="/images/travel/SF/SF-2.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/SF/SF-2-320.webp 320w, /images/previews/travel/SF/SF-2-640.webp 640w" sizes="140px" src="/images/travel/SF/SF-2.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Yang standing on a seawall with the Golden Gate Bridge behind"></a></div>
@@ -347,7 +402,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ### San Diego, CA
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+<div class="travel-strip">
   <div style="min-width: 140px;"><a href="/images/travel/SD/SD-1.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/SD/SD-1-320.webp 320w, /images/previews/travel/SD/SD-1-640.webp 640w" sizes="140px" src="/images/travel/SD/SD-1.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Row of tall palm trees along a street under a blue sky"></a></div>
   <div style="min-width: 140px;"><a href="/images/travel/SD/SD-2.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/SD/SD-2-320.webp 320w, /images/previews/travel/SD/SD-2-640.webp 640w" sizes="140px" src="/images/travel/SD/SD-2.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Giant statue of a sailor kissing a nurse on the waterfront"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/SD/SD-3.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/SD/SD-3-320.webp 320w, /images/previews/travel/SD/SD-3-640.webp 640w" sizes="260px" src="/images/travel/SD/SD-3.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Coastal view over hills and neighborhoods toward the ocean under streaky clouds"></a></div>
@@ -359,7 +414,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ### Portland, OR
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+<div class="travel-strip">
   <div style="min-width: 140px;"><a href="/images/travel/Portland/PL-1.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Portland/PL-1-320.webp 320w, /images/previews/travel/Portland/PL-1-640.webp 640w" sizes="140px" src="/images/travel/Portland/PL-1.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Welcome to Portland poster showing the city skyline and Mount Hood"></a></div>
   <div style="min-width: 140px;"><a href="/images/travel/Portland/PL-4.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Portland/PL-4-320.webp 320w, /images/previews/travel/Portland/PL-4-640.webp 640w" sizes="140px" src="/images/travel/Portland/PL-4.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Tall two-tier waterfall with a stone footbridge in a mossy gorge"></a></div>
   <div style="min-width: 140px;"><a href="/images/travel/Portland/PL-5.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Portland/PL-5-320.webp 320w, /images/previews/travel/Portland/PL-5-640.webp 640w" sizes="140px" src="/images/travel/Portland/PL-5.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Yang standing at a guardrail above a wide river gorge"></a></div>
@@ -370,12 +425,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ### Seattle, WA
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+<div class="travel-strip">
   <div style="min-width: 140px;"><a href="/images/travel/Seattle/SEA-1.jpeg" style="cursor:zoom-in"><img width="140" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Seattle/SEA-1-320.webp 320w, /images/previews/travel/Seattle/SEA-1-640.webp 640w" sizes="140px" src="/images/travel/Seattle/SEA-1.jpeg" style="width:140px; height:200px; object-fit:cover; border-radius:8px;" alt="Snow-capped Mount Rainier rising beyond a forested road"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/Seattle/SEA-2.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Seattle/SEA-2-320.webp 320w, /images/previews/travel/Seattle/SEA-2-640.webp 640w" sizes="260px" src="/images/travel/Seattle/SEA-2.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Yang in front of a plant-covered wall with &quot;the spheres&quot; sign"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/Seattle/SEA-3.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Seattle/SEA-3-320.webp 320w, /images/previews/travel/Seattle/SEA-3-640.webp 640w" sizes="260px" src="/images/travel/Seattle/SEA-3.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Orange and yellow autumn trees along a lakeside park path"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/Seattle/SEA-4.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Seattle/SEA-4-320.webp 320w, /images/previews/travel/Seattle/SEA-4-640.webp 640w" sizes="260px" src="/images/travel/Seattle/SEA-4.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Seattle skyline and Space Needle lit up at night"></a></div>
   <div style="min-width: 260px;"><a href="/images/travel/Seattle/SEA-5.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Seattle/SEA-5-320.webp 320w, /images/previews/travel/Seattle/SEA-5-640.webp 640w" sizes="260px" src="/images/travel/Seattle/SEA-5.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Seattle skyline at night reflected in the water"></a></div>
 </div>
-
-
