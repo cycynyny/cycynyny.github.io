@@ -117,7 +117,7 @@ At both speeds studied, the predicted drag coefficient roughly doubled from full
 
 ### Other undergraduate research
 
-**Flight altitude.** Kyle Chen, Ariana McAvoy, Pablo Adame, and Enrique Borgzinner presented their [surrogate drag model](/publication/2026-c1-surrogate-drag) at the 2026 CSU Statewide Student Research Competition. Their model uses CFD results to estimate the highest altitude a rocket will reach.
+**Flight altitude.** A team of Chico State undergraduate researchers presented a [surrogate drag model](/publication/2026-c1-surrogate-drag) at the 2026 CSU Statewide Student Research Competition. The model uses CFD results to estimate the maximum altitude a rocket will reach.
 {: .research-project}
 
 **Fin flutter.** Saira Gill and colleagues modeled how elliptical rocket fins respond to aerodynamic forces. Alex Chavez received a 2025 Chico State Student Award for Research &amp; Creativity for this work and co-authored the [2026 AIAA ASCEND paper](/publication/2026-c4-fin-flutter).
@@ -126,7 +126,7 @@ At both speeds studied, the predicted drag coefficient roughly doubled from full
 **Structural failure.** Parker Truscott and colleagues compared a simplified model with finite element simulations to predict where a cantilever beam might fail under launch loads.
 {: .research-project}
 
-In November 2026, Chico State students presented the airbrake, drag modeling, and structural failure projects at ASME IMECE in Vancouver. [Meet the student researchers →](/people/#student-achievements)
+In November 2026, our team presented research on airbrake design, aerodynamic drag modeling, and structural failure at ASME IMECE in Vancouver, BC, Canada. [Meet the student researchers →](/people/#student-achievements)
 
 ## Engineering education and AI literacy
 {: #engineering-education}
