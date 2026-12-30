@@ -44,7 +44,7 @@ I often begin with a question students can reason through before reaching for an
 Does the flight speed that maximizes specific thrust also minimize fuel consumption per unit of thrust? Students compare the peaks of the blue curves with the lowest points of the orange curves. They then investigate how losses in the inlet, combustion chamber, and nozzle affect engine performance.
 
 <figure style="display:block;width:100%;max-width:620px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech498-ramjet.webp" aria-label="Enlarge ramjet performance plot"><img src="/images/mech498-ramjet.webp" width="1600" height="1199" alt="For each of three maximum temperatures, specific thrust peaks at a lower Mach number than the minimum in thrust-specific fuel consumption." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <a href="/images/mech498-ramjet.webp" aria-label="Enlarge ramjet performance plot"><img width="1600" height="1199" decoding="async" src="/images/mech498-ramjet.webp" alt="For each of three maximum temperatures, specific thrust peaks at a lower Mach number than the minimum in thrust-specific fuel consumption." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>Specific thrust (blue, left axis) and thrust-specific fuel consumption (orange, right axis) versus flight Mach number. Line styles distinguish three maximum temperatures.</em></figcaption>
 </figure>
 
@@ -53,7 +53,7 @@ Does the flight speed that maximizes specific thrust also minimize fuel consumpt
 How does the same airflow look to an observer moving with a rotor blade and one standing beside the engine? Students draw velocity triangles in both frames of reference, then use them to explain how the rotor transfers energy to the air and how the stator redirects the flow.
 
 <figure style="display:block;width:100%;max-width:620px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech498-compressor-matched-colors.webp" aria-label="Enlarge compressor velocity diagram"><img src="/images/mech498-compressor-matched-colors.webp" width="1600" height="1089" alt="Velocity triangles at the rotor inlet and exit show the relationship between absolute velocity, blade speed, and relative velocity. The stator turns the flow toward the axial direction." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <a href="/images/mech498-compressor-matched-colors.webp" aria-label="Enlarge compressor velocity diagram"><img width="1600" height="1089" decoding="async" loading="lazy" src="/images/mech498-compressor-matched-colors.webp" alt="Velocity triangles at the rotor inlet and exit show the relationship between absolute velocity, blade speed, and relative velocity. The stator turns the flow toward the axial direction." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>Velocity triangles through an axial compressor stage. Blue arrows show absolute velocity, orange arrows show velocity relative to the rotor, and green arrows show blade speed.</em></figcaption>
 </figure>
 
@@ -66,7 +66,7 @@ In MECH 498, students follow a prescribed engineering documentation format for h
 My goal is to help students develop the discipline and attention to detail that professional engineering practice demands.
 
 <figure style="display:block;width:100%;max-width:620px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech498-engineering-documentation.webp" aria-label="Enlarge the handwritten engineering analysis"><img src="/images/mech498-engineering-documentation.webp" width="1082" height="984" alt="Handwritten problem statement, labeled sketch of an oblique shock reflecting from a wall, and the first steps of the solution with a numbered equation." style="display:block;width:100%;height:auto;margin:0 auto;"></a>
+  <a href="/images/mech498-engineering-documentation.webp" aria-label="Enlarge the handwritten engineering analysis"><img width="1082" height="984" decoding="async" loading="lazy" src="/images/mech498-engineering-documentation.webp" alt="Handwritten problem statement, labeled sketch of an oblique shock reflecting from a wall, and the first steps of the solution with a numbered equation." style="display:block;width:100%;height:auto;margin:0 auto;"></a>
   <figcaption style="margin-top:0.6em;"><em>An example of handwritten engineering analysis from MECH 498, illustrating the documentation standards expected throughout the course. Reproduced with student permission.</em></figcaption>
 </figure>
 
@@ -79,7 +79,7 @@ Each student designs a turbojet to deliver 50 kN of thrust at Mach 2 and an alti
 In a Fall 2026 project, one student compared a pitot inlet with a wedge inlet. The pitot inlet slows the flow through a single normal shock. The wedge splits the compression between an oblique shock and a normal shock, reducing the total pressure loss.
 
 <figure style="display:block;width:100%;max-width:660px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech498-project-inlet.webp" aria-label="Enlarge the inlet pressure recovery plot"><img src="/images/mech498-project-inlet.webp" width="1129" height="743" loading="lazy" alt="The wedge inlet recovery curve peaks at 16.4 degrees and stays above the horizontal pitot inlet line throughout the 6 to 20 degree range." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <a href="/images/mech498-project-inlet.webp" aria-label="Enlarge the inlet pressure recovery plot"><img width="1129" height="743" decoding="async" loading="lazy" src="/images/mech498-project-inlet.webp" alt="The wedge inlet recovery curve peaks at 16.4 degrees and stays above the horizontal pitot inlet line throughout the 6 to 20 degree range." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>The best wedge angle in the student’s study was 16.4°. At that angle the inlet recovered 87.6% of the freestream total pressure, compared with 69.9% for the pitot inlet.</em></figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ In a Fall 2026 project, one student compared a pitot inlet with a wedge inlet. T
 The student found an eight-stage compressor design that met all seven requirements. None of the designs tested met them with fewer stages. The first-stage rotor turns at one angular speed, but its tip travels faster than its hub. The velocity triangles show how the flow meets the blade at each radius.
 
 <figure style="display:block;width:100%;max-width:740px;margin:1.4em auto;text-align:center;">
-  <a href="/images/mech498-project-rotor.webp" aria-label="Enlarge the rotor sections and velocity triangles"><img src="/images/mech498-project-rotor.webp" width="1299" height="1299" loading="lazy" alt="Rotor blade sections with inlet and exit velocity triangles at the hub, mean radius, and tip. Blade speed increases from 289 to 369 to 448 m/s." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
+  <a href="/images/mech498-project-rotor.webp" aria-label="Enlarge the rotor sections and velocity triangles"><img width="1299" height="1299" decoding="async" loading="lazy" src="/images/mech498-project-rotor.webp" alt="Rotor blade sections with inlet and exit velocity triangles at the hub, mean radius, and tip. Blade speed increases from 289 to 369 to 448 m/s." style="display:block;width:100%;height:auto;margin:0 auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>The three rotor sections use the same velocity scale. Green arrows show blade speed, blue arrows show absolute velocity, and orange arrows show velocity relative to the blade.</em></figcaption>
 </figure>
 

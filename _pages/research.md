@@ -34,7 +34,7 @@ Engineers designing compact heat exchangers for supercritical carbon dioxide (sC
 In my doctoral research at Embry-Riddle Aeronautical University, I used computational fluid dynamics (CFD) to distinguish these effects in horizontal tubes. I examined two distances, each measured from a different starting point.
 
 <figure style="max-width:620px;margin:1.5em auto;text-align:center;">
-  <a href="/images/sco2-entrance-regions.svg?v=2" aria-label="Open full-size figure. Insulated inlet followed by uniform wall cooling in a horizontal tube."><img src="/images/sco2-entrance-regions.svg?v=2" alt="Insulated inlet followed by uniform wall cooling in a horizontal tube." style="display:block;width:100%;height:auto;background:white;"></a>
+  <a href="/images/sco2-entrance-regions.svg?v=2" aria-label="Open full-size figure. Insulated inlet followed by uniform wall cooling in a horizontal tube."><img width="620" height="174" decoding="async" src="/images/sco2-entrance-regions.svg?v=2" alt="Insulated inlet followed by uniform wall cooling in a horizontal tube." style="display:block;width:100%;height:auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>The velocity profile develops in the insulated inlet. The thermal entrance region begins at the dashed line, where cooling starts.</em></figcaption>
 </figure>
 
@@ -45,7 +45,7 @@ In [our study of the insulated inlet](https://doi.org/10.1080/10407782.2023.2287
 The second distance begins where cooling starts. Here, the usual estimate of 10D for thermal development could be too short. In [one low-heat-flux case](https://doi.org/10.2514/6.2025-2844), the thermal entrance region extended about 35D when we used a 1% tolerance.
 
 <figure style="max-width:790px;margin:1.5em auto;text-align:center;">
-  <a href="/images/sco2-coefficient.png" aria-label="Open full-size figure. Heat transfer coefficients for different inlet temperatures converge to a common downstream curve with a peak near the pseudocritical temperature."><img src="/images/sco2-coefficient.png" alt="Heat transfer coefficients for different inlet temperatures converge to a common downstream curve with a peak near the pseudocritical temperature." style="display:block;width:100%;height:auto;background:white;"></a>
+  <a href="/images/sco2-coefficient.png" aria-label="Open full-size figure. Heat transfer coefficients for different inlet temperatures converge to a common downstream curve with a peak near the pseudocritical temperature."><img width="2160" height="802" decoding="async" loading="lazy" src="/images/sco2-coefficient.png" alt="Heat transfer coefficients for different inlet temperatures converge to a common downstream curve with a peak near the pseudocritical temperature." style="display:block;width:100%;height:auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>Each colored segment represents a different inlet temperature. Excluding the developing region reveals a common downstream curve. The heat transfer coefficient h still peaks near the pseudocritical temperature (dashed line). Adapted from Chao et al. (2026), Fig. 2a–b.</em></figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ We look for the first point where the heat transfer coefficient comes within a c
 In [our 2026 study](https://doi.org/10.2514/1.T7535), we compared four methods. We tracked either wall temperature or the heat transfer coefficient against bulk temperature or bulk enthalpy. For the 6 mm tube cooled at 8 MPa, the two fits shown below gave different results near the pseudocritical temperature.
 
 <figure style="max-width:790px;margin:1.5em auto;text-align:center;">
-  <a href="/images/sco2-tolerance.png" aria-label="Open full-size figure. The estimated entrance length peaks near 58 diameters for the temperature fit at 1% tolerance. The enthalpy fit shows a smoother trend."><img src="/images/sco2-tolerance.png" alt="The estimated entrance length peaks near 58 diameters for the temperature fit at 1% tolerance. The enthalpy fit shows a smoother trend." style="display:block;width:100%;height:auto;background:white;"></a>
+  <a href="/images/sco2-tolerance.png" aria-label="Open full-size figure. The estimated entrance length peaks near 58 diameters for the temperature fit at 1% tolerance. The enthalpy fit shows a smoother trend."><img width="2160" height="936" decoding="async" loading="lazy" src="/images/sco2-tolerance.png" alt="The estimated entrance length peaks near 58 diameters for the temperature fit at 1% tolerance. The enthalpy fit shows a smoother trend." style="display:block;width:100%;height:auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>Each marker gives the estimated thermal entrance length in tube diameters. The dashed lines mark the pseudocritical inlet condition and the 10D benchmark. Both panels use the same simulations and tolerances. Adapted from Chao et al. (2026), Fig. 4.</em></figcaption>
 </figure>
 
@@ -91,7 +91,7 @@ A rocket motor’s outer casing can keep warming after the heat source shuts off
 In Fall 2026, Alex and Saira built a transient thermal model in ANSYS Mechanical. They applied heat for the first 7.5 seconds of a 60-second simulation. Preliminary simulations indicated that the outer casing would reach its peak temperature of 34.75 °C at 15.94 seconds, about 8.4 seconds after heating ended.
 
 <figure style="max-width:760px;margin:1.5em auto;text-align:center;">
-  <a href="/images/rocketry-casing.png" aria-label="Open full-size figure. Motor cross sections at 7.500 and 15.685 seconds on a shared scale from 21.951 to 62.800 °C. The casing warms as the inner surface cools."><img src="/images/rocketry-casing.png" alt="Motor cross sections at 7.500 and 15.685 seconds on a shared scale from 21.951 to 62.800 °C. The casing warms as the inner surface cools." style="display:block;width:100%;height:auto;background:white;"></a>
+  <a href="/images/rocketry-casing.png" aria-label="Open full-size figure. Motor cross sections at 7.500 and 15.685 seconds on a shared scale from 21.951 to 62.800 °C. The casing warms as the inner surface cools."><img width="1100" height="620" decoding="async" loading="lazy" src="/images/rocketry-casing.png" alt="Motor cross sections at 7.500 and 15.685 seconds on a shared scale from 21.951 to 62.800 °C. The casing warms as the inner surface cools." style="display:block;width:100%;height:auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>At the end of heating, the inner surface is hotter than the outer casing. About eight seconds later, the temperature difference across the wall has narrowed. Both views share the same scale. ANSYS Mechanical 2026 R1 · Alex Chavez and Saira Gill · Fall 2026.</em></figcaption>
 </figure>
 
@@ -102,14 +102,14 @@ Alex and Saira also checked how the mesh and time step affected the predicted pe
 A rocket team can deploy airbrakes during ascent to limit how high the rocket climbs. To understand how much control the airbrakes provide, John Elliott and colleagues used computational fluid dynamics to simulate four deployment settings on the Chico State team’s rocket, SERVAL.
 
 <figure style="max-width:620px;margin:1.5em auto;text-align:center;">
-  <a href="/images/rocketry-pathlines.png" aria-label="Open full-size figure. Simulated flow paths around the partially deployed airbrakes on SERVAL."><img src="/images/rocketry-pathlines.png" alt="Simulated flow paths around the partially deployed airbrakes on SERVAL." style="display:block;width:100%;height:auto;background:white;"></a>
+  <a href="/images/rocketry-pathlines.png" aria-label="Open full-size figure. Simulated flow paths around the partially deployed airbrakes on SERVAL."><img width="771" height="318" decoding="async" loading="lazy" src="/images/rocketry-pathlines.png" alt="Simulated flow paths around the partially deployed airbrakes on SERVAL." style="display:block;width:100%;height:auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>Simulated airflow around SERVAL with the airbrakes 66% deployed. Elliott et al., ASME IMECE 2026, Fig. 7.</em></figcaption>
 </figure>
 
 At both speeds studied, the predicted drag coefficient roughly doubled from fully retracted to fully deployed. The reference area increased by only 8.6%. To predict drag, the team had to account for how the deployed airbrakes altered the flow around the rocket.
 
 <figure style="max-width:740px;margin:1.5em auto;text-align:center;">
-  <a href="/images/rocketry-drag.png" aria-label="Open full-size figure. From zero to full deployment, predicted drag coefficient rises from 0.369 to 0.733 at Mach 0.30 and from 0.377 to 0.762 at Mach 0.77."><img src="/images/rocketry-drag.png" alt="From zero to full deployment, predicted drag coefficient rises from 0.369 to 0.733 at Mach 0.30 and from 0.377 to 0.762 at Mach 0.77." style="display:block;width:100%;height:auto;background:white;"></a>
+  <a href="/images/rocketry-drag.png" aria-label="Open full-size figure. From zero to full deployment, predicted drag coefficient rises from 0.369 to 0.733 at Mach 0.30 and from 0.377 to 0.762 at Mach 0.77."><img width="1980" height="700" decoding="async" loading="lazy" src="/images/rocketry-drag.png" alt="From zero to full deployment, predicted drag coefficient rises from 0.369 to 0.733 at Mach 0.30 and from 0.377 to 0.762 at Mach 0.77." style="display:block;width:100%;height:auto;background:white;"></a>
   <figcaption style="margin-top:0.6em;"><em>Predicted drag coefficients from Elliott et al., ASME IMECE 2026, Table 5. Lines connect simulated cases.</em></figcaption>
 </figure>
 
@@ -143,7 +143,7 @@ Suppose an AI tool suggests changing the code so that altitude falls as the rock
 I co-led a project to integrate AI literacy across mechanical engineering, mechatronic engineering, and advanced manufacturing. In [MECH 208](/teaching/mech208), I redesigned MATLAB labs to give students practice checking their own results. Students may ask AI tools to explain an error message or suggest another approach. They document which tool they used and how it helped and remain responsible for explaining why their solution works.
 
 <figure style="max-width:790px;margin:1.5em auto;">
-  <a href="/images/engineering-judgment.svg" style="display:block;width:100%;"><img src="/images/engineering-judgment.svg" style="display:block;width:100%;height:auto;" alt="Developing engineering judgment across the curriculum. MECH 208 students check that altitude increases while vertical velocity is positive. MECH 338 students test whether grid refinement changes the conclusion about the 100 °C limit. MECH 498 students explain inlet pressure recovery using the shock pattern."></a>
+  <a href="/images/engineering-judgment.svg" style="display:block;width:100%;"><img width="528" height="244" decoding="async" loading="lazy" src="/images/engineering-judgment.svg" style="display:block;width:100%;height:auto;" alt="Developing engineering judgment across the curriculum. MECH 208 students check that altitude increases while vertical velocity is positive. MECH 338 students test whether grid refinement changes the conclusion about the 100 °C limit. MECH 498 students explain inlet pressure recovery using the shock pattern."></a>
 </figure>
 
 In [MECH 338](/teaching/mech338), students test whether a finer computational grid changes a thermal design decision. In the [MECH 498](/teaching/mech498) propulsion project, students choose the equations and make their own design decisions. If they consult an AI tool, they explain how they checked, changed, or rejected its suggestions.

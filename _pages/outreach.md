@@ -38,7 +38,7 @@ During Fall 2026, the two clubs held joint meetings, participated in school and 
 
 <figure class="workshop-photo">
   <a href="/images/outreach/openrocket-chico-high.webp" aria-label="Enlarge the OpenRocket workshop photograph" aria-haspopup="dialog">
-    <img src="/images/outreach/openrocket-chico-high.webp" width="2048" height="1536" alt="A CRAC member demonstrates a projected rocket model as a student follows along at a computer.">
+    <img width="2048" height="1536" decoding="async" loading="lazy" srcset="/images/previews/outreach/openrocket-chico-high-650.webp 650w, /images/previews/outreach/openrocket-chico-high-1300.webp 1300w" sizes="(max-width: 700px) 92vw, 650px" src="/images/outreach/openrocket-chico-high.webp" alt="A CRAC member demonstrates a projected rocket model as a student follows along at a computer.">
   </a>
   <figcaption>OpenRocket workshop at Chico High School · Fall 2026</figcaption>
 </figure>
@@ -75,7 +75,7 @@ The completed experience is intended for Choose Chico and future university recr
 
 <dialog id="workshop-viewer" aria-label="OpenRocket workshop" aria-describedby="workshop-description">
   <button type="button" autofocus>Close ×</button>
-  <img src="/images/outreach/openrocket-chico-high.webp" alt="OpenRocket demonstration at Chico High School">
+  <img alt="OpenRocket demonstration at Chico High School">
   <div id="workshop-description">A Chico State Rocketry and Aerospace Club member introduces Chico High School students to rocket design and flight simulation using OpenRocket.</div>
 </dialog>
 <script>
@@ -85,6 +85,7 @@ The completed experience is intended for Choose Chico and future university recr
   document.querySelector('.workshop-photo a').addEventListener('click', function (event) {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    viewer.querySelector('img').src = event.currentTarget.href;
     viewer.showModal();
   });
   viewer.querySelector('button').onclick = () => viewer.close();
