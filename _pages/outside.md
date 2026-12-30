@@ -192,7 +192,7 @@ Professors do research in the lab. I also do research in my kitchen. Cooking kee
 
 <style>
 #travel select { margin:0; width:auto; max-width:54%; min-height:44px; padding:4px 8px; border:1px solid var(--content-rule); border-radius:6px; font-family:inherit; font-weight:400; font-size:16px; color:inherit; background-color:transparent; }
-#main .section-body > .trip-heading { display:flex; align-items:center; gap:8px; justify-content:space-between; margin:1.2em 0 .5em; scroll-margin-top:5rem; }
+#main .section-body > .trip-heading { display:flex; align-items:center; gap:8px; justify-content:space-between; margin:1.2em 0 .5em; }
 .trip-heading small { font-size:15px; font-weight:400; margin-left:auto; margin-right:5px; white-space:nowrap; }
 .trip-heading .cook-controls { flex:none; }
 .travel-strip { display:flex; overflow-x:auto; gap:16px; padding:2px 0 6px; scrollbar-width:thin; }
@@ -367,7 +367,8 @@ document.addEventListener('DOMContentLoaded', function () {
   <div style="min-width: 260px;"><a href="/images/travel/DC/DC-5.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/DC/DC-5-320.webp 320w, /images/previews/travel/DC/DC-5-640.webp 640w" sizes="260px" src="/images/travel/DC/DC-5.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Jet aircraft hanging above visitors in a museum hall, seen from an upper level"></a></div>
 </div>
 
-### Acadia National Park, ME
+### Maine and Acadia National Park
+{: #acadia-national-park-me }
 
 <div class="travel-strip">
   <div style="min-width: 260px;"><a href="/images/travel/Acadia%20National%20Park/acadia-1.jpeg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/travel/Acadia-National-Park/acadia-1-320.webp 320w, /images/previews/travel/Acadia-National-Park/acadia-1-640.webp 640w" sizes="260px" src="/images/travel/Acadia National Park/acadia-1.jpeg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Yang pointing to a Welcome to Maine sign at the Kittery visitor center in fresh snow"></a></div>
