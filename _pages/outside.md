@@ -104,7 +104,7 @@ I built a bilingual web application to keep track of what’s in my freezer, how
 <style>
 #main .section-body > figure.freezer-view { display:block; width:100%; margin:1.25em auto; text-align:center; float:none; }
 .freezer-view a { display:block; margin:auto; cursor:zoom-in; width:100%; }
-.freezer-view .inventory-screen { aspect-ratio:1040/934; overflow:hidden; }
+.freezer-view .inventory-screen { max-width:540px; aspect-ratio:1040/934; overflow:hidden; }
 .freezer-view .widget-screen { max-width:364px; }
 .freezer-view img { display:block; width:100%; height:auto; margin:0; padding:0; border:none; }
 #main .section-body > figure.freezer-view > figcaption { font-family:inherit; width:100%; margin:.5em auto 0; text-align:center; text-wrap:balance; }
@@ -131,7 +131,7 @@ I built a bilingual web application to keep track of what’s in my freezer, how
 
 Professors do research in the lab. I also do research in my kitchen. Cooking keeps me connected to home and inspires many of the examples I use in my Heat Transfer class.
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+<div id="cooking-photos" role="region" aria-label="Cooking photos" style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
 
   <div style="min-width: 260px; text-align: center;">
     <a href="/images/food/beef-stir-fry.jpg" style="cursor:zoom-in"><img width="260" height="200" decoding="async" loading="lazy" srcset="/images/previews/food/beef-stir-fry-320.webp 320w, /images/previews/food/beef-stir-fry-640.webp 640w" sizes="260px" src="/images/food/beef-stir-fry.jpg" style="width:260px; height:200px; object-fit:cover; border-radius:8px;" alt="Beef stir-fried with green peppers, red peppers, and onion in a steel bowl, with chopsticks beside it"></a>
@@ -189,6 +189,97 @@ Professors do research in the lab. I also do research in my kitchen. Cooking kee
   </div>
 
 </div>
+
+<style>
+#cooking { display:flex; align-items:center; justify-content:space-between; }
+.cook-controls { display:flex; align-items:center; gap:6px; }
+.cook-controls button { box-sizing:border-box; width:44px; height:44px; display:grid; place-items:center; padding:0; border-radius:50%; border:1px solid var(--content-rule); background:transparent; color:inherit; cursor:pointer; }
+.cook-controls button:hover { background:rgba(120,145,155,.13); }
+.cook-controls button:focus-visible { outline:3px solid var(--section-current-edge); outline-offset:2px; }
+.cook-controls svg { display:block; width:19px; height:19px; }
+#figure-viewer .cook-controls { padding:0 12px max(18px,env(safe-area-inset-bottom)); justify-content:center; gap:14px; }
+#figure-viewer .cook-controls button { flex:none; padding:0; }
+#figure-viewer .cook-label { color:white; text-align:center; font-size:16px; line-height:1.4; width:min(340px,calc(100% - 116px)); text-wrap:balance; }
+#figure-viewer .cook-label small { display:block; font-size:14px; color:#c7cdd4; }
+@media(max-height:480px) { #figure-viewer .cook-controls { padding-bottom:5px; } #figure-viewer .cook-label { font-size:14px; } }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const strip = document.getElementById('cooking-photos');
+  const links = Array.from(strip.querySelectorAll('a'));
+  const controls = (move, name) => {
+    const bar = document.createElement('span');
+    bar.className = 'cook-controls';
+    for (const step of [-1, 1]) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.setAttribute('aria-label', (step < 0 ? 'Previous' : 'Next') + ' dish');
+      button.setAttribute('aria-controls', name);
+      button.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + (step < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>';
+      button.onclick = () => move(step);
+      bar.append(button);
+    }
+    return bar;
+  };
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const scroll = left => strip.scrollTo({left, behavior:reduce.matches ? 'instant' : 'smooth'});
+  const offset = i => links[i].parentElement.getBoundingClientRect().left - strip.getBoundingClientRect().left + strip.scrollLeft;
+  function advance(step) {
+    const max = strip.scrollWidth - strip.clientWidth;
+    const x = strip.scrollLeft;
+    if (step > 0 && x >= max - 1) return scroll(0);
+    if (step < 0 && x <= 1) return scroll(max);
+    const stops = links.map((_,i) => offset(i));
+    if (step < 0) stops.reverse();
+    scroll(stops.find(px => step * (px - x) > 1) ?? (step > 0 ? max : 0));
+  }
+  document.getElementById('cooking').append(controls(advance,strip.id));
+  const viewer = document.getElementById('figure-viewer');
+  if (!viewer) return;
+  const photo = viewer.querySelector('img');
+  let index = -1;
+  const bar = controls(change,viewer.id);
+  bar.onclick = event => event.stopPropagation();
+  const label = document.createElement('span');
+  label.className = 'cook-label';
+  label.setAttribute('aria-live','polite');
+  label.setAttribute('aria-atomic','true');
+  bar.firstChild.after(label);
+  function caption() {
+    const count = document.createElement('small');
+    count.textContent = (index + 1) + ' / ' + links.length;
+    label.replaceChildren(...links[index].nextElementSibling.cloneNode(true).childNodes, count);
+  }
+  function change(step) {
+    index = (index + step + links.length) % links.length;
+    if (photo.classList.contains('zoomed')) viewer.querySelector('.zoom').click();
+    photo.alt = links[index].querySelector('img').alt;
+    photo.src = links[index].href;
+    caption();
+  }
+  links.forEach((link,i) => link.addEventListener('click', () => {
+    if (!viewer.open || photo.src !== link.href) return;
+    index = i;
+    caption();
+    viewer.append(bar);
+  }));
+  viewer.addEventListener('keydown', event => {
+    if (index < 0 || !['ArrowLeft','ArrowRight'].includes(event.key)) return;
+    event.preventDefault();
+    change(event.key === 'ArrowLeft' ? -1 : 1);
+  });
+  viewer.addEventListener('close', () => {
+    if (index < 0) return;
+    bar.remove();
+    const x = offset(index);
+    const width = links[index].parentElement.offsetWidth;
+    if (x < strip.scrollLeft || x + width > strip.scrollLeft + strip.clientWidth)
+      strip.scrollLeft = x - (strip.clientWidth - width) / 2;
+    links[index].focus({preventScroll:true});
+    index = -1;
+  });
+});
+</script>
 
 ## Travel
 
