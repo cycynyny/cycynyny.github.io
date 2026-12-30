@@ -8,8 +8,8 @@ section_links:
     label: Books
     short: Books
   - id: ai-and-technology
-    label: AI and Technology
-    short: AI and Technology
+    label: Technology
+    short: Technology
   - id: cooking
     label: Cooking
     short: Cooking
@@ -90,9 +90,42 @@ Most of my reading is nonfiction, particularly books about technology, human beh
 </div>
 </div>
 
-## AI and Technology
+## Technology and Personal Projects
+{: #ai-and-technology }
 
-AI has become part of my daily work in both teaching and research. I'm interested in how these tools can help engineers learn, create, and solve problems more effectively. At the same time, I believe we need to be careful not to let convenience replace understanding. Finding the right balance between AI assistance and genuine learning is a challenge that I continue to explore.
+I enjoy building small tools that make everyday life a little easier. Lately, I’ve been experimenting with AI-assisted programming, web development, and automation. One of my recent projects started with a new freezer in my garage.
+
+### Garage Freezer Inventory
+
+Buying a larger freezer solved one problem and created another. How was I going to remember everything I put in it?
+
+I built a bilingual web application to keep track of what’s in my freezer, how much is left, and how long each item has been stored. Color-coded indicators help me decide what to use first. I also developed a companion iPhone widget so I can check my inventory directly from my home screen.
+
+<style>
+#main .section-body > figure.freezer-view { display:block; width:100%; margin:1.25em auto; text-align:center; float:none; }
+.freezer-view a { display:block; margin:auto; cursor:zoom-in; width:100%; }
+.freezer-view .inventory-screen { aspect-ratio:1040/934; overflow:hidden; }
+.freezer-view .widget-screen { max-width:364px; }
+.freezer-view img { display:block; width:100%; height:auto; margin:0; padding:0; border:none; }
+#main .section-body > figure.freezer-view > figcaption { font-family:inherit; width:100%; margin:.5em auto 0; text-align:center; text-wrap:balance; }
+#main .freezer-note { font-size:var(--detail-scale); color:var(--content-muted); font-style:italic; text-align:center; text-wrap:balance; }
+</style>
+
+<figure class="freezer-view">
+  <a class="inventory-screen" href="/images/projects/freezer-desktop.webp" aria-label="Enlarge desktop inventory">
+    <img width="2080" height="2178" loading="lazy" decoding="async" src="/images/projects/freezer-desktop.webp" alt="Bilingual inventory showing salmon for use soon, dumplings to monitor, and chicken breast in normal storage.">
+  </a>
+  <figcaption>Garage freezer inventory with color-coded storage indicators.</figcaption>
+</figure>
+
+<figure class="freezer-view">
+  <a class="widget-screen" href="/images/projects/freezer-widget.webp" aria-label="Enlarge widget preview">
+    <img width="728" height="764" loading="lazy" decoding="async" src="/images/projects/freezer-widget.webp" alt="Simulated iPhone widget showing 77 days for salmon, 53 for dumplings, and 48 for chicken breast.">
+  </a>
+  <figcaption>Companion iPhone widget for checking inventory at a glance.</figcaption>
+</figure>
+
+<div class="freezer-note">Both views use fictional inventory data.</div>
 
 ## Cooking
 
