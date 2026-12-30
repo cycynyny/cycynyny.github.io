@@ -43,7 +43,7 @@ Students interested in undergraduate research in thermal-fluid sciences or rocke
 - **Ph.D., Mechanical Engineering** (2024)<br>
   <span style="font-size: 0.9em; color: var(--content-detail, #7a8288);">Embry-Riddle Aeronautical University, USA<br>
   Advisor: Prof. Sandra K.S. Boetcher<br>
-  Dissertation: *A Comprehensive Numerical Investigation of Heat Transfer Dynamics in Supercritical Carbon Dioxide Cooling*</span>
+  Dissertation: [*A Comprehensive Numerical Investigation of Heat Transfer Dynamics in Supercritical Carbon Dioxide Cooling*](https://commons.erau.edu/edt/827/)</span>
 - **M.S., Aerospace Engineering**, with distinction (2020)<br>
   <span style="font-size: 0.9em; color: var(--content-detail, #7a8288);">Embry-Riddle Aeronautical University, USA</span>
 - **B.S., Aerospace Engineering** (2018)<br>

@@ -1,11 +1,36 @@
 ---
+layout: cv
+cv_file: /files/Yang-Chao-CV.pdf
+cv_filename: Yang_Chao_CV_2026_12.pdf
+cv_pages: 9
+cv_month: December 2026
+section_links:
+  - id: academic-appointments
+    label: Academic appointments
+    short: Appointments
+  - id: education
+    label: Education
+    short: Education
+  - id: selected-honors
+    label: Honors
+    short: Honors
+  - id: selected-research-and-education-grants
+    label: Grants
+    short: Grants
+  - id: selected-publications
+    label: Publications
+    short: Publications
+  - id: teaching-and-mentorship
+    label: Teaching and mentorship
+    short: Teaching
+  - id: professional-and-university-service
+    label: Professional service
+    short: Service
 title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 description: "Yang Chao’s academic appointments, education, research funding, publications, teaching, mentorship, and professional service."
 ---
-
-[Download CV (PDF, 9 pages)](/files/Yang-Chao-CV.pdf){: .btn .btn--primary download="Yang_Chao_CV_2026_12.pdf" } &nbsp; December 2026
 
 ## Academic appointments
 
@@ -19,7 +44,8 @@ Graduate Teaching Assistant, Mechanical and Aerospace Engineering, 2018–2022
 
 ## Education
 
-- **Ph.D. in Mechanical Engineering**, Embry-Riddle Aeronautical University, 2024
+- **Ph.D. in Mechanical Engineering**, Embry-Riddle Aeronautical University, 2024<br>
+  [Doctoral dissertation](https://commons.erau.edu/edt/827/)
 - **M.S. in Aerospace Engineering**, with distinction, Embry-Riddle Aeronautical University, 2020
 - **B.S. in Aerospace Engineering**, Civil Aviation University of China, 2018
 
