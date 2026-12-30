@@ -20,53 +20,75 @@ section_links:
 
 ## Books
 
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 12px 0;">
+Most of my reading is nonfiction, particularly books about technology, human behavior, creativity, and the way we live and work. Every now and then, I pick up a novel that reminds me why people read fiction.
 
-  <div style="min-width: 130px; text-align: center;">
-    <a href="https://www.goodreads.com/book/show/198678736-co-intelligence" target="_blank" rel="noopener">
-      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/co-intelligence-130.webp 130w, /images/previews/books/co-intelligence-260.webp 260w" sizes="130px" src="/images/books/co-intelligence.jpeg" style="width:130px; height:190px; object-fit:cover; border-radius:8px;" alt="Cover of Co-Intelligence by Ethan Mollick">
+<style>
+.reading-shelf { container-type:inline-size; }
+.finished-books { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25em 12px; }
+@container (min-width: 465px) { .finished-books { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@container (min-width: 780px) { .finished-books { grid-template-columns:repeat(6,minmax(0,1fr)); } }
+.reading-shelf .book-entry { text-align:center; min-width:0; }
+.reading-shelf .book-entry a { display:block; width:100%; max-width:130px; margin:0 auto; }
+.reading-shelf .book-entry img { display:block; width:100%; height:auto; aspect-ratio:13/19; object-fit:contain; margin:0 auto; }
+.reading-shelf .book-label { font-size:0.85em; line-height:1.4; margin-top:6px; text-wrap:balance; overflow-wrap:anywhere; }
+.reading-shelf .current-book { width:min(100%,210px); margin:0 auto; }
+.reading-shelf .current-book a { max-width:160px; }
+.reading-shelf .current-book img { aspect-ratio:160/246; }
+</style>
+
+### Currently Reading
+
+<div class="reading-shelf">
+  <div class="book-entry current-book">
+    <a href="https://www.goodreads.com/book/show/256293907" target="_blank" rel="noopener">
+      <img width="160" height="246" decoding="async" src="/images/previews/books/the-agi-chronicles-160.webp" srcset="/images/previews/books/the-agi-chronicles-160.webp 1x, /images/previews/books/the-agi-chronicles-320.webp 2x" alt="The AGI Chronicles by Kevin Roose on Goodreads">
     </a>
-    <p style="font-size:0.85em; margin-top:6px;"><i>Co-Intelligence</i><br>Ethan Mollick</p>
+    <div class="book-label"><i>The AGI Chronicles</i><br>Kevin Roose</div>
   </div>
-
-  <div style="min-width: 130px; text-align: center;">
-    <a href="https://www.goodreads.com/book/show/18373.Flowers_for_Algernon" target="_blank" rel="noopener">
-      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/flowers-algernon-130.webp 130w, /images/previews/books/flowers-algernon-260.webp 260w" sizes="130px" src="/images/books/flowers-algernon.jpg" style="width:130px; height:190px; object-fit:cover; border-radius:8px;" alt="Cover of Flowers for Algernon by Daniel Keyes">
-    </a>
-    <p style="font-size:0.85em; margin-top:6px;"><i>Flowers for Algernon</i><br>Daniel Keyes</p>
-  </div>
-
-  <div style="min-width: 130px; text-align: center;">
-    <a href="https://www.goodreads.com/book/show/231148075-the-art-of-spending-money" target="_blank" rel="noopener">
-      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/art-of-spending-money-130.webp 130w, /images/previews/books/art-of-spending-money-260.webp 260w" sizes="130px" src="/images/books/art-of-spending-money.jpg" style="width:130px; height:190px; object-fit:cover; border-radius:8px;" alt="Cover of The Art of Spending Money by Morgan Housel">
-    </a>
-    <p style="font-size:0.85em; margin-top:6px;"><i>The Art of Spending Money</i><br>Morgan Housel</p>
-  </div>
-
-  <div style="min-width: 130px; text-align: center;">
-    <a href="https://www.goodreads.com/book/show/197773418-slow-productivity" target="_blank" rel="noopener">
-      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/slow-productivity-130.webp 130w, /images/previews/books/slow-productivity-260.webp 260w" sizes="130px" src="/images/books/slow-productivity.jpeg" style="width:130px; height:190px; object-fit:cover; border-radius:8px;" alt="Cover of Slow Productivity by Cal Newport">
-    </a>
-    <p style="font-size:0.85em; margin-top:6px;"><i>Slow Productivity</i><br>Cal Newport</p>
-  </div>
-
-  <div style="min-width: 130px; text-align: center;">
-    <a href="https://www.goodreads.com/book/show/3228917-outliers" target="_blank" rel="noopener">
-      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/outliers-130.webp 130w, /images/previews/books/outliers-260.webp 260w" sizes="130px" src="/images/books/outliers.jpg" style="width:130px; height:190px; object-fit:cover; border-radius:8px;" alt="Cover of Outliers by Malcolm Gladwell">
-    </a>
-    <p style="font-size:0.85em; margin-top:6px;"><i>Outliers</i><br>Malcolm Gladwell</p>
-  </div>
-
-  <div style="min-width: 130px; text-align: center;">
-    <a href="https://www.goodreads.com/book/show/60965426-the-creative-act" target="_blank" rel="noopener">
-      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/creative-act-130.webp 130w, /images/previews/books/creative-act-260.webp 260w" sizes="130px" src="/images/books/creative-act.jpg" style="width:130px; height:190px; object-fit:cover; border-radius:8px;" alt="Cover of The Creative Act by Rick Rubin">
-    </a>
-    <p style="font-size:0.85em; margin-top:6px;"><i>The Creative Act</i><br>Rick Rubin</p>
-  </div>
-
 </div>
 
-Most of my reading is nonfiction, but every now and then I pick up a novel that reminds me why people read fiction. At the moment, I'm alternating between *Co-Intelligence*, a book about living and working with AI, and *Flowers for Algernon*, a classic that has been much harder to put down than I expected.
+### Books I've Read
+
+<div class="reading-shelf">
+<div class="finished-books">
+  <div class="book-entry">
+    <a href="https://www.goodreads.com/book/show/198678736-co-intelligence" target="_blank" rel="noopener">
+      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/co-intelligence-130.webp 130w, /images/previews/books/co-intelligence-260.webp 260w" sizes="130px" src="/images/books/co-intelligence.jpeg" alt="Cover of Co-Intelligence by Ethan Mollick">
+    </a>
+    <div class="book-label"><i>Co-Intelligence</i><br>Ethan Mollick</div>
+  </div>
+  <div class="book-entry">
+    <a href="https://www.goodreads.com/book/show/18373.Flowers_for_Algernon" target="_blank" rel="noopener">
+      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/flowers-algernon-130.webp 130w, /images/previews/books/flowers-algernon-260.webp 260w" sizes="130px" src="/images/books/flowers-algernon.jpg" alt="Cover of Flowers for Algernon by Daniel Keyes">
+    </a>
+    <div class="book-label"><i>Flowers for Algernon</i><br>Daniel Keyes</div>
+  </div>
+  <div class="book-entry">
+    <a href="https://www.goodreads.com/book/show/231148075-the-art-of-spending-money" target="_blank" rel="noopener">
+      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/art-of-spending-money-130.webp 130w, /images/previews/books/art-of-spending-money-260.webp 260w" sizes="130px" src="/images/books/art-of-spending-money.jpg" alt="Cover of The Art of Spending Money by Morgan Housel">
+    </a>
+    <div class="book-label"><i>The Art of Spending Money</i><br>Morgan Housel</div>
+  </div>
+  <div class="book-entry">
+    <a href="https://www.goodreads.com/book/show/197773418-slow-productivity" target="_blank" rel="noopener">
+      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/slow-productivity-130.webp 130w, /images/previews/books/slow-productivity-260.webp 260w" sizes="130px" src="/images/books/slow-productivity.jpeg" alt="Cover of Slow Productivity by Cal Newport">
+    </a>
+    <div class="book-label"><i>Slow Productivity</i><br>Cal Newport</div>
+  </div>
+  <div class="book-entry">
+    <a href="https://www.goodreads.com/book/show/3228917-outliers" target="_blank" rel="noopener">
+      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/outliers-130.webp 130w, /images/previews/books/outliers-260.webp 260w" sizes="130px" src="/images/books/outliers.jpg" alt="Cover of Outliers by Malcolm Gladwell">
+    </a>
+    <div class="book-label"><i>Outliers</i><br>Malcolm Gladwell</div>
+  </div>
+  <div class="book-entry">
+    <a href="https://www.goodreads.com/book/show/60965426-the-creative-act" target="_blank" rel="noopener">
+      <img width="130" height="190" decoding="async" loading="lazy" srcset="/images/previews/books/creative-act-130.webp 130w, /images/previews/books/creative-act-260.webp 260w" sizes="130px" src="/images/books/creative-act.jpg" alt="Cover of The Creative Act by Rick Rubin">
+    </a>
+    <div class="book-label"><i>The Creative Act</i><br>Rick Rubin</div>
+  </div>
+</div>
+</div>
 
 ## AI and Technology
 
